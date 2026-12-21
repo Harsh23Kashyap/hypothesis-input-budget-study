@@ -4,4 +4,4 @@ This candidate includes all 19,088 result files, including 18,916 path-redacted 
 
 ENVIRONMENT_RELEASE_NOTES.md explains the portable setup adapter. To build/check the website, set PBT_SOURCE_CACHE to an absolute existing directory containing ucsd-salad__python-pbt-eval and saviravi__mutmut at the study's pinned revisions. PBT_SWEEP_CSV optionally names the exact released sweep file. Original recorded input hashes are still required; the projection checker also verifies the sweep SHA-256 explicitly. These settings locate existing inputs; they do not download or execute research.
 
-Local candidate npm ci/build/data projection passed. All21 runtime files match the previously tested working website. This is not a new research run, full semantic source review, complete manual accessibility review or published deployment.
+Local candidate npm ci/build/data projection passed. The runtime was checked before publication; file counts change as license notices and production URL metadata are added. This is not a new research run, full semantic source review, complete manual accessibility review or published deployment.

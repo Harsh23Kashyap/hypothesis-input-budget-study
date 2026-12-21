@@ -77,7 +77,7 @@ shasum -a 256 ../../cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/
 
 ## Evidence labels
 
-Each claim in CLAIMS.md carries one label: released-output replay (Fig. 24 and Table 5 recomputed from released outputs), actual local execution, separately implemented local validation, locally frozen (sealed design), clean rerun, authored diagnostic. Nothing here is deployed.
+Each claim in CLAIMS.md carries one label: released-output replay (Fig. 24 and Table 5 recomputed from released outputs), actual local execution, separately implemented local validation, locally frozen (sealed design), clean rerun, authored diagnostic. The study source is published in this repository; the explorer is hosted separately.
 
 ## Limits
 
@@ -95,3 +95,9 @@ Each claim in CLAIMS.md carries one label: released-output replay (Fig. 24 and T
 Our code is under the MIT license (LICENSE). The released data and notebook are CC BY 4.0 by Savitha Ravi and Michael Coblenz; see DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md for the data, the forks and projects run, fonts, icons and site components.
 
 An independent study of the paper above; not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
+
+## Explorer
+
+Website: https://harsh-hypothesis-input-budget-study.dhruv249983.chatgpt.site
+
+Source: https://github.com/Harsh23Kashyap/hypothesis-input-budget-study
