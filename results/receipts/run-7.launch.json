@@ -1,0 +1,10 @@
+{
+ "run": "run-7",
+ "amendment": "AMENDMENT-3.md",
+ "command": "cd <workspace>/toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment3.py --run run-7 --runs 20 --workers 6",
+ "pid": 52153,
+ "log": "validate/run-7.log",
+ "launched": "2026-12-10T04:29:22+0530",
+ "detached": true,
+ "seal": "results/freeze-amendment-3.json"
+}

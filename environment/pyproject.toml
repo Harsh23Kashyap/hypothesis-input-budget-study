@@ -1,0 +1,14 @@
+[project]
+name = "pbt-input-budget"
+version = "0.1.0"
+description = "Replay of RQ3 (Fig. 24) of Ravi and Coblenz, OOPSLA 2025, and a held-out extrapolation study of the 100-input default"
+requires-python = "==3.12.*"
+dependencies = [
+  "numpy==2.2.6",
+  "pandas==2.2.3",
+  "scipy==1.15.3",
+  "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false

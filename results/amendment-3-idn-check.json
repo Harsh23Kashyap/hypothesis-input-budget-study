@@ -1,0 +1,260 @@
+{
+ "label": "authored diagnostic, post hoc (not in the sealed AMENDMENT-3 analysis)",
+ "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+ "inputs": {
+  "results/run-7/sessions.jsonl": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71"
+ },
+ "late_count_matches_sealed_analysis": true,
+ "baseline_failures_of_test": [
+  {
+   "run": 1,
+   "found_at": 478
+  },
+  {
+   "run": 4,
+   "found_at": 282
+  },
+  {
+   "run": 9,
+   "found_at": 140
+  },
+  {
+   "run": 14,
+   "found_at": 129
+  },
+  {
+   "run": 19,
+   "found_at": 244
+  }
+ ],
+ "hyperlink_late_per_run": [
+  8,
+  17,
+  19,
+  20,
+  16,
+  20,
+  14,
+  10,
+  19,
+  12,
+  14,
+  25,
+  24,
+  15,
+  22,
+  18,
+  20,
+  18,
+  13,
+  21
+ ],
+ "hyperlink_late_without_test_per_run": [
+  1,
+  2,
+  0,
+  1,
+  1,
+  1,
+  2,
+  3,
+  1,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  0,
+  1,
+  0,
+  2
+ ],
+ "hyperlink_late_only_via_test_per_run": [
+  7,
+  15,
+  19,
+  19,
+  15,
+  19,
+  12,
+  7,
+  18,
+  12,
+  13,
+  24,
+  23,
+  14,
+  21,
+  16,
+  20,
+  17,
+  13,
+  19
+ ],
+ "runs": 20,
+ "summary": {
+  "late_total_over_runs": 345,
+  "late_only_via_test_total_over_runs": 323,
+  "late_without_test_min": 0,
+  "late_without_test_max": 3,
+  "late_without_test_mean": 1.1
+ },
+ "per_run": {
+  "1": {
+   "late": 8,
+   "late_without_idn": 1,
+   "late_only_via_idn": 7,
+   "n500": 14,
+   "n500_without_idn": 3
+  },
+  "2": {
+   "late": 17,
+   "late_without_idn": 2,
+   "late_only_via_idn": 15,
+   "n500": 21,
+   "n500_without_idn": 4
+  },
+  "3": {
+   "late": 19,
+   "late_without_idn": 0,
+   "late_only_via_idn": 19,
+   "n500": 22,
+   "n500_without_idn": 2
+  },
+  "4": {
+   "late": 20,
+   "late_without_idn": 1,
+   "late_only_via_idn": 19,
+   "n500": 24,
+   "n500_without_idn": 4
+  },
+  "5": {
+   "late": 16,
+   "late_without_idn": 1,
+   "late_only_via_idn": 15,
+   "n500": 21,
+   "n500_without_idn": 4
+  },
+  "6": {
+   "late": 20,
+   "late_without_idn": 1,
+   "late_only_via_idn": 19,
+   "n500": 25,
+   "n500_without_idn": 3
+  },
+  "7": {
+   "late": 14,
+   "late_without_idn": 2,
+   "late_only_via_idn": 12,
+   "n500": 20,
+   "n500_without_idn": 4
+  },
+  "8": {
+   "late": 10,
+   "late_without_idn": 3,
+   "late_only_via_idn": 7,
+   "n500": 14,
+   "n500_without_idn": 5
+  },
+  "9": {
+   "late": 19,
+   "late_without_idn": 1,
+   "late_only_via_idn": 18,
+   "n500": 25,
+   "n500_without_idn": 3
+  },
+  "10": {
+   "late": 12,
+   "late_without_idn": 0,
+   "late_only_via_idn": 12,
+   "n500": 15,
+   "n500_without_idn": 2
+  },
+  "11": {
+   "late": 14,
+   "late_without_idn": 1,
+   "late_only_via_idn": 13,
+   "n500": 18,
+   "n500_without_idn": 3
+  },
+  "12": {
+   "late": 25,
+   "late_without_idn": 1,
+   "late_only_via_idn": 24,
+   "n500": 33,
+   "n500_without_idn": 3
+  },
+  "13": {
+   "late": 24,
+   "late_without_idn": 1,
+   "late_only_via_idn": 23,
+   "n500": 28,
+   "n500_without_idn": 3
+  },
+  "14": {
+   "late": 15,
+   "late_without_idn": 1,
+   "late_only_via_idn": 14,
+   "n500": 20,
+   "n500_without_idn": 4
+  },
+  "15": {
+   "late": 22,
+   "late_without_idn": 1,
+   "late_only_via_idn": 21,
+   "n500": 30,
+   "n500_without_idn": 3
+  },
+  "16": {
+   "late": 18,
+   "late_without_idn": 2,
+   "late_only_via_idn": 16,
+   "n500": 21,
+   "n500_without_idn": 4
+  },
+  "17": {
+   "late": 20,
+   "late_without_idn": 0,
+   "late_only_via_idn": 20,
+   "n500": 22,
+   "n500_without_idn": 2
+  },
+  "18": {
+   "late": 18,
+   "late_without_idn": 1,
+   "late_only_via_idn": 17,
+   "n500": 20,
+   "n500_without_idn": 3
+  },
+  "19": {
+   "late": 13,
+   "late_without_idn": 0,
+   "late_only_via_idn": 13,
+   "n500": 19,
+   "n500_without_idn": 2
+  },
+  "20": {
+   "late": 21,
+   "late_without_idn": 2,
+   "late_only_via_idn": 19,
+   "n500": 25,
+   "n500_without_idn": 4
+  }
+ },
+ "released_sweep": {
+  "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "hyperlink_late_ids": 24,
+  "earliest_test_of_late_ids": {
+   "test_hostnames_idn": 22,
+   "test_decoded_urls": 2
+  },
+  "late_ids_without_this_test": {
+   "no other PBT finds it": 21,
+   "late": 3
+  },
+  "rows_of_this_test": 75,
+  "rows_of_this_test_killed": 30
+ }
+}

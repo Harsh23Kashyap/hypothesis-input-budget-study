@@ -1,0 +1,38 @@
+{
+ "label": "authored diagnostic (post hoc, not sealed)",
+ "rule": "status Killed; foundidx + 1; minimum over tests per mutation; share = count at <= k over count at <= 500",
+ "rows_removed": 60,
+ "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+ "with_idn": {
+  "counts": {
+   "1": 185,
+   "20": 257,
+   "100": 291,
+   "350": 322,
+   "500": 337
+  },
+  "shares": {
+   "1": 0.5489614243323442,
+   "20": 0.7626112759643917,
+   "100": 0.8635014836795252,
+   "350": 0.9554896142433235,
+   "500": 1.0
+  }
+ },
+ "without_idn": {
+  "counts": {
+   "1": 185,
+   "20": 257,
+   "100": 288,
+   "350": 308,
+   "500": 313
+  },
+  "shares": {
+   "1": 0.5910543130990416,
+   "20": 0.8210862619808307,
+   "100": 0.9201277955271565,
+   "350": 0.9840255591054313,
+   "500": 1.0
+  }
+ }
+}

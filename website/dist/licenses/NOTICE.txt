@@ -1,0 +1,8 @@
+Website fonts: Petrona and Hanken Grotesk, SIL Open Font License 1.1.
+Full font notices: Petrona-OFL.txt and Hanken-Grotesk-OFL.txt in this folder.
+Petrona: Copyright 2019 The Petrona Project Authors.
+Hanken Grotesk: see its included original copyright and license notice.
+The statement animation includes its MIT license at ../kit/moments/LICENSE.
+Further research, icon and component attribution is in THIRD_PARTY_NOTICES.md in the source distribution.
+
+Lucide 1.68.0 icons: full original ISC and Feather-derived MIT terms are in Lucide-ISC-MIT.txt.

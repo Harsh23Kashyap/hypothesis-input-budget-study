@@ -1,0 +1,664 @@
+{
+ "label": "second implementation",
+ "amendment": "AMENDMENT-5.md",
+ "validated": "results/run-9 (3,000 sessions) and results/amendment-5-released-check.json",
+ "started": "2026-12-11T01:52:14+0530",
+ "seconds": 6.2,
+ "command": "environment/.venv/bin/python -B validate/validate_amendment5.py --out results/amendment-5-validation.json",
+ "imports": "numpy, scipy.stats, the standard library and toolkit prt.integrity (hashing); nothing from src/ or scripts/",
+ "inputs": {
+  "sessions": "87c392b88233a538931591a868cb5fd02b96ad0990c9c25a8fd4d47080460065",
+  "run-8 sessions": "d95caafef61ebf409732254de1b5fef9dd02b0fb253764e4fcc5162f9ac37bfa",
+  "released check": "ac0d6c460d738bf3a5d4fa44efaf152aa56135dc3b7f37e3f0b968c545019e13",
+  "mutant locations": "45d71e64d92ede497f1ca6ac9477344a93d2a8fc1972db368605fa15fb660b60",
+  "sweep": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "receipts parsed": 3000
+ },
+ "tolerances": {
+  "counts, pair tables, rates, excess, labels, ids, hashes, seeds": "exact",
+  "Newcombe paired, Newcombe unpaired and Wilson bounds": "0.01 points",
+  "pooled id bootstrap": "0.5 points (own resampling stream 20261211, B 10000)",
+  "KS statistic and p": "1e-4",
+  "Fisher p": "1e-6"
+ },
+ "recomputed": {
+  "P1": {
+   "k": 0,
+   "n": 21,
+   "identical_pairs": 420,
+   "valid_pairs": 420,
+   "upper_bounds_range_pp": [
+    9.12,
+    17.05
+   ],
+   "pooled_ci95_own_stream": [
+    0.0,
+    0.0
+   ]
+  },
+  "P2": {
+   "k": 0,
+   "identical_pairs": 1480,
+   "reached": [
+    109
+   ],
+   "id_109": {
+    "a": 3,
+    "b": 3,
+    "c": 4,
+    "d": 10,
+    "excess_pp": -5.0,
+    "ci95": [
+     -30.47,
+     21.4
+    ]
+   },
+   "pooled_ci95_own_stream": [
+    -0.2,
+    0.0
+   ]
+  },
+  "S1": {
+   "failed": 368,
+   "n": 1500,
+   "wilson95": [
+    22.42,
+    26.77
+   ],
+   "minus_run8_ci95": [
+    -4.63,
+    4.82
+   ]
+  },
+  "released": {
+   "found": 26,
+   "n": 75,
+   "ks_all": [
+    0.1994,
+    0.3352
+   ],
+   "ks_late": [
+    0.3218,
+    0.0461
+   ],
+   "fisher_p": 0.0631,
+   "late": 24,
+   "idn_earliest": 22,
+   "only_idn": 21,
+   "groups": {
+    "strategy module (hypothesis.py)": [
+     2,
+     1,
+     1
+    ],
+    "import-time code outside it": [
+     20,
+     9,
+     8
+    ],
+    "function bodies outside it": [
+     53,
+     16,
+     12
+    ]
+   }
+  },
+  "plain_phi_variant": {
+   "P1_attributable": 0,
+   "P2_attributable": 0
+  }
+ },
+ "seal_problems": {},
+ "checks": [
+  {
+   "check": "all seven seal records intact (eight sealed designs counting PROTOCOL.md's)",
+   "passed": true
+  },
+  {
+   "check": "AMENDMENT-5 seal covers the eight files AMENDMENT-5.md lists",
+   "passed": true
+  },
+  {
+   "check": "AMENDMENT-5 sealed before run-9 started",
+   "passed": true,
+   "detail": [
+    "2026-12-11T01:20:17+0530",
+    "2026-12-11T01:20:33+0530"
+   ]
+  },
+  {
+   "check": "sessions.jsonl sha256 equals analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "run-8 sessions sha256 equals analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "released-check sha256 equals analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "sweep sha256 equals run-meta and analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "released check names the mutant-locations file it read",
+   "passed": true
+  },
+  {
+   "check": "freeze.txt sha256 equals run-meta",
+   "passed": true
+  },
+  {
+   "check": "environment pinned: idna 2.10, Hypothesis 6.123.4, Python 3.12.13, idna==2.10 in freeze.txt",
+   "passed": true
+  },
+  {
+   "check": "tree commit ec7d1726 and locations tree equal run-meta",
+   "passed": true
+  },
+  {
+   "check": "75 ids: run-meta equals released hyperlink ids equals locations",
+   "passed": true
+  },
+  {
+   "check": "3,000 rows, unique names",
+   "passed": true
+  },
+  {
+   "check": "every id has pairs 1..20 with both arms",
+   "passed": true
+  },
+  {
+   "check": "row names match their id, pair and arm",
+   "passed": true
+  },
+  {
+   "check": "seed rule recomputed for every row; both arms share it",
+   "passed": true
+  },
+  {
+   "check": "run-9 seeds disjoint from run-7 and run-8 seeds",
+   "passed": true
+  },
+  {
+   "check": "1,500 distinct pair seeds",
+   "passed": true
+  },
+  {
+   "check": "receipt statistics equal sessions.jsonl totalcalls, validcount, foundidx (3,000 sessions, exact)",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "check": "receipt exit code and timeout equal the row",
+   "passed": true
+  },
+  {
+   "check": "receipt seed equals the row seed",
+   "passed": true
+  },
+  {
+   "check": "every receipt runs only test_hostnames_idn with the a3 profile and pytest cache off",
+   "passed": true
+  },
+  {
+   "check": "found_at equals foundidx + 1",
+   "passed": true
+  },
+  {
+   "check": "one test file sha256 across all 3,000 receipts",
+   "passed": true
+  },
+  {
+   "check": "mutant receipts hash the located file with run-meta's mutant sha256",
+   "passed": true
+  },
+  {
+   "check": "wt receipts hash only the test file",
+   "passed": true
+  },
+  {
+   "check": "75 distinct mutant sha256 values",
+   "passed": true
+  },
+  {
+   "check": "run-end counts recomputed",
+   "passed": true,
+   "detail": {
+    "rc": {
+     "1": 735,
+     "0": 2265
+    },
+    "failures": {
+     "wt": 368,
+     "mutant": 367
+    }
+   }
+  },
+  {
+   "check": "progress has 3,000 records covering every session once",
+   "passed": true
+  },
+  {
+   "check": "seed-major order: no session of pair j+2 finishes before every session of pair j",
+   "passed": true
+  },
+  {
+   "check": "per-id tables exact and paired intervals within 0.01 points (75 ids)",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "check": "P1 ids equal AMENDMENT-5's 21 and the released check's only_idn_ids and the own released replay",
+   "passed": true
+  },
+  {
+   "check": "P1 attributable list and k exact",
+   "passed": true
+  },
+  {
+   "check": "P1 label follows the sealed rule",
+   "passed": true
+  },
+  {
+   "check": "P1 identical and valid pairs exact",
+   "passed": true
+  },
+  {
+   "check": "P1 reached exact",
+   "passed": true
+  },
+  {
+   "check": "P1 pooled mean exact, interval within 0.5 points (own resampling stream)",
+   "passed": true,
+   "detail": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "check": "P1 bound range: every late id's upper bound between 9.1 and 17.1 points",
+   "passed": true,
+   "detail": [
+    9.12,
+    17.05
+   ]
+  },
+  {
+   "check": "P1 attribution unchanged with the plain-phi variant of method 10",
+   "passed": true
+  },
+  {
+   "check": "P2 attributable, k, reached, no_valid_pair, identical and valid pairs exact",
+   "passed": true
+  },
+  {
+   "check": "P2 pooled mean exact, interval within 0.5 points",
+   "passed": true,
+   "detail": [
+    -0.2,
+    0.0
+   ]
+  },
+  {
+   "check": "only id 109 changes any outcome; 20 of 20 of its pairs differ; id 117 identical in 20 of 20",
+   "passed": true
+  },
+  {
+   "check": "S1 counts exact, Wilson and difference interval within 0.01 points",
+   "passed": true,
+   "detail": [
+    368,
+    1500,
+    [
+     22.422695522326816,
+     26.77407681568776
+    ],
+    [
+     -4.625797236681109,
+     4.81799166948518
+    ]
+   ]
+  },
+  {
+   "check": "S2 group membership (own AST classification), attribution and pooled means exact",
+   "passed": true
+  },
+  {
+   "check": "failure handling counts exact",
+   "passed": true
+  },
+  {
+   "check": "released kill rate: 26 of 75, Wilson and difference within 0.01, Fisher p within 1e-6",
+   "passed": true,
+   "detail": {
+    "wilson": [
+     24.88227726367459,
+     45.945253905798126
+    ],
+    "diff": [
+     10.416666666666668,
+     [
+      -0.32479724536988164,
+      22.364416454079212
+     ]
+    ],
+    "fisher": 0.06308110702460801
+   }
+  },
+  {
+   "check": "released Killed ids with no index exact",
+   "passed": true
+  },
+  {
+   "check": "run-8 unmutated 97 of 400",
+   "passed": true
+  },
+  {
+   "check": "released find positions exact; KS all and late-only within 1e-4",
+   "passed": true,
+   "detail": {
+    "ks_all": [
+     0.19944488501189533,
+     0.33516370095270764
+    ],
+    "ks_late": [
+     0.3218390804597701,
+     0.046055679909691935
+    ]
+   }
+  },
+  {
+   "check": "released late finds 24, idn earliest 22, only idn 21",
+   "passed": true,
+   "detail": [
+    24,
+    22,
+    21
+   ]
+  },
+  {
+   "check": "location groups n and found exact from the own AST pass (2/20/53; 1/9/16; late-only 1/8/12)",
+   "passed": true,
+   "detail": {
+    "strategy module (hypothesis.py)": [
+     2,
+     1,
+     1
+    ],
+    "import-time code outside it": [
+     20,
+     9,
+     8
+    ],
+    "function bodies outside it": [
+     53,
+     16,
+     12
+    ]
+   }
+  }
+ ],
+ "checks_passed": 51,
+ "checks_total": 51,
+ "corruption_tests": [
+  {
+   "kind": "reorder",
+   "corruption": "mutant arms of ids 109 and 10 swapped at pair 3",
+   "rejected": true,
+   "caught_by": [
+    "receipt statistics equal sessions.jsonl totalcalls, validcount, foundidx (3,000 sessions, exact)",
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)",
+    "P2 attributable, k, reached, no_valid_pair, identical and valid pairs exact",
+    "only id 109 changes any outcome; 20 of 20 of its pairs differ; id 117 identical in 20 of 20"
+   ]
+  },
+  {
+   "kind": "reorder",
+   "corruption": "wt and mutant outcomes swapped within pair 1 of id 109",
+   "rejected": true,
+   "caught_by": [
+    "receipt statistics equal sessions.jsonl totalcalls, validcount, foundidx (3,000 sessions, exact)"
+   ]
+  },
+  {
+   "kind": "reorder",
+   "corruption": "per_mutant entries of ids 109 and 10 swapped",
+   "rejected": true,
+   "caught_by": [
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)"
+   ]
+  },
+  {
+   "kind": "reorder",
+   "corruption": "sessions.jsonl rows reversed (file rewritten)",
+   "rejected": true,
+   "caught_by": [
+    "sessions.jsonl sha256 equals analysis inputs"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "one mutant foundidx changed (id 18, pair 5)",
+   "rejected": true,
+   "caught_by": [
+    "receipt statistics equal sessions.jsonl totalcalls, validcount, foundidx (3,000 sessions, exact)",
+    "run-end counts recomputed",
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)",
+    "P1 identical and valid pairs exact"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "6 non-failing mutant sessions of id 117 turned into failures, receipts edited to match",
+   "rejected": true,
+   "caught_by": [
+    "run-end counts recomputed",
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)",
+    "P1 attributable list and k exact",
+    "P1 identical and valid pairs exact"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "per-id excess of id 109 set to 0.0",
+   "rejected": true,
+   "caught_by": [
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "paired lower bound of id 109 moved by 0.05 points",
+   "rejected": true,
+   "caught_by": [
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "S1 failures 368 changed to 380",
+   "rejected": true,
+   "caught_by": [
+    "S1 counts exact, Wilson and difference interval within 0.01 points"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "P2 pooled interval upper bound moved to 1.0",
+   "rejected": true,
+   "caught_by": [
+    "P2 pooled mean exact, interval within 0.5 points"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "released KS statistic edited to 0.25",
+   "rejected": true,
+   "caught_by": [
+    "released find positions exact; KS all and late-only within 1e-4"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "released find of id 18 removed from the sweep",
+   "rejected": true,
+   "caught_by": [
+    "P1 ids equal AMENDMENT-5's 21 and the released check's only_idn_ids and the own released replay",
+    "S2 group membership (own AST classification), attribution and pooled means exact",
+    "released kill rate: 26 of 75, Wilson and difference within 0.01, Fisher p within 1e-6",
+    "released find positions exact; KS all and late-only within 1e-4"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "pair 7 of id 375 dropped (both arms)",
+   "rejected": true,
+   "caught_by": [
+    "3,000 rows, unique names",
+    "every id has pairs 1..20 with both arms",
+    "1,500 distinct pair seeds",
+    "run-end counts recomputed"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "first session row duplicated",
+   "rejected": true,
+   "caught_by": [
+    "3,000 rows, unique names",
+    "run-end counts recomputed",
+    "progress has 3,000 records covering every session once",
+    "S1 counts exact, Wilson and difference interval within 0.01 points"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "a mutant row of id 10 relabelled as id 18",
+   "rejected": true,
+   "caught_by": [
+    "every id has pairs 1..20 with both arms",
+    "row names match their id, pair and arm",
+    "seed rule recomputed for every row; both arms share it",
+    "mutant receipts hash the located file with run-meta's mutant sha256"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "id 10 added to the P1 list",
+   "rejected": true,
+   "caught_by": [
+    "P1 ids equal AMENDMENT-5's 21 and the released check's only_idn_ids and the own released replay"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "id 258 moved from import-time to function bodies in S2",
+   "rejected": true,
+   "caught_by": [
+    "S2 group membership (own AST classification), attribution and pooled means exact"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "protocol late list edited (1083 replaced by 307)",
+   "rejected": true,
+   "caught_by": [
+    "P1 ids equal AMENDMENT-5's 21 and the released check's only_idn_ids and the own released replay"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "id 18 regrouped as import-time",
+   "rejected": true,
+   "caught_by": [
+    "S2 group membership (own AST classification), attribution and pooled means exact",
+    "location groups n and found exact from the own AST pass (2/20/53; 1/9/16; late-only 1/8/12)"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "id 10 marked attributable",
+   "rejected": true,
+   "caught_by": [
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "P1 label flipped to mixed",
+   "rejected": true,
+   "caught_by": [
+    "P1 label follows the sealed rule"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "id 109 marked not reached",
+   "rejected": true,
+   "caught_by": [
+    "per-id tables exact and paired intervals within 0.01 points (75 ids)"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "failure handling over_5pct flipped",
+   "rejected": true,
+   "caught_by": [
+    "failure handling counts exact"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "exit code of one wt session flipped",
+   "rejected": true,
+   "caught_by": [
+    "receipt exit code and timeout equal the row",
+    "run-end counts recomputed"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "mutant sha256 of id 10 in run-meta changed",
+   "rejected": true,
+   "caught_by": [
+    "mutant receipts hash the located file with run-meta's mutant sha256"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "idna version in run-meta set to 3.4",
+   "rejected": true,
+   "caught_by": [
+    "environment pinned: idna 2.10, Hypothesis 6.123.4, Python 3.12.13, idna==2.10 in freeze.txt"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "a wt receipt also hashes a mutated file",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "one mutant seed changed in row and receipt",
+   "rejected": true,
+   "caught_by": [
+    "seed rule recomputed for every row; both arms share it",
+    "1,500 distinct pair seeds"
+   ]
+  }
+ ],
+ "corruptions_rejected": 28,
+ "corruptions_total": 28,
+ "notes": [
+  "Newcombe method 10 is implemented as in Newcombe (1998), with phi adjusted to max(AD - BC - N/2, 0) when AD > BC; the producer's bounds match that version within 0.01 points. The plain-phi variant (narrower) gives the same attribution.",
+  "Row corruptions keep the original sessions.jsonl sha256, as if an editor had also rewritten the analysis inputs; they must be caught by the receipts, the design checks or the recomputation, not by the file hash.",
+  "Location groups come from this file's own AST pass over hyperlink at ec7d1726, using the changed line recorded in results/amendment-5-mutant-locations.json; the line itself is not rederived from mutmut here (the clean rerun rewrites the mutants and compares their sha256 with run-meta)."
+ ],
+ "passed": true
+}

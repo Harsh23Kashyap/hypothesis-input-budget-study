@@ -1,0 +1,258 @@
+{
+ "generated_at": "2026-12-12T02:15:09.040Z",
+ "runner": "prt qa 1.0.0",
+ "base": "/",
+ "checks": [
+  {
+   "name": "desktop: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":1440,\"viewport\":1440,\"offenders\":[]}"
+  },
+  {
+   "name": "axe desktop-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe desktop-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
+  },
+  {
+   "name": "axe tablet-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe tablet-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
+  },
+  {
+   "name": "axe phone-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe phone-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 200% text: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
+  },
+  {
+   "name": "tablet 200% text: no text squeezed into a narrow column",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone 250% text: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
+  },
+  {
+   "name": "phone 250% text: no text squeezed into a narrow column",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard: focusable controls reached",
+   "ok": true,
+   "detail": "30 stops"
+  },
+  {
+   "name": "keyboard: every focus is visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard: first stop is the skip link",
+   "ok": true,
+   "detail": "Skip to content"
+  },
+  {
+   "name": "step: select hpack",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: compare view shows the second select",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: compare hpack with dpath",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: keyboard moves the view back",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: table row picks a project",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: hyperlink readout shows the unmutated baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: pair matrix draws all 420 same-seed pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: audit chart draws every PBT and the 3 PBTs with late finds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: reach chart draws the 46 late finds and the 22 hpack pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: database chart draws 31 rows of 75 sessions or released outcomes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: defaults chart draws the released row, 40 seeds over 76 targets and the model",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: theme toggle switches to light",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "steps: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "loading state shown while data loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one-shot 503 shows Retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Retry recovers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "missing data shows an explained error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "corrupt data shows an explained error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "storage denied: page still works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "corrupt preferences: page still works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced motion: static path shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hidden tab pauses playback",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe desktop-light: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe desktop-dark: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "export downloads and its checker accepts it",
+   "ok": true,
+   "detail": "ACCEPT: budget record for hyperlink, data sha256 76b23951461f, claims C4, C11, C13, C34, C41"
+  },
+  {
+   "name": "custom 404 under the base path",
+   "ok": true,
+   "detail": "status 404 "
+  },
+  {
+   "name": "axe phone-404: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "declared palette contrast",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lighthouse mobile (localhost lab): perf>=90, a11y 100, CLS<0.05",
+   "ok": true,
+   "detail": "{\"performance\":99,\"accessibility\":100,\"best-practices\":100,\"seo\":66,\"agentic-browsing\":100,\"cls\":0.02244438367147359}"
+  },
+  {
+   "name": "lighthouse desktop (localhost lab): perf>=90, a11y 100, CLS<0.05",
+   "ok": true,
+   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":100,\"seo\":66,\"agentic-browsing\":100,\"cls\":0.004308585965545924}"
+  }
+ ],
+ "passed": 49,
+ "failed": 0,
+ "unverified": [
+  "VoiceOver or NVDA spoken screen-reader session",
+  "task usability study with people"
+ ]
+}

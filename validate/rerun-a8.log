@@ -1,0 +1,2 @@
+{"matched": false, "default_matched": true, "chains_matched": true, "analysis_matched": false, "freeze_match": true, "pinned": true, "chains": {"shareddb": 7, "shareddb_reuse": 8}, "values_compared": 560}
+exit 1

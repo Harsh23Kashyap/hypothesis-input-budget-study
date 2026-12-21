@@ -1,0 +1,3046 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-8.md and AMENDMENT-9.md",
+ "compared_against": "results/run-12",
+ "environment": "fresh venvs, uv cache off (UV_NO_CACHE=1, --no-cache): environment/a3/.venv-rerun-a8 from environment/a3/freeze.txt (uv pip install --no-deps), environment/.venv-rerun-a8 from environment/uv.lock (uv sync --frozen); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; pytest cache provider off; a fresh hyperlink copy per default session and per chain; a fresh empty example database per chain",
+ "versions_in_fresh_venv": [
+  "2.10",
+  "6.123.4",
+  "3.12.13"
+ ],
+ "pinned_versions_match": true,
+ "started": "2026-12-12T01:59:04+0530",
+ "finished": "2026-12-12T02:02:53+0530",
+ "commands": [
+  "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+  "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a8",
+  "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a8/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+  "uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- python3 validate/rerun_clean_a8.py",
+  "chain mutant: <fresh a3 venv>/bin/python -B validate/a3_mutant_driver.py <copy> <file> <local>",
+  "default session: A8_ARM=default <fresh a3 venv>/bin/python -B -m pytest -p a8_profile -p no:cacheprovider -q -o addopts= --hypothesis-show-statistics --hypothesis-seed=<row seed> src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+  "chain session: A8_ARM=<arm> A8_DB=<chain database> A8_SEED=<row seed> <same command without --hypothesis-seed>",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a8/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment8.py run-12-analysis-rerun",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a8/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment9.py run-12-analysis-rerun"
+ ],
+ "build": {
+  "ok": true,
+  "fresh_freeze_equals_freeze_txt": true,
+  "steps": [
+   {
+    "cmd": "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+    "rc": 0,
+    "head": "67bd0b83fb79dfd3bbf0a7958d8d966deced819c"
+   },
+   {
+    "cmd": "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a8",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a8\nActivate with: source <workspace>/projects/study-297/environment/a3/.venv-rerun-a8/bin/activate\n"
+   },
+   {
+    "cmd": "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a8/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using Python 3.12.13 environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a8\nResolved 16 packages in 1.78s\n   Building hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n   Building mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n   Building glob2==0.7\n      Built mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n      Built hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n      Built glob2==0.7\nPrepared 16 packages in 959ms\nInstalled 16 packages in 1.79s\n + attrs==25.1.0\n + click==8.1.7\n + glob2==0.7\n + hypothesis==6.123.4 (from file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python)\n + idna==2.10\n + iniconfig==2.0.0\n + junit-xml==1.9\n + mutmut==2.5.1 (from file://<workspace>/cache/src/saviravi__mutmut)\n + packaging==24.1\n + parso==0.8.4\n + pluggy==1.5.0\n + pony==0.7.19\n + pytest==8.3.3\n + six==1.17.0\n + sortedcontainers==2.4.0\n + toml==0.10.2\n"
+   },
+   {
+    "cmd": "uv sync --frozen --no-cache --python 3.12",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: .venv-rerun-a8\nDownloading pygments (1.2MiB)\nDownloading numpy (4.8MiB)\nDownloading pandas (10.8MiB)\nDownloading scipy (21.4MiB)\n Downloaded pygments\n Downloaded numpy\n Downloaded pandas\n Downloaded scipy\nPrepared 11 packages in 15.08s\nInstalled 11 packages in 1.25s\n + iniconfig==2.3.1\n + numpy==2.2.6\n + packaging==26.4\n + pandas==2.2.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==8.4.2\n + python-dateutil==4.0.0\n + pytz==2026.6\n + scipy==1.15.3\n + tzdata==2026.6\n"
+   }
+  ]
+ },
+ "sessions": {
+  "drawn_with": "rng = random.Random(8); rng.sample(sorted names of the valid run-12 default sessions, 30); then shareddb chain rng.randint(1, 10) and shareddb_reuse chain rng.randint(1, 10)",
+  "population": 400,
+  "drawn_default": [
+   "default-0117",
+   "default-0190",
+   "default-0193",
+   "default-0065",
+   "default-0099",
+   "default-0361",
+   "default-0023",
+   "default-0044",
+   "default-0071",
+   "default-0127",
+   "default-0260",
+   "default-0108",
+   "default-0206",
+   "default-0329",
+   "default-0016",
+   "default-0236",
+   "default-0250",
+   "default-0233",
+   "default-0200",
+   "default-0254",
+   "default-0294",
+   "default-0207",
+   "default-0046",
+   "default-0249",
+   "default-0120",
+   "default-0389",
+   "default-0011",
+   "default-0359",
+   "default-0137",
+   "default-0267"
+  ],
+  "drawn_chains": {
+   "shareddb": 7,
+   "shareddb_reuse": 8
+  },
+  "workers": 6,
+  "default": {
+   "n": 30,
+   "matched_count": 30,
+   "failures": 7,
+   "matched": true,
+   "results": [
+    {
+     "name": "default-0117",
+     "seed": 198742520675839,
+     "rc": 0,
+     "stats": [
+      615,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.885,
+     "matched": true
+    },
+    {
+     "name": "default-0190",
+     "seed": 29240962286757,
+     "rc": 0,
+     "stats": [
+      606,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.63,
+     "matched": true
+    },
+    {
+     "name": "default-0193",
+     "seed": 66148332815026,
+     "rc": 0,
+     "stats": [
+      626,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.829,
+     "matched": true
+    },
+    {
+     "name": "default-0065",
+     "seed": 75796074917234,
+     "rc": 0,
+     "stats": [
+      603,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.772,
+     "matched": true
+    },
+    {
+     "name": "default-0099",
+     "seed": 250003531944225,
+     "rc": 0,
+     "stats": [
+      609,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.763,
+     "matched": true
+    },
+    {
+     "name": "default-0361",
+     "seed": 3834793871159,
+     "rc": 0,
+     "stats": [
+      594,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.545,
+     "matched": true
+    },
+    {
+     "name": "default-0023",
+     "seed": 193869176096608,
+     "rc": 0,
+     "stats": [
+      589,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.591,
+     "matched": true
+    },
+    {
+     "name": "default-0044",
+     "seed": 60667699530422,
+     "rc": 0,
+     "stats": [
+      610,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.84,
+     "matched": true
+    },
+    {
+     "name": "default-0071",
+     "seed": 71953107565546,
+     "rc": 0,
+     "stats": [
+      582,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 6.138,
+     "matched": true
+    },
+    {
+     "name": "default-0127",
+     "seed": 66145026606274,
+     "rc": 0,
+     "stats": [
+      605,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 6.078,
+     "matched": true
+    },
+    {
+     "name": "default-0260",
+     "seed": 62235464980617,
+     "rc": 0,
+     "stats": [
+      590,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 6.394,
+     "matched": true
+    },
+    {
+     "name": "default-0108",
+     "seed": 242264307955010,
+     "rc": 0,
+     "stats": [
+      636,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 6.394,
+     "matched": true
+    },
+    {
+     "name": "default-0206",
+     "seed": 100047464323965,
+     "rc": 1,
+     "stats": [
+      189,
+      158,
+      158
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.384,
+     "matched": true
+    },
+    {
+     "name": "default-0329",
+     "seed": 226642579910992,
+     "rc": 0,
+     "stats": [
+      562,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.082,
+     "matched": true
+    },
+    {
+     "name": "default-0016",
+     "seed": 77934022228699,
+     "rc": 0,
+     "stats": [
+      636,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.381,
+     "matched": true
+    },
+    {
+     "name": "default-0236",
+     "seed": 28385794815475,
+     "rc": 0,
+     "stats": [
+      612,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.153,
+     "matched": true
+    },
+    {
+     "name": "default-0250",
+     "seed": 72799365368825,
+     "rc": 0,
+     "stats": [
+      587,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.869,
+     "matched": true
+    },
+    {
+     "name": "default-0233",
+     "seed": 3966699213052,
+     "rc": 1,
+     "stats": [
+      99,
+      72,
+      72
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.806,
+     "matched": true
+    },
+    {
+     "name": "default-0200",
+     "seed": 111089866961305,
+     "rc": 1,
+     "stats": [
+      392,
+      310,
+      310
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 4.042,
+     "matched": true
+    },
+    {
+     "name": "default-0254",
+     "seed": 270503257794669,
+     "rc": 1,
+     "stats": [
+      158,
+      120,
+      120
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.856,
+     "matched": true
+    },
+    {
+     "name": "default-0294",
+     "seed": 195570715091176,
+     "rc": 0,
+     "stats": [
+      612,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.862,
+     "matched": true
+    },
+    {
+     "name": "default-0207",
+     "seed": 116535101419824,
+     "rc": 1,
+     "stats": [
+      83,
+      68,
+      68
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.456,
+     "matched": true
+    },
+    {
+     "name": "default-0046",
+     "seed": 85689623527940,
+     "rc": 0,
+     "stats": [
+      613,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.707,
+     "matched": true
+    },
+    {
+     "name": "default-0249",
+     "seed": 59170095950587,
+     "rc": 0,
+     "stats": [
+      601,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.678,
+     "matched": true
+    },
+    {
+     "name": "default-0120",
+     "seed": 104577319429579,
+     "rc": 0,
+     "stats": [
+      633,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.968,
+     "matched": true
+    },
+    {
+     "name": "default-0389",
+     "seed": 260827393290251,
+     "rc": 0,
+     "stats": [
+      607,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.073,
+     "matched": true
+    },
+    {
+     "name": "default-0011",
+     "seed": 260420764180325,
+     "rc": 0,
+     "stats": [
+      580,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.918,
+     "matched": true
+    },
+    {
+     "name": "default-0359",
+     "seed": 27589647668743,
+     "rc": 1,
+     "stats": [
+      319,
+      244,
+      244
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.823,
+     "matched": true
+    },
+    {
+     "name": "default-0137",
+     "seed": 68756728707509,
+     "rc": 1,
+     "stats": [
+      128,
+      107,
+      107
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.812,
+     "matched": true
+    },
+    {
+     "name": "default-0267",
+     "seed": 198706843022477,
+     "rc": 0,
+     "stats": [
+      618,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 5.009,
+     "matched": true
+    }
+   ]
+  },
+  "chains": {
+   "shareddb": {
+    "chain": 7,
+    "n": 75,
+    "matched_count": 75,
+    "kills": 17,
+    "kills_without_statistics": 0,
+    "mutants_sha256_matched": 75,
+    "results": [
+     {
+      "name": "shareddb-c07-p01-m00010",
+      "position": 1,
+      "mutation": 10,
+      "rc": 1,
+      "stats": [
+       148,
+       125,
+       125
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 0,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.742,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p02-m00018",
+      "position": 2,
+      "mutation": 18,
+      "rc": 1,
+      "stats": [
+       519,
+       436,
+       436
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.357,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p03-m00022",
+      "position": 3,
+      "mutation": 22,
+      "rc": 0,
+      "stats": [
+       597,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 2,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.685,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p04-m00109",
+      "position": 4,
+      "mutation": 109,
+      "rc": 1,
+      "stats": [
+       137,
+       107,
+       107
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 2,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.996,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p05-m00117",
+      "position": 5,
+      "mutation": 117,
+      "rc": 0,
+      "stats": [
+       624,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.181,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p06-m00146",
+      "position": 6,
+      "mutation": 146,
+      "rc": 0,
+      "stats": [
+       596,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 4.852,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p07-m00151",
+      "position": 7,
+      "mutation": 151,
+      "rc": 0,
+      "stats": [
+       614,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 4.978,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p08-m00234",
+      "position": 8,
+      "mutation": 234,
+      "rc": 0,
+      "stats": [
+       635,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 4.77,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p09-m00258",
+      "position": 9,
+      "mutation": 258,
+      "rc": 0,
+      "stats": [
+       628,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.994,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p10-m00272",
+      "position": 10,
+      "mutation": 272,
+      "rc": 1,
+      "stats": [
+       125,
+       105,
+       105
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 3,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.505,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p11-m00299",
+      "position": 11,
+      "mutation": 299,
+      "rc": 0,
+      "stats": [
+       653,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 4,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.482,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p12-m00305",
+      "position": 12,
+      "mutation": 305,
+      "rc": 0,
+      "stats": [
+       600,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 4,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.604,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p13-m00307",
+      "position": 13,
+      "mutation": 307,
+      "rc": 1,
+      "stats": [
+       173,
+       144,
+       144
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 4,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.531,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p14-m00308",
+      "position": 14,
+      "mutation": 308,
+      "rc": 0,
+      "stats": [
+       604,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 5,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.327,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p15-m00324",
+      "position": 15,
+      "mutation": 324,
+      "rc": 0,
+      "stats": [
+       614,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 5,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.4,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p16-m00330",
+      "position": 16,
+      "mutation": 330,
+      "rc": 0,
+      "stats": [
+       616,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 5,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.348,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p17-m00332",
+      "position": 17,
+      "mutation": 332,
+      "rc": 1,
+      "stats": [
+       357,
+       298,
+       298
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 5,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.763,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p18-m00335",
+      "position": 18,
+      "mutation": 335,
+      "rc": 0,
+      "stats": [
+       616,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 6,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.037,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p19-m00368",
+      "position": 19,
+      "mutation": 368,
+      "rc": 0,
+      "stats": [
+       623,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 6,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.434,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p20-m00375",
+      "position": 20,
+      "mutation": 375,
+      "rc": 0,
+      "stats": [
+       604,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 6,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.163,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p21-m00388",
+      "position": 21,
+      "mutation": 388,
+      "rc": 1,
+      "stats": [
+       77,
+       59,
+       59
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 6,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.092,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p22-m00400",
+      "position": 22,
+      "mutation": 400,
+      "rc": 0,
+      "stats": [
+       602,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.229,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p23-m00401",
+      "position": 23,
+      "mutation": 401,
+      "rc": 0,
+      "stats": [
+       588,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.896,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p24-m00415",
+      "position": 24,
+      "mutation": 415,
+      "rc": 0,
+      "stats": [
+       609,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.446,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p25-m00422",
+      "position": 25,
+      "mutation": 422,
+      "rc": 0,
+      "stats": [
+       613,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.418,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p26-m00425",
+      "position": 26,
+      "mutation": 425,
+      "rc": 0,
+      "stats": [
+       576,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.444,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p27-m00435",
+      "position": 27,
+      "mutation": 435,
+      "rc": 0,
+      "stats": [
+       572,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.086,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p28-m00448",
+      "position": 28,
+      "mutation": 448,
+      "rc": 0,
+      "stats": [
+       610,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.383,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p29-m00459",
+      "position": 29,
+      "mutation": 459,
+      "rc": 1,
+      "stats": [
+       84,
+       68,
+       68
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 7,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.191,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p30-m00460",
+      "position": 30,
+      "mutation": 460,
+      "rc": 0,
+      "stats": [
+       598,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 8,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.409,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p31-m00471",
+      "position": 31,
+      "mutation": 471,
+      "rc": 0,
+      "stats": [
+       581,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 8,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.149,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p32-m00496",
+      "position": 32,
+      "mutation": 496,
+      "rc": 0,
+      "stats": [
+       595,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 8,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.197,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p33-m00504",
+      "position": 33,
+      "mutation": 504,
+      "rc": 1,
+      "stats": [
+       321,
+       248,
+       248
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 8,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.631,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p34-m00507",
+      "position": 34,
+      "mutation": 507,
+      "rc": 0,
+      "stats": [
+       603,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.431,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p35-m00508",
+      "position": 35,
+      "mutation": 508,
+      "rc": 0,
+      "stats": [
+       590,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.22,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p36-m00526",
+      "position": 36,
+      "mutation": 526,
+      "rc": 0,
+      "stats": [
+       619,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.165,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p37-m00544",
+      "position": 37,
+      "mutation": 544,
+      "rc": 0,
+      "stats": [
+       628,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.427,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p38-m00548",
+      "position": 38,
+      "mutation": 548,
+      "rc": 0,
+      "stats": [
+       617,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.161,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p39-m00597",
+      "position": 39,
+      "mutation": 597,
+      "rc": 0,
+      "stats": [
+       600,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.036,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p40-m00605",
+      "position": 40,
+      "mutation": 605,
+      "rc": 1,
+      "stats": [
+       305,
+       258,
+       258
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 9,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.533,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p41-m00612",
+      "position": 41,
+      "mutation": 612,
+      "rc": 1,
+      "stats": [
+       393,
+       319,
+       319
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 10,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.77,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p42-m00618",
+      "position": 42,
+      "mutation": 618,
+      "rc": 0,
+      "stats": [
+       612,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.007,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p43-m00625",
+      "position": 43,
+      "mutation": 625,
+      "rc": 0,
+      "stats": [
+       632,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.057,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p44-m00639",
+      "position": 44,
+      "mutation": 639,
+      "rc": 0,
+      "stats": [
+       597,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.165,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p45-m00700",
+      "position": 45,
+      "mutation": 700,
+      "rc": 0,
+      "stats": [
+       637,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 3.755,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p46-m00718",
+      "position": 46,
+      "mutation": 718,
+      "rc": 0,
+      "stats": [
+       614,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.201,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p47-m00722",
+      "position": 47,
+      "mutation": 722,
+      "rc": 0,
+      "stats": [
+       601,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.179,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p48-m00780",
+      "position": 48,
+      "mutation": 780,
+      "rc": 1,
+      "stats": [
+       252,
+       203,
+       203
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 11,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.502,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p49-m00799",
+      "position": 49,
+      "mutation": 799,
+      "rc": 0,
+      "stats": [
+       609,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.977,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p50-m00818",
+      "position": 50,
+      "mutation": 818,
+      "rc": 0,
+      "stats": [
+       601,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.902,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p51-m00834",
+      "position": 51,
+      "mutation": 834,
+      "rc": 0,
+      "stats": [
+       611,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.939,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p52-m00839",
+      "position": 52,
+      "mutation": 839,
+      "rc": 0,
+      "stats": [
+       588,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.785,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p53-m00845",
+      "position": 53,
+      "mutation": 845,
+      "rc": 0,
+      "stats": [
+       611,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.782,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p54-m00872",
+      "position": 54,
+      "mutation": 872,
+      "rc": 1,
+      "stats": [
+       329,
+       264,
+       264
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 12,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.464,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p55-m00889",
+      "position": 55,
+      "mutation": 889,
+      "rc": 0,
+      "stats": [
+       603,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 13,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.312,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p56-m00897",
+      "position": 56,
+      "mutation": 897,
+      "rc": 1,
+      "stats": [
+       77,
+       63,
+       63
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 13,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.081,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p57-m00898",
+      "position": 57,
+      "mutation": 898,
+      "rc": 0,
+      "stats": [
+       637,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 14,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.823,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p58-m00926",
+      "position": 58,
+      "mutation": 926,
+      "rc": 1,
+      "stats": [
+       252,
+       203,
+       203
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 14,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.719,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p59-m00934",
+      "position": 59,
+      "mutation": 934,
+      "rc": 0,
+      "stats": [
+       600,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.001,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p60-m00947",
+      "position": 60,
+      "mutation": 947,
+      "rc": 0,
+      "stats": [
+       604,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.086,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p61-m00948",
+      "position": 61,
+      "mutation": 948,
+      "rc": 0,
+      "stats": [
+       608,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.561,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p62-m00950",
+      "position": 62,
+      "mutation": 950,
+      "rc": 0,
+      "stats": [
+       626,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.18,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p63-m00999",
+      "position": 63,
+      "mutation": 999,
+      "rc": 0,
+      "stats": [
+       614,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.845,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p64-m01000",
+      "position": 64,
+      "mutation": 1000,
+      "rc": 0,
+      "stats": [
+       581,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.858,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p65-m01008",
+      "position": 65,
+      "mutation": 1008,
+      "rc": 1,
+      "stats": [
+       487,
+       409,
+       409
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 15,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.812,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p66-m01013",
+      "position": 66,
+      "mutation": 1013,
+      "rc": 0,
+      "stats": [
+       597,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.969,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p67-m01031",
+      "position": 67,
+      "mutation": 1031,
+      "rc": 0,
+      "stats": [
+       600,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.01,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p68-m01034",
+      "position": 68,
+      "mutation": 1034,
+      "rc": 0,
+      "stats": [
+       597,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.862,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p69-m01046",
+      "position": 69,
+      "mutation": 1046,
+      "rc": 0,
+      "stats": [
+       602,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.89,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p70-m01052",
+      "position": 70,
+      "mutation": 1052,
+      "rc": 0,
+      "stats": [
+       594,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.864,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p71-m01061",
+      "position": 71,
+      "mutation": 1061,
+      "rc": 0,
+      "stats": [
+       606,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.818,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p72-m01074",
+      "position": 72,
+      "mutation": 1074,
+      "rc": 1,
+      "stats": [
+       488,
+       390,
+       390
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 16,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.689,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p73-m01078",
+      "position": 73,
+      "mutation": 1078,
+      "rc": 0,
+      "stats": [
+       626,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 17,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.876,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p74-m01080",
+      "position": 74,
+      "mutation": 1080,
+      "rc": 0,
+      "stats": [
+       610,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 17,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.849,
+      "matched": true
+     },
+     {
+      "name": "shareddb-c07-p75-m01083",
+      "position": 75,
+      "mutation": 1083,
+      "rc": 0,
+      "stats": [
+       600,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 17,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.883,
+      "matched": true
+     }
+    ]
+   },
+   "shareddb_reuse": {
+    "chain": 8,
+    "n": 75,
+    "matched_count": 75,
+    "kills": 73,
+    "kills_without_statistics": 72,
+    "mutants_sha256_matched": 75,
+    "results": [
+     {
+      "name": "shareddb_reuse-c08-p01-m00010",
+      "position": 1,
+      "mutation": 10,
+      "rc": 0,
+      "stats": [
+       605,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 0,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.079,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p02-m00018",
+      "position": 2,
+      "mutation": 18,
+      "rc": 0,
+      "stats": [
+       626,
+       500,
+       null
+      ],
+      "causes": [],
+      "db_entries_before": 0,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.917,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p03-m00022",
+      "position": 3,
+      "mutation": 22,
+      "rc": 1,
+      "stats": [
+       506,
+       423,
+       423
+      ],
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 0,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 5.602,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p04-m00109",
+      "position": 4,
+      "mutation": 109,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.346,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p05-m00117",
+      "position": 5,
+      "mutation": 117,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.118,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p06-m00146",
+      "position": 6,
+      "mutation": 146,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.074,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p07-m00151",
+      "position": 7,
+      "mutation": 151,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.008,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p08-m00234",
+      "position": 8,
+      "mutation": 234,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.985,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p09-m00258",
+      "position": 9,
+      "mutation": 258,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.424,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p10-m00272",
+      "position": 10,
+      "mutation": 272,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.017,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p11-m00299",
+      "position": 11,
+      "mutation": 299,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 2.013,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p12-m00305",
+      "position": 12,
+      "mutation": 305,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.707,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p13-m00307",
+      "position": 13,
+      "mutation": 307,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.527,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p14-m00308",
+      "position": 14,
+      "mutation": 308,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.442,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p15-m00324",
+      "position": 15,
+      "mutation": 324,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.191,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p16-m00330",
+      "position": 16,
+      "mutation": 330,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.001,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p17-m00332",
+      "position": 17,
+      "mutation": 332,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.015,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p18-m00335",
+      "position": 18,
+      "mutation": 335,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.066,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p19-m00368",
+      "position": 19,
+      "mutation": 368,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.117,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p20-m00375",
+      "position": 20,
+      "mutation": 375,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.052,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p21-m00388",
+      "position": 21,
+      "mutation": 388,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.039,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p22-m00400",
+      "position": 22,
+      "mutation": 400,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.053,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p23-m00401",
+      "position": 23,
+      "mutation": 401,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.004,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p24-m00415",
+      "position": 24,
+      "mutation": 415,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.004,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p25-m00422",
+      "position": 25,
+      "mutation": 422,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.963,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p26-m00425",
+      "position": 26,
+      "mutation": 425,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.974,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p27-m00435",
+      "position": 27,
+      "mutation": 435,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.994,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p28-m00448",
+      "position": 28,
+      "mutation": 448,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.966,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p29-m00459",
+      "position": 29,
+      "mutation": 459,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.075,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p30-m00460",
+      "position": 30,
+      "mutation": 460,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.328,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p31-m00471",
+      "position": 31,
+      "mutation": 471,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.189,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p32-m00496",
+      "position": 32,
+      "mutation": 496,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.037,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p33-m00504",
+      "position": 33,
+      "mutation": 504,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.027,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p34-m00507",
+      "position": 34,
+      "mutation": 507,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.939,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p35-m00508",
+      "position": 35,
+      "mutation": 508,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.938,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p36-m00526",
+      "position": 36,
+      "mutation": 526,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.951,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p37-m00544",
+      "position": 37,
+      "mutation": 544,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.966,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p38-m00548",
+      "position": 38,
+      "mutation": 548,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.971,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p39-m00597",
+      "position": 39,
+      "mutation": 597,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.317,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p40-m00605",
+      "position": 40,
+      "mutation": 605,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.101,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p41-m00612",
+      "position": 41,
+      "mutation": 612,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.978,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p42-m00618",
+      "position": 42,
+      "mutation": 618,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.104,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p43-m00625",
+      "position": 43,
+      "mutation": 625,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.373,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p44-m00639",
+      "position": 44,
+      "mutation": 639,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.242,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p45-m00700",
+      "position": 45,
+      "mutation": 700,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.052,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p46-m00718",
+      "position": 46,
+      "mutation": 718,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.005,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p47-m00722",
+      "position": 47,
+      "mutation": 722,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.939,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p48-m00780",
+      "position": 48,
+      "mutation": 780,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.96,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p49-m00799",
+      "position": 49,
+      "mutation": 799,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.988,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p50-m00818",
+      "position": 50,
+      "mutation": 818,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.995,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p51-m00834",
+      "position": 51,
+      "mutation": 834,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.029,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p52-m00839",
+      "position": 52,
+      "mutation": 839,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.099,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p53-m00845",
+      "position": 53,
+      "mutation": 845,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.986,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p54-m00872",
+      "position": 54,
+      "mutation": 872,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.932,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p55-m00889",
+      "position": 55,
+      "mutation": 889,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.968,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p56-m00897",
+      "position": 56,
+      "mutation": 897,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.938,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p57-m00898",
+      "position": 57,
+      "mutation": 898,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.971,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p58-m00926",
+      "position": 58,
+      "mutation": 926,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.939,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p59-m00934",
+      "position": 59,
+      "mutation": 934,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.972,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p60-m00947",
+      "position": 60,
+      "mutation": 947,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.984,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p61-m00948",
+      "position": 61,
+      "mutation": 948,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.988,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p62-m00950",
+      "position": 62,
+      "mutation": 950,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.91,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p63-m00999",
+      "position": 63,
+      "mutation": 999,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.967,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p64-m01000",
+      "position": 64,
+      "mutation": 1000,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.904,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p65-m01008",
+      "position": 65,
+      "mutation": 1008,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.957,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p66-m01013",
+      "position": 66,
+      "mutation": 1013,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.032,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p67-m01031",
+      "position": 67,
+      "mutation": 1031,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.014,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p68-m01034",
+      "position": 68,
+      "mutation": 1034,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.931,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p69-m01046",
+      "position": 69,
+      "mutation": 1046,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.929,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p70-m01052",
+      "position": 70,
+      "mutation": 1052,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.887,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p71-m01061",
+      "position": 71,
+      "mutation": 1061,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.941,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p72-m01074",
+      "position": 72,
+      "mutation": 1074,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.937,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p73-m01078",
+      "position": 73,
+      "mutation": 1078,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 0.916,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p74-m01080",
+      "position": 74,
+      "mutation": 1080,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.011,
+      "matched": true
+     },
+     {
+      "name": "shareddb_reuse-c08-p75-m01083",
+      "position": 75,
+      "mutation": 1083,
+      "rc": 1,
+      "stats": null,
+      "causes": [
+       "Domain too long"
+      ],
+      "db_entries_before": 1,
+      "mutant_written": true,
+      "mutant_sha256_matches_run_meta": true,
+      "seconds": 1.365,
+      "matched": true
+     }
+    ]
+   }
+  },
+  "matched": true
+ },
+ "analysis": {
+  "exit_codes": [
+   0,
+   0
+  ],
+  "out": [
+   "results/run-12-analysis-rerun/analysis.json",
+   "results/run-12-analysis-rerun-a9/analysis.json"
+  ],
+  "inputs_copied_byte_equal": {
+   "sessions.jsonl": true,
+   "run-meta.json": true
+  },
+  "values_compared": 560,
+  "matched": false
+ },
+ "compared": [
+  "sessions: exit code, totalcalls, validcount, foundidx (or no statistics block), causes, for 30 drawn default sessions and every session of 2 drawn chains; for chains also the database file count before each session and the written mutant's sha256 against run-meta",
+  "analysis: every value of results/run-12/analysis.json and results/run-12-a9/analysis.json"
+ ],
+ "excluded_fields": [
+  "per-test time and session seconds (times are not compared)",
+  "absolute paths (a fresh copy per session or chain)"
+ ],
+ "tolerances": {
+  "sessions": "exact",
+  "analysis": "exact"
+ },
+ "matched": false,
+ "differences": [
+  {
+   "path": "a8:analysis.json.run",
+   "kind": "value",
+   "run12": "run-12",
+   "rerun": "run-12-analysis-rerun"
+  },
+  {
+   "path": "a9:analysis.json.run",
+   "kind": "value",
+   "run12": "run-12",
+   "rerun": "run-12-analysis-rerun"
+  }
+ ]
+}

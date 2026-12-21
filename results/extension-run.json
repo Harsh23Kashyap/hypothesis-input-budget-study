@@ -1,0 +1,48 @@
+{
+ "ran": true,
+ "command": "cd <workspace>/toolkit && python3 -m prt heavy -- <workspace>/projects/study-297/environment/.venv/bin/python <workspace>/projects/study-297/scripts/receipt_run.py run-1  (receipt_run.py calls: <workspace>/projects/study-297/environment/.venv/bin/python <workspace>/projects/study-297/scripts/run_study.py --package <workspace>/projects/study-297 --run run-1 --sweep <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv --detections <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/tested_detections.csv)",
+ "started": "2026-12-09T06:25:51+0530",
+ "finished": "2026-12-09T06:32:57+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/run-1/baseline.json",
+  "results/run-1/primary.json",
+  "results/run-1/secondary.json",
+  "results/run-1/run-meta.json",
+  "results/run-1/progress.jsonl",
+  "results/run-1-decision.json"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "results/receipts/run-1.json.gz"
+ ],
+ "evidence_label": "actual local execution (released-output replay of the sweep)",
+ "seal_checked": true,
+ "primary_result": {
+  "endpoint": "|error(Goel-Okumoto)| - |error(sBG)|, c = 100, H = 500, percentage points",
+  "point": 6.85,
+  "ci95": [
+   -5.31,
+   9.83
+  ],
+  "B": 2000,
+  "seed": 0,
+  "target_met": false,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.49,
+  "ci95": [
+   -5.33,
+   18.42
+  ],
+  "half_width": 11.88,
+  "target": "|error| <= 3.0",
+  "target_met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": false
+ },
+ "missed_protocol_expectations": [
+  "seed stability: sBG interval endpoints moved up to 1.28 points across seeds 1 to 4 (B = 1,000) against the 0.5 expected; D(Goel-Okumoto) up to 0.54"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "label": "clean rerun",
+ "run": "run-2",
+ "compared_against": "run-1",
+ "environment": "fresh venv environment/.venv-rerun from environment/uv.lock (uv sync --frozen --no-cache, UV_NO_CACHE=1); python -B with PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX pointed at an empty directory, PYTHONNOUSERSITE=1",
+ "commands": [
+  "cd environment && UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=<pkg>/environment/.venv-rerun uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && python3 -m prt heavy -- python3 <pkg>/validate/rerun_clean.py run-2",
+  "<workspace>/projects/study-297/environment/.venv-rerun/bin/python -B <workspace>/projects/study-297/scripts/run_study.py --package <workspace>/projects/study-297 --run run-2 --sweep <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv --detections <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/tested_detections.csv"
+ ],
+ "started": "2026-12-09T06:54:08+0530",
+ "finished": "2026-12-09T07:02:40+0530",
+ "exit_code": 0,
+ "seconds": 511.719,
+ "receipt": "results/receipts/run-2.json.gz",
+ "compared": [
+  "results/run-2/baseline.json vs results/run-1/baseline.json (every field)",
+  "results/run-2/primary.json vs results/run-1/primary.json (every field)",
+  "results/run-2/secondary.json vs results/run-1/secondary.json (every field)",
+  "progress.jsonl step records",
+  "run-meta.json (versions, smoke flag)"
+ ],
+ "fields_compared": {
+  "exact": 243,
+  "tol": 675,
+  "other": 132
+ },
+ "excluded_fields": [
+  "run-meta.json seconds",
+  "progress.jsonl t and seconds"
+ ],
+ "tolerances": {
+  "bootstrap intervals (paths under ci95, bootstrap, seed_stability)": "exact",
+  "other numbers": "absolute 1e-09",
+  "strings, booleans, keys, list lengths": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

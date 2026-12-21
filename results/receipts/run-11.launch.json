@@ -1,0 +1,9 @@
+{
+ "run": "run-11",
+ "cwd": "<workspace>/toolkit",
+ "command": "PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment7.py --run run-11 --reach-sessions 100 --workers 6",
+ "launched": "2026-12-11T12:05:18+0530",
+ "pid": 65418,
+ "log": "private/scratch/a7/run-11.log",
+ "exit_code_file": "private/scratch/a7/run-11.exit"
+}

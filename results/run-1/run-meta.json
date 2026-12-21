@@ -1,0 +1,7 @@
+{
+ "smoke": false,
+ "seconds": 424.1,
+ "python": "3.12.13",
+ "numpy": "2.2.6",
+ "pandas": "2.2.3"
+}

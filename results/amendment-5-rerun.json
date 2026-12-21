@@ -1,0 +1,1794 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-5.md",
+ "compared_against": "results/run-9",
+ "environment": "fresh venvs, uv cache off (UV_NO_CACHE=1, --no-cache): environment/a3/.venv-rerun-a5 from environment/a3/freeze.txt (uv pip install --no-deps), environment/.venv-rerun-a5 from environment/uv.lock (uv sync --frozen); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; pytest cache provider off; example database off through scripts/a3_profile.py; a fresh hyperlink copy per session",
+ "idna_in_fresh_venv": "2.10",
+ "started": "2026-12-11T01:48:14+0530",
+ "finished": "2026-12-11T01:49:04+0530",
+ "commands": [
+  "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+  "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a5",
+  "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a5/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+  "uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- python3 validate/rerun_clean_a5.py",
+  "mutant arm: <fresh a3 venv>/bin/python -B validate/a3_mutant_driver.py <copy> <file> <local>",
+  "per session: <fresh a3 venv>/bin/python -B -m pytest -p a3_profile -p no:cacheprovider -q -o addopts= --hypothesis-show-statistics --hypothesis-seed=<seed rule> src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a5/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment5.py --run run-9 --out <workspace>/projects/study-297/results/run-9-analysis-rerun/analysis.json"
+ ],
+ "build": {
+  "ok": true,
+  "fresh_freeze_equals_freeze_txt": true,
+  "steps": [
+   {
+    "cmd": "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+    "rc": 0,
+    "head": "67bd0b83fb79dfd3bbf0a7958d8d966deced819c"
+   },
+   {
+    "cmd": "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a5",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a5\nActivate with: source <workspace>/projects/study-297/environment/a3/.venv-rerun-a5/bin/activate\n"
+   },
+   {
+    "cmd": "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a5/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using Python 3.12.13 environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a5\nResolved 16 packages in 1.84s\n   Building hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n   Building mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n   Building glob2==0.7\n      Built mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n      Built hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n      Built glob2==0.7\nPrepared 16 packages in 858ms\nInstalled 16 packages in 1.78s\n + attrs==25.1.0\n + click==8.1.7\n + glob2==0.7\n + hypothesis==6.123.4 (from file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python)\n + idna==2.10\n + iniconfig==2.0.0\n + junit-xml==1.9\n + mutmut==2.5.1 (from file://<workspace>/cache/src/saviravi__mutmut)\n + packaging==24.1\n + parso==0.8.4\n + pluggy==1.5.0\n + pony==0.7.19\n + pytest==8.3.3\n + six==1.17.0\n + sortedcontainers==2.4.0\n + toml==0.10.2\n"
+   },
+   {
+    "cmd": "uv sync --frozen --no-cache --python 3.12",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: .venv-rerun-a5\nDownloading pygments (1.2MiB)\nDownloading numpy (4.8MiB)\nDownloading scipy (21.4MiB)\nDownloading pandas (10.8MiB)\n Downloaded pygments\n Downloaded numpy\n Downloaded pandas\n Downloaded scipy\nPrepared 11 packages in 2.62s\nInstalled 11 packages in 1.23s\n + iniconfig==2.3.1\n + numpy==2.2.6\n + packaging==26.4\n + pandas==2.2.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==8.4.2\n + python-dateutil==4.0.0\n + pytz==2026.6\n + scipy==1.15.3\n + tzdata==2026.6\n"
+   }
+  ]
+ },
+ "sessions": {
+  "drawn_with": "random.Random(5).sample(sorted (mutation, pair) keys, 30)",
+  "population_pairs": 1500,
+  "drawn": [
+   [
+    1000,
+    16
+   ],
+   [
+    435,
+    4
+   ],
+   [
+    544,
+    15
+   ],
+   [
+    1061,
+    15
+   ],
+   [
+    1031,
+    16
+   ],
+   [
+    889,
+    6
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    780,
+    14
+   ],
+   [
+    425,
+    11
+   ],
+   [
+    1031,
+    10
+   ],
+   [
+    146,
+    7
+   ],
+   [
+    332,
+    2
+   ],
+   [
+    305,
+    12
+   ],
+   [
+    597,
+    2
+   ],
+   [
+    799,
+    1
+   ],
+   [
+    425,
+    5
+   ],
+   [
+    597,
+    20
+   ],
+   [
+    897,
+    14
+   ],
+   [
+    299,
+    9
+   ],
+   [
+    934,
+    16
+   ],
+   [
+    18,
+    7
+   ],
+   [
+    1083,
+    18
+   ],
+   [
+    401,
+    4
+   ],
+   [
+    618,
+    16
+   ],
+   [
+    459,
+    13
+   ],
+   [
+    368,
+    13
+   ],
+   [
+    605,
+    18
+   ],
+   [
+    332,
+    7
+   ],
+   [
+    234,
+    8
+   ],
+   [
+    324,
+    5
+   ]
+  ],
+  "workers": 6,
+  "sessions_rerun": 60,
+  "identical_pairs_run9": 30,
+  "identical_pairs_rerun": 30,
+  "matched_count": 60,
+  "matched": true,
+  "results": [
+   {
+    "name": "wt-m01000-j16",
+    "arm": "wt",
+    "mutation": 1000,
+    "pair": 16,
+    "seed": 11520849486102,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.358,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 437,
+     "validcount": 345,
+     "foundidx": 345
+    },
+    "rerun": {
+     "totalcalls": 437,
+     "validcount": 345,
+     "foundidx": 345
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m01000-j16",
+    "arm": "mutant",
+    "mutation": 1000,
+    "pair": 16,
+    "seed": 11520849486102,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.533,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 437,
+     "validcount": 345,
+     "foundidx": 345
+    },
+    "rerun": {
+     "totalcalls": 437,
+     "validcount": 345,
+     "foundidx": 345
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "df67511632e659e9c4ff9c2bcf1639861ac573d69f6f8f19c76fc839559d4ec3",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00435-j04",
+    "arm": "wt",
+    "mutation": 435,
+    "pair": 4,
+    "seed": 176479475170535,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 2.817,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 624,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 624,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00435-j04",
+    "arm": "mutant",
+    "mutation": 435,
+    "pair": 4,
+    "seed": 176479475170535,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.049,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 624,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 624,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "01673366a5435ce66b1c75a22657433b2a08c22fc0a59c6ea9b1181b89fe7d14",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00544-j15",
+    "arm": "wt",
+    "mutation": 544,
+    "pair": 15,
+    "seed": 151747374241210,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 2.843,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 603,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 603,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00544-j15",
+    "arm": "mutant",
+    "mutation": 544,
+    "pair": 15,
+    "seed": 151747374241210,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.059,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 603,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 603,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "defab3022dbbb216c39ebbef201930b1edbea6e7cacec8de2c15b1aa2f3a92d0",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m01061-j15",
+    "arm": "wt",
+    "mutation": 1061,
+    "pair": 15,
+    "seed": 94559899177140,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.347,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 450,
+     "validcount": 377,
+     "foundidx": 377
+    },
+    "rerun": {
+     "totalcalls": 450,
+     "validcount": 377,
+     "foundidx": 377
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m01061-j15",
+    "arm": "mutant",
+    "mutation": 1061,
+    "pair": 15,
+    "seed": 94559899177140,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.366,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 450,
+     "validcount": 377,
+     "foundidx": 377
+    },
+    "rerun": {
+     "totalcalls": 450,
+     "validcount": 377,
+     "foundidx": 377
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "d3cd36eb6e7fac0e4f91f9bd1921b59d842ca293032ab51978501ecb05740aef",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m01031-j16",
+    "arm": "wt",
+    "mutation": 1031,
+    "pair": 16,
+    "seed": 47686219852075,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.581,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 253,
+     "validcount": 200,
+     "foundidx": 200
+    },
+    "rerun": {
+     "totalcalls": 253,
+     "validcount": 200,
+     "foundidx": 200
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m01031-j16",
+    "arm": "mutant",
+    "mutation": 1031,
+    "pair": 16,
+    "seed": 47686219852075,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.548,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 253,
+     "validcount": 200,
+     "foundidx": 200
+    },
+    "rerun": {
+     "totalcalls": 253,
+     "validcount": 200,
+     "foundidx": 200
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "eb1f9ffb7641fba426a62d704020f50a749ee38195203a3c08ca55c51f2a89f3",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00889-j06",
+    "arm": "wt",
+    "mutation": 889,
+    "pair": 6,
+    "seed": 233574205622222,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.698,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 581,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 581,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00889-j06",
+    "arm": "mutant",
+    "mutation": 889,
+    "pair": 6,
+    "seed": 233574205622222,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.664,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 581,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 581,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "66f824b2ab3903a2937ef3309ee0e43bd87d29c73c5b9ea89cb71d11a7284849",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00022-j20",
+    "arm": "wt",
+    "mutation": 22,
+    "pair": 20,
+    "seed": 198160285428001,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.689,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 588,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "rerun": {
+     "totalcalls": 588,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00022-j20",
+    "arm": "mutant",
+    "mutation": 22,
+    "pair": 20,
+    "seed": 198160285428001,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.561,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 588,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "rerun": {
+     "totalcalls": 588,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "ebccc86f382335448206aae158a6836b00322151f63b026fed691c355592bb78",
+     "file_mutants": 25
+    }
+   },
+   {
+    "name": "wt-m00780-j14",
+    "arm": "wt",
+    "mutation": 780,
+    "pair": 14,
+    "seed": 126655706413541,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.584,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 576,
+     "validcount": 481,
+     "foundidx": 481
+    },
+    "rerun": {
+     "totalcalls": 576,
+     "validcount": 481,
+     "foundidx": 481
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00780-j14",
+    "arm": "mutant",
+    "mutation": 780,
+    "pair": 14,
+    "seed": 126655706413541,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.541,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 576,
+     "validcount": 481,
+     "foundidx": 481
+    },
+    "rerun": {
+     "totalcalls": 576,
+     "validcount": 481,
+     "foundidx": 481
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "a12417e3b286798cc03b4407fd64e246fc84e2524e51b66a3dfc517d3fc1b1f5",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00425-j11",
+    "arm": "wt",
+    "mutation": 425,
+    "pair": 11,
+    "seed": 43992405101144,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.441,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 604,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 604,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00425-j11",
+    "arm": "mutant",
+    "mutation": 425,
+    "pair": 11,
+    "seed": 43992405101144,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.366,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 604,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 604,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "112033dab70a8c17393a18906596806236c4e2e8b5619e5338ad6f4aa5261bf3",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m01031-j10",
+    "arm": "wt",
+    "mutation": 1031,
+    "pair": 10,
+    "seed": 169221237762705,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.08,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 575,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 575,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m01031-j10",
+    "arm": "mutant",
+    "mutation": 1031,
+    "pair": 10,
+    "seed": 169221237762705,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 2.948,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 575,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 575,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "eb1f9ffb7641fba426a62d704020f50a749ee38195203a3c08ca55c51f2a89f3",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00146-j07",
+    "arm": "wt",
+    "mutation": 146,
+    "pair": 7,
+    "seed": 80666053114093,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.036,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 599,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 599,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00146-j07",
+    "arm": "mutant",
+    "mutation": 146,
+    "pair": 7,
+    "seed": 80666053114093,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.245,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 599,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 599,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "8b8223447dd823cc868c58a88ae71b28e3a3f125c1b0a1ffeb6194b1cd6dd2cd",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00332-j02",
+    "arm": "wt",
+    "mutation": 332,
+    "pair": 2,
+    "seed": 116487655776539,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.195,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 613,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 613,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00332-j02",
+    "arm": "mutant",
+    "mutation": 332,
+    "pair": 2,
+    "seed": 116487655776539,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.513,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 613,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 613,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "1279d8720fe82a050917faf52b43d3dec2fc534c802a1f01f15d7925d8344c4b",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00305-j12",
+    "arm": "wt",
+    "mutation": 305,
+    "pair": 12,
+    "seed": 83642202394821,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.39,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00305-j12",
+    "arm": "mutant",
+    "mutation": 305,
+    "pair": 12,
+    "seed": 83642202394821,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.579,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "155c5191d0620869245e3f8b4e174a3ba5d98205f4fa11eb2ee2b301692ee3e4",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00597-j02",
+    "arm": "wt",
+    "mutation": 597,
+    "pair": 2,
+    "seed": 180743370281778,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.462,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 602,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 602,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00597-j02",
+    "arm": "mutant",
+    "mutation": 597,
+    "pair": 2,
+    "seed": 180743370281778,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.664,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 602,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 602,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "d2509be9fed30b0596cc64a4025ef3bc0ccf582a2afae57d4db808a8ca1e154e",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00799-j01",
+    "arm": "wt",
+    "mutation": 799,
+    "pair": 1,
+    "seed": 98656849219105,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.509,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 238,
+     "validcount": 188,
+     "foundidx": 188
+    },
+    "rerun": {
+     "totalcalls": 238,
+     "validcount": 188,
+     "foundidx": 188
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00799-j01",
+    "arm": "mutant",
+    "mutation": 799,
+    "pair": 1,
+    "seed": 98656849219105,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.958,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 238,
+     "validcount": 188,
+     "foundidx": 188
+    },
+    "rerun": {
+     "totalcalls": 238,
+     "validcount": 188,
+     "foundidx": 188
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "d95e28005075ea7eafbb5afe045a01d0c96e481042599bb546bdd0cfec1089dd",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00425-j05",
+    "arm": "wt",
+    "mutation": 425,
+    "pair": 5,
+    "seed": 126857158525968,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.365,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 413,
+     "validcount": 344,
+     "foundidx": 344
+    },
+    "rerun": {
+     "totalcalls": 413,
+     "validcount": 344,
+     "foundidx": 344
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00425-j05",
+    "arm": "mutant",
+    "mutation": 425,
+    "pair": 5,
+    "seed": 126857158525968,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.011,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 413,
+     "validcount": 344,
+     "foundidx": 344
+    },
+    "rerun": {
+     "totalcalls": 413,
+     "validcount": 344,
+     "foundidx": 344
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "112033dab70a8c17393a18906596806236c4e2e8b5619e5338ad6f4aa5261bf3",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00597-j20",
+    "arm": "wt",
+    "mutation": 597,
+    "pair": 20,
+    "seed": 262339296741316,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.56,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 265,
+     "validcount": 217,
+     "foundidx": 217
+    },
+    "rerun": {
+     "totalcalls": 265,
+     "validcount": 217,
+     "foundidx": 217
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00597-j20",
+    "arm": "mutant",
+    "mutation": 597,
+    "pair": 20,
+    "seed": 262339296741316,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.444,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 265,
+     "validcount": 217,
+     "foundidx": 217
+    },
+    "rerun": {
+     "totalcalls": 265,
+     "validcount": 217,
+     "foundidx": 217
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "d2509be9fed30b0596cc64a4025ef3bc0ccf582a2afae57d4db808a8ca1e154e",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00897-j14",
+    "arm": "wt",
+    "mutation": 897,
+    "pair": 14,
+    "seed": 67828584935787,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.496,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00897-j14",
+    "arm": "mutant",
+    "mutation": 897,
+    "pair": 14,
+    "seed": 67828584935787,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.368,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 611,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "b6afd0b7b3f7e7c696dc4a088ae1426ea3d7ab122c607cff2e202abfecce81d4",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00299-j09",
+    "arm": "wt",
+    "mutation": 299,
+    "pair": 9,
+    "seed": 270661033135416,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.034,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 502,
+     "validcount": 421,
+     "foundidx": 421
+    },
+    "rerun": {
+     "totalcalls": 502,
+     "validcount": 421,
+     "foundidx": 421
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00299-j09",
+    "arm": "mutant",
+    "mutation": 299,
+    "pair": 9,
+    "seed": 270661033135416,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.026,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 502,
+     "validcount": 421,
+     "foundidx": 421
+    },
+    "rerun": {
+     "totalcalls": 502,
+     "validcount": 421,
+     "foundidx": 421
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "9cc69a0b32f18942a54aa05057b70ddd2a6a1a1dfca243c28fd2361cd0cbe5b4",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00934-j16",
+    "arm": "wt",
+    "mutation": 934,
+    "pair": 16,
+    "seed": 49353606312774,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.81,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 448,
+     "validcount": 374,
+     "foundidx": 374
+    },
+    "rerun": {
+     "totalcalls": 448,
+     "validcount": 374,
+     "foundidx": 374
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00934-j16",
+    "arm": "mutant",
+    "mutation": 934,
+    "pair": 16,
+    "seed": 49353606312774,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.741,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 448,
+     "validcount": 374,
+     "foundidx": 374
+    },
+    "rerun": {
+     "totalcalls": 448,
+     "validcount": 374,
+     "foundidx": 374
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "2fd8e75a2e0d7c4f2085434b86b16a1eadf8c23649e34dbae4321738cc543678",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00018-j07",
+    "arm": "wt",
+    "mutation": 18,
+    "pair": 7,
+    "seed": 143753240609989,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 1.887,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 174,
+     "validcount": 141,
+     "foundidx": 141
+    },
+    "rerun": {
+     "totalcalls": 174,
+     "validcount": 141,
+     "foundidx": 141
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00018-j07",
+    "arm": "mutant",
+    "mutation": 18,
+    "pair": 7,
+    "seed": 143753240609989,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 1.887,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 174,
+     "validcount": 141,
+     "foundidx": 141
+    },
+    "rerun": {
+     "totalcalls": 174,
+     "validcount": 141,
+     "foundidx": 141
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "0b5351ed2685f240114d9f364edeb0ae9ae5ed474486010c8f8a4a44fb3f01e1",
+     "file_mutants": 25
+    }
+   },
+   {
+    "name": "wt-m01083-j18",
+    "arm": "wt",
+    "mutation": 1083,
+    "pair": 18,
+    "seed": 151682594698582,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.184,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 608,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 608,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m01083-j18",
+    "arm": "mutant",
+    "mutation": 1083,
+    "pair": 18,
+    "seed": 151682594698582,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.206,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 608,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 608,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "84baef131e073107b8692295a635279556a4251ba26d904945e525d01d6702da",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00401-j04",
+    "arm": "wt",
+    "mutation": 401,
+    "pair": 4,
+    "seed": 27840431836436,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.242,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 621,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "rerun": {
+     "totalcalls": 621,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00401-j04",
+    "arm": "mutant",
+    "mutation": 401,
+    "pair": 4,
+    "seed": 27840431836436,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 3.298,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 621,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "rerun": {
+     "totalcalls": 621,
+     "validcount": 498,
+     "foundidx": 498
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "2a3bdcbcf31b80118fc62846dc2765a7df7d343803d6a0d0549535f5fa433bdd",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00618-j16",
+    "arm": "wt",
+    "mutation": 618,
+    "pair": 16,
+    "seed": 202758491151384,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.265,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 633,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 633,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00618-j16",
+    "arm": "mutant",
+    "mutation": 618,
+    "pair": 16,
+    "seed": 202758491151384,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.444,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 633,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 633,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "44c17c16925ef8e802beea01aaff3d47626904cc9fcced9d6eef93310a942dd0",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00459-j13",
+    "arm": "wt",
+    "mutation": 459,
+    "pair": 13,
+    "seed": 255453240557962,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 1.575,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 65,
+     "validcount": 51,
+     "foundidx": 51
+    },
+    "rerun": {
+     "totalcalls": 65,
+     "validcount": 51,
+     "foundidx": 51
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00459-j13",
+    "arm": "mutant",
+    "mutation": 459,
+    "pair": 13,
+    "seed": 255453240557962,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 1.628,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 65,
+     "validcount": 51,
+     "foundidx": 51
+    },
+    "rerun": {
+     "totalcalls": 65,
+     "validcount": 51,
+     "foundidx": 51
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "7ba6bde3ad04d8188e5c3bd5acd06ff7b13a428bc2beedb2e1c3be59c9073fd4",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00368-j13",
+    "arm": "wt",
+    "mutation": 368,
+    "pair": 13,
+    "seed": 77714009142859,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.91,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 416,
+     "validcount": 342,
+     "foundidx": 342
+    },
+    "rerun": {
+     "totalcalls": 416,
+     "validcount": 342,
+     "foundidx": 342
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00368-j13",
+    "arm": "mutant",
+    "mutation": 368,
+    "pair": 13,
+    "seed": 77714009142859,
+    "seed_matches_row": true,
+    "rc": 1,
+    "rc_run9": 1,
+    "timed_out": false,
+    "seconds": 2.876,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 416,
+     "validcount": 342,
+     "foundidx": 342
+    },
+    "rerun": {
+     "totalcalls": 416,
+     "validcount": 342,
+     "foundidx": 342
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "50ed5900380e9b328ee6b4f2e3e6fd9c3657c80e8a7604bfdf0636d921dd2c0d",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00605-j18",
+    "arm": "wt",
+    "mutation": 605,
+    "pair": 18,
+    "seed": 100403147077752,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.379,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 618,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 618,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00605-j18",
+    "arm": "mutant",
+    "mutation": 605,
+    "pair": 18,
+    "seed": 100403147077752,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.363,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 618,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 618,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "40404345fbca74cd262ae3f8f7f8ceadeecc86888108a274e70a4f558d721d42",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00332-j07",
+    "arm": "wt",
+    "mutation": 332,
+    "pair": 7,
+    "seed": 76589406924907,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.305,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 595,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 595,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00332-j07",
+    "arm": "mutant",
+    "mutation": 332,
+    "pair": 7,
+    "seed": 76589406924907,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.351,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 595,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 595,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "1279d8720fe82a050917faf52b43d3dec2fc534c802a1f01f15d7925d8344c4b",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00234-j08",
+    "arm": "wt",
+    "mutation": 234,
+    "pair": 8,
+    "seed": 269864706175418,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.385,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 589,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 589,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00234-j08",
+    "arm": "mutant",
+    "mutation": 234,
+    "pair": 8,
+    "seed": 269864706175418,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.015,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 589,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 589,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "0a4a3ccaa4ec29bf7c0c1a09d011eefdd5feeb8b9f0fe901c11144840b72f756",
+     "file_mutants": 950
+    }
+   },
+   {
+    "name": "wt-m00324-j05",
+    "arm": "wt",
+    "mutation": 324,
+    "pair": 5,
+    "seed": 184185008350435,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 3.019,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 614,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 614,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true
+   },
+   {
+    "name": "mutant-m00324-j05",
+    "arm": "mutant",
+    "mutation": 324,
+    "pair": 5,
+    "seed": 184185008350435,
+    "seed_matches_row": true,
+    "rc": 0,
+    "rc_run9": 0,
+    "timed_out": false,
+    "seconds": 2.526,
+    "test_file_sha256_matches_receipt": true,
+    "run9": {
+     "totalcalls": 614,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "rerun": {
+     "totalcalls": 614,
+     "validcount": 500,
+     "foundidx": null
+    },
+    "matched": true,
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_driver": {
+     "sha256": "0cd8d03fe5f91cc4f269aa15ba7d221c320bbb5f7e1b042c5b0979bc2e4b39d8",
+     "file_mutants": 950
+    }
+   }
+  ]
+ },
+ "analysis": {
+  "exit_code": 0,
+  "seconds": 4.923,
+  "out": "results/run-9-analysis-rerun/analysis.json",
+  "values_compared": 1538,
+  "matched": true,
+  "differences": []
+ },
+ "compared": [
+  "sessions: totalcalls, validcount, foundidx of test_hostnames_idn in both arms of 30 drawn run-9 pairs; test file sha256; mutated file sha256; seed",
+  "analysis: every value of results/run-9/analysis.json"
+ ],
+ "excluded_fields": [
+  "per-test time and session seconds (AMENDMENT-5: times are not compared)",
+  "pytest exit code recorded, not compared"
+ ],
+ "tolerances": {
+  "sessions": "exact",
+  "analysis": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

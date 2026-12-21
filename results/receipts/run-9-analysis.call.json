@@ -1,0 +1,16 @@
+{
+ "run": "run-9",
+ "command": [
+  "<workspace>/projects/study-297/environment/.venv/bin/python",
+  "-B",
+  "<workspace>/projects/study-297/scripts/analyze_amendment5.py",
+  "--run",
+  "run-9"
+ ],
+ "started": "2026-12-11T01:43:39+0530",
+ "finished": "2026-12-11T01:43:39+0530",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.282,
+ "receipt": "results/receipts/run-9-analysis.json.gz"
+}

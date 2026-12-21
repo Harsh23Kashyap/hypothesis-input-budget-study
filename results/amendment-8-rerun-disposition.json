@@ -1,0 +1,29 @@
+{
+ "record": "results/amendment-8-rerun.json",
+ "record_sha256": "826d73b8968f35f6b6fc47e9a006f0a82916871759d391e25182dedd486f4654",
+ "disposition": "non-match reported",
+ "written": "2026-12-12, after the record, which is not edited and not rerun",
+ "what_did_not_match": "2 of 560 compared analysis values: the top-level field 'run' of both analysis files reads 'run-12' in the originals and 'run-12-analysis-rerun' in the rerun. The sealed analysis scripts write their run-name argument into that field, and the rerun had to use a new run name, so these two values differ by construction. rerun_clean_a8.py should have excluded the field before it ran; it did not.",
+ "what_matched": {
+  "default_sessions": "30 of 30",
+  "shareddb_chain_7": "75 of 75",
+  "shareddb_reuse_chain_8": "75 of 75",
+  "analysis_values": "558 of 560 (every count, interval, label and list)"
+ },
+ "affected_claims": [],
+ "affected_claims_note": "No claim reads the 'run' field; every number, interval and label of results/run-12/analysis.json and results/run-12-a9/analysis.json was reproduced exactly.",
+ "differences": [
+  {
+   "path": "a8:analysis.json.run",
+   "kind": "value",
+   "run12": "run-12",
+   "rerun": "run-12-analysis-rerun"
+  },
+  {
+   "path": "a9:analysis.json.run",
+   "kind": "value",
+   "run12": "run-12",
+   "rerun": "run-12-analysis-rerun"
+  }
+ ]
+}

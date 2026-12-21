@@ -1,0 +1,8 @@
+{
+ "passed": true,
+ "checks": "34/34",
+ "corruptions": "30/30",
+ "seconds": 8.5,
+ "failed": [],
+ "not_rejected": []
+}

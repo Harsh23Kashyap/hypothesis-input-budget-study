@@ -1,0 +1,23 @@
+Using CPython 3.12.13
+Creating virtual environment at: .venv-rerun-a2
+Downloading pygments (1.2MiB)
+Downloading numpy (4.8MiB)
+Downloading pandas (10.8MiB)
+Downloading scipy (21.4MiB)
+ Downloaded pygments
+ Downloaded numpy
+ Downloaded pandas
+ Downloaded scipy
+Prepared 11 packages in 2.74s
+Installed 11 packages in 1.21s
+ + iniconfig==2.3.1
+ + numpy==2.2.6
+ + packaging==26.4
+ + pandas==2.2.3
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + scipy==1.15.3
+ + tzdata==2026.6

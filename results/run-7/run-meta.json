@@ -1,0 +1,66 @@
+{
+ "amendment": 3,
+ "run": "run-7",
+ "started": "2026-12-10T04:29:26+0530",
+ "runs": 20,
+ "workers": 6,
+ "python": "<workspace>/projects/study-297/environment/a3/.venv/bin/python",
+ "session_timeout_s": 600,
+ "identity_margin": 5,
+ "seed_rule": "int(sha256('amendment-3:<project>:<mutation>:<run>')[:12], 16)",
+ "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+ "freeze_txt_sha256": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+ "trees": {
+  "hpack": {
+   "commit": "02afcab28ca56eb5259904fd414baa89e9f50266",
+   "sha256": "195af51e2ca1e229d677a2941548cdc42a25f38c22a079b935305b870fa9a0a7"
+  },
+  "hyperlink": {
+   "commit": "ec7d17268809f89f044e04d71225d6a6e4df264d",
+   "sha256": "2025842a04feb3c6e87b55e6a17b84e54dd0ae4ed21c306568eb9dcf5a3630d5"
+  }
+ },
+ "tests": {
+  "hpack": [
+   "test/test_encode_decode.py::TestEncodingProperties::test_decode_either_succeeds_or_raises_error",
+   "test/test_encode_decode.py::TestEncodingProperties::test_decode_fails_for_invalid_prefixes",
+   "test/test_encode_decode.py::TestEncodingProperties::test_encode_decode_round_trips",
+   "test/test_encode_decode.py::TestEncodingProperties::test_encode_fails_for_invalid_prefixes",
+   "test/test_encode_decode.py::TestEncodingProperties::test_encode_fails_for_negative_integers",
+   "test/test_encode_decode.py::TestEncodingProperties::test_encode_positive_integer_always_valid",
+   "test/test_hpack.py::TestDictToIterable::test_ordering",
+   "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+   "test/test_huffman.py::TestHuffmanDecoder::test_huffman_decoder_properly_handles_all_bytestrings"
+  ],
+  "hyperlink": [
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_encoded_urls",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_long_idn_punycode",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_idn",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn_nolead",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_idna_text_min_max",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_idna_text_valid",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_paths",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_port_numbers_bounds",
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_port_numbers_bounds_allow_zero"
+  ]
+ },
+ "mapping_counts": {
+  "hpack": 26,
+  "hyperlink": 1
+ },
+ "file_mutant_counts": {
+  "hpack:src/hpack/hpack.py": 311,
+  "hpack:src/hpack/huffman.py": 62,
+  "hpack:src/hpack/huffman_constants.py": 516,
+  "hpack:src/hpack/huffman_table.py": 9495,
+  "hpack:src/hpack/table.py": 198,
+  "hyperlink:src/hyperlink/_socket.py": 25,
+  "hyperlink:src/hyperlink/_url.py": 950,
+  "hyperlink:src/hyperlink/hypothesis.py": 118
+ }
+}

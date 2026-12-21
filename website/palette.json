@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light body text",
+   "fg": "#16241B",
+   "bg": "#EEF3EC",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#445346",
+   "bg": "#EEF3EC",
+   "kind": "text"
+  },
+  {
+   "name": "light link text",
+   "fg": "#863803",
+   "bg": "#EEF3EC",
+   "kind": "text"
+  },
+  {
+   "name": "light primary button label",
+   "fg": "#F7FAF5",
+   "bg": "#863803",
+   "kind": "text"
+  },
+  {
+   "name": "light slate marks",
+   "fg": "#3F5D78",
+   "bg": "#EEF3EC",
+   "kind": "ui"
+  },
+  {
+   "name": "light text on sheet",
+   "fg": "#16241B",
+   "bg": "#F7FAF5",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on sheet",
+   "fg": "#445346",
+   "bg": "#F7FAF5",
+   "kind": "text"
+  },
+  {
+   "name": "light link on sheet",
+   "fg": "#863803",
+   "bg": "#F7FAF5",
+   "kind": "text"
+  },
+  {
+   "name": "light slate on sheet",
+   "fg": "#3F5D78",
+   "bg": "#F7FAF5",
+   "kind": "text"
+  },
+  {
+   "name": "light control border",
+   "fg": "#6F806F",
+   "bg": "#EEF3EC",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on sheet",
+   "fg": "#6F806F",
+   "bg": "#F7FAF5",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring",
+   "fg": "#863803",
+   "bg": "#EEF3EC",
+   "kind": "ui"
+  },
+  {
+   "name": "band text",
+   "fg": "#EAF1EA",
+   "bg": "#16241B",
+   "kind": "text"
+  },
+  {
+   "name": "band muted",
+   "fg": "#A3B3A5",
+   "bg": "#16241B",
+   "kind": "text"
+  },
+  {
+   "name": "band accent",
+   "fg": "#EF9365",
+   "bg": "#16241B",
+   "kind": "text"
+  },
+  {
+   "name": "band button label",
+   "fg": "#16241B",
+   "bg": "#EF9365",
+   "kind": "text"
+  },
+  {
+   "name": "band control border",
+   "fg": "#7E907F",
+   "bg": "#16241B",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text",
+   "fg": "#EAF1EA",
+   "bg": "#0F1912",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#A3B3A5",
+   "bg": "#0F1912",
+   "kind": "text"
+  },
+  {
+   "name": "dark link text",
+   "fg": "#EF9365",
+   "bg": "#0F1912",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary button label",
+   "fg": "#0F1912",
+   "bg": "#EF9365",
+   "kind": "text"
+  },
+  {
+   "name": "dark slate marks",
+   "fg": "#93B3CF",
+   "bg": "#0F1912",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on sheet",
+   "fg": "#EAF1EA",
+   "bg": "#18241A",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on sheet",
+   "fg": "#A3B3A5",
+   "bg": "#18241A",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on sheet",
+   "fg": "#EF9365",
+   "bg": "#18241A",
+   "kind": "text"
+  },
+  {
+   "name": "dark slate on sheet",
+   "fg": "#93B3CF",
+   "bg": "#18241A",
+   "kind": "text"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#7E907F",
+   "bg": "#0F1912",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on sheet",
+   "fg": "#7E907F",
+   "bg": "#18241A",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+{"matched": true, "sessions": 23, "by_phase": {"control": 20, "repro": 3}, "matched_count": 23, "control_test_time_hits_positive": 20, "hostnames_matched": 23, "versions_in_fresh_venv": ["2.10", "6.123.4", "3.12.13"]}

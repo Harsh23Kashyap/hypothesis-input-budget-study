@@ -1,0 +1,112 @@
+{
+ "pair_level": {
+  "n_units": 37247,
+  "endpoint": {
+   "found_by_cutoff": 1161,
+   "found_by_horizon": 1213,
+   "observed_additions": 52,
+   "observed_share": 0.957131079967024,
+   "models": {
+    "sbg": {
+     "predicted_additions": 33.511875996630316,
+     "predicted_share": 0.9719451294959541,
+     "error_pp": 1.4814049528930173,
+     "fit": {
+      "model": "sbg",
+      "a": 0.0006381816321933864,
+      "b": 0.3168172153209353,
+      "nll": 1589.3728227559252,
+      "at_bound": false
+     }
+    },
+    "goel_okumoto": {
+     "predicted_additions": 0.20151521802426942,
+     "predicted_share": 0.9998264597355555,
+     "error_pp": 4.2695379768531545,
+     "fit": {
+      "model": "goel_okumoto",
+      "a": 173.20151521802455,
+      "b": 0.0682459204163045,
+      "nll": -82.64004554242726,
+      "profiled": true,
+      "at_bound": false
+     }
+    },
+    "musa_okumoto": {
+     "predicted_additions": 53.073624419380025,
+     "predicted_share": 0.9562846738847803,
+     "error_pp": -0.08464060822436226,
+     "fit": {
+      "model": "musa_okumoto",
+      "lam": 63.5504046051755,
+      "th": 0.030397544322902592,
+      "nll": -151.47990606030544
+     }
+    },
+    "none": {
+     "predicted_additions": 0.0,
+     "predicted_share": 1.0,
+     "error_pp": 4.286892003297604,
+     "fit": {
+      "model": "none"
+     }
+    }
+   }
+  },
+  "bootstrap": {
+   "design": "stratified by project",
+   "B": 1000,
+   "seed": 0,
+   "ci95": {
+    "sbg": [
+     0.25473999347353526,
+     2.7338737096766055,
+     1000
+    ],
+    "goel_okumoto": [
+     3.166714991636417,
+     5.395060118385713,
+     1000
+    ],
+    "musa_okumoto": [
+     -1.285901537253244,
+     1.1780591723074383,
+     1000
+    ],
+    "none": [
+     3.2173122887828383,
+     5.4218659444479815,
+     1000
+    ],
+    "observed_share": [
+     0.9457813405555202,
+     0.9678268771121716,
+     1000
+    ],
+    "abs_err_minus_sbg": {
+     "goel_okumoto": [
+      2.261847017872505,
+      3.31436325564078,
+      1000
+     ],
+     "musa_okumoto": [
+      -1.7746775628510152,
+      1.0481649512934135,
+      1000
+     ],
+     "none": [
+      2.277440807708471,
+      3.3574684946131503,
+      1000
+     ]
+    }
+   }
+  },
+  "D_goel_okumoto": 2.788133023960137,
+  "D_ci95": [
+   2.261847017872505,
+   3.31436325564078
+  ],
+  "decision": "supported (fixed cohort)"
+ }
+}

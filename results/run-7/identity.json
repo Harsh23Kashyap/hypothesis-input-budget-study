@@ -1,0 +1,10785 @@
+{
+ "candidates": 379,
+ "sessions_ok": 379,
+ "scores": [
+  {
+   "index": 0,
+   "agree": 53,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 1,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 2,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 3,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 4,
+   "agree": 62,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 5,
+   "agree": 63,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 6,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 7,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 8,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 9,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 10,
+   "agree": 54,
+   "n": 98,
+   "orders": 2
+  },
+  {
+   "index": 11,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 12,
+   "agree": 62,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 13,
+   "agree": 63,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 14,
+   "agree": 54,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 15,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 16,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 17,
+   "agree": 54,
+   "n": 98,
+   "orders": 2
+  },
+  {
+   "index": 18,
+   "agree": 62,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 19,
+   "agree": 63,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 20,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 21,
+   "agree": 57,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 22,
+   "agree": 78,
+   "n": 98,
+   "orders": 2
+  },
+  {
+   "index": 23,
+   "agree": 79,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 24,
+   "agree": 78,
+   "n": 98,
+   "orders": 1
+  },
+  {
+   "index": 25,
+   "agree": 78,
+   "n": 98,
+   "orders": 2
+  }
+ ],
+ "choice": {
+  "index": 23,
+  "agree": 79,
+  "n": 98,
+  "lead": 1,
+  "confirmed": false
+ },
+ "mappings": [
+  {
+   "index": 0,
+   "orders": [
+    [
+     "src/hpack/struct.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     39
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     228
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     311
+    ],
+    "674": [
+     "src/hpack/table.py",
+     89
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "orders": [
+    [
+     "src/hpack/huffman.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     228
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     311
+    ],
+    "674": [
+     "src/hpack/table.py",
+     89
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "orders": [
+    [
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/struct.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     234
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     317
+    ],
+    "674": [
+     "src/hpack/table.py",
+     89
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "orders": [
+    [
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     234
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     317
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "orders": [
+    [
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/struct.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     234
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     317
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "orders": [
+    [
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/struct.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     234
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     317
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     112
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "orders": [
+    [
+     "src/hpack/struct.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/huffman.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     39
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     290
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     373
+    ],
+    "674": [
+     "src/hpack/table.py",
+     89
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "orders": [
+    [
+     "src/hpack/struct.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     39
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     290
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     373
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "orders": [
+    [
+     "src/hpack/struct.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     39
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     290
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     373
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "orders": [
+    [
+     "src/hpack/struct.py",
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/huffman.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     39
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     290
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     373
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     168
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/huffman.py",
+     "src/hpack/struct.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ],
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     89
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/huffman.py",
+     "src/hpack/table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/huffman.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/struct.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/huffman.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/struct.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     95
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     112
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/struct.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/struct.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/struct.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/huffman.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     151
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     168
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ],
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     3
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     64
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     292
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     547
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     696
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     900
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1212
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1269
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1362
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1365
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1448
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1473
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1599
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2079
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2414
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2429
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2494
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2530
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2585
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2630
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2648
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2863
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3098
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3191
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3242
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3455
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3496
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3545
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3568
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3575
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3616
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3865
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4186
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4698
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4720
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4790
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4830
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4862
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4914
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4919
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4991
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5082
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5214
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5292
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5436
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5603
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5606
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5610
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5710
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5823
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5839
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5946
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5987
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6028
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6268
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6415
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6427
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6956
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7068
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7117
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7142
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7269
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7321
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7360
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7396
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7918
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8026
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8203
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8224
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8396
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8434
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8546
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8669
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8703
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8724
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8839
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8874
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8924
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8954
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9037
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9198
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9264
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9279
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9362
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9376
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 18,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/struct.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 19,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/struct.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     9
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     70
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     298
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     304
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     553
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     702
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     906
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1218
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1275
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1368
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1371
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1454
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1479
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1605
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2085
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2420
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2435
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2488
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2500
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2536
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2591
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2636
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2654
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2869
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3104
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3197
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3248
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3461
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3502
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3551
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3574
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3581
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3591
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3622
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3690
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3871
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4192
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4704
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4726
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4796
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4836
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4868
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4920
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4925
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4931
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     4997
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5088
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5220
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5298
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5442
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5609
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5612
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5616
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5716
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5829
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5845
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     5952
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     5993
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6034
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6274
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6421
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6433
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     6962
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7074
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7123
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7148
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7275
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7327
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7366
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7402
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7924
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7930
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8032
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8209
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8230
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8402
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8440
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8552
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8675
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8709
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8730
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8845
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8880
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8930
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     8960
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9043
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9204
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9270
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9285
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9368
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9382
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     112
+    ]
+   }
+  },
+  {
+   "index": 20,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 21,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/huffman.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     65
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     126
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     127
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     354
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     609
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     758
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     962
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1274
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1331
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1424
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1427
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1510
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1535
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1661
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2141
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2476
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2491
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2544
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2556
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2592
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2647
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2692
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2710
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2925
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3160
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3253
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3304
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3517
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3558
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3579
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3607
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3630
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3637
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3647
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3678
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3746
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3927
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4248
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4760
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4782
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4852
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4892
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4924
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4976
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4981
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5053
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5144
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5276
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5354
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5498
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5665
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5668
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5672
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5772
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5885
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5901
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6008
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6049
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6090
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6330
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6477
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6489
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7018
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7130
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7179
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7204
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7331
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7383
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7422
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7458
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7980
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8088
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8265
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8286
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8458
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8496
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8608
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8731
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8765
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8786
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8901
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8936
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8986
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9016
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9099
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9260
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9326
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9341
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9424
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9438
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     168
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/struct.py",
+     "src/hpack/hpack.py"
+    ],
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman.py",
+     "src/hpack/hpack.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     132
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     133
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     366
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     615
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     764
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     968
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1280
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1337
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1430
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1433
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1516
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1541
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1667
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2147
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2497
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2550
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2562
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2598
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2653
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2698
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2716
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2931
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3166
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3259
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3310
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3564
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3613
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3636
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3643
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3653
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3752
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3933
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4254
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4766
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4788
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4858
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4898
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4930
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4982
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4993
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5059
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5150
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5282
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5360
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5504
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5671
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5674
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5678
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5778
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5891
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5907
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6014
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6055
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6096
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6336
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6483
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6495
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7024
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7136
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7185
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7210
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7337
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7389
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7428
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7464
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7992
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8094
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8271
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8292
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8464
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8502
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8614
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8737
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8771
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8792
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8907
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8942
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8992
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9022
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9105
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9266
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9332
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9347
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9430
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9444
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     106
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/huffman.py",
+     "src/hpack/hpack.py",
+     "src/hpack/struct.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     132
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     133
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     366
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     615
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     764
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     968
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1280
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1337
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1430
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1433
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1516
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1541
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1667
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2147
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2497
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2550
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2562
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2598
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2653
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2698
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2716
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2931
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3166
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3259
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3310
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3564
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3613
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3636
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3643
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3653
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3752
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3933
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4254
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4766
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4788
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4858
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4898
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4930
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4982
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4993
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5059
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5150
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5282
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5360
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5504
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5671
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5674
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5678
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5778
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5891
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5907
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6014
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6055
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6096
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6336
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6483
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6495
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7024
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7136
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7185
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7210
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7337
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7389
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7428
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7464
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7992
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8094
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8271
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8292
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8464
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8502
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8614
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8737
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8771
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8792
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8907
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8942
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8992
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9022
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9105
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9266
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9332
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9347
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9430
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9444
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     112
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/struct.py",
+     "src/hpack/hpack.py",
+     "src/hpack/huffman.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     132
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     133
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     366
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     615
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     764
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     968
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1280
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1337
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1430
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1433
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1516
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1541
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1667
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2147
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2497
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2550
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2562
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2598
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2653
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2698
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2716
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2931
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3166
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3259
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3310
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3564
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3613
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3636
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3643
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3653
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3752
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3933
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4254
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4766
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4788
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4858
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4898
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4930
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4982
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4993
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5059
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5150
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5282
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5360
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5504
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5671
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5674
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5678
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5778
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5891
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5907
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6014
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6055
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6096
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6336
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6483
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6495
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7024
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7136
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7185
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7210
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7337
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7389
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7428
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7464
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7992
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8094
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8271
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8292
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8464
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8502
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8614
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8737
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8771
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8792
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8907
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8942
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8992
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9022
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9105
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9266
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9332
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9347
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9430
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9444
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     168
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "orders": [
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/huffman.py",
+     "src/hpack/struct.py"
+    ],
+    [
+     "src/hpack/huffman_constants.py",
+     "src/hpack/table.py",
+     "src/hpack/huffman_table.py",
+     "src/hpack/hpack.py",
+     "src/hpack/struct.py",
+     "src/hpack/huffman.py"
+    ]
+   ],
+   "mapping": {
+    "46": [
+     "src/hpack/huffman_constants.py",
+     45
+    ],
+    "297": [
+     "src/hpack/huffman_constants.py",
+     296
+    ],
+    "380": [
+     "src/hpack/huffman_constants.py",
+     379
+    ],
+    "674": [
+     "src/hpack/table.py",
+     157
+    ],
+    "786": [
+     "src/hpack/huffman_table.py",
+     71
+    ],
+    "847": [
+     "src/hpack/huffman_table.py",
+     132
+    ],
+    "848": [
+     "src/hpack/huffman_table.py",
+     133
+    ],
+    "1075": [
+     "src/hpack/huffman_table.py",
+     360
+    ],
+    "1081": [
+     "src/hpack/huffman_table.py",
+     366
+    ],
+    "1330": [
+     "src/hpack/huffman_table.py",
+     615
+    ],
+    "1479": [
+     "src/hpack/huffman_table.py",
+     764
+    ],
+    "1683": [
+     "src/hpack/huffman_table.py",
+     968
+    ],
+    "1995": [
+     "src/hpack/huffman_table.py",
+     1280
+    ],
+    "2052": [
+     "src/hpack/huffman_table.py",
+     1337
+    ],
+    "2145": [
+     "src/hpack/huffman_table.py",
+     1430
+    ],
+    "2148": [
+     "src/hpack/huffman_table.py",
+     1433
+    ],
+    "2231": [
+     "src/hpack/huffman_table.py",
+     1516
+    ],
+    "2256": [
+     "src/hpack/huffman_table.py",
+     1541
+    ],
+    "2382": [
+     "src/hpack/huffman_table.py",
+     1667
+    ],
+    "2862": [
+     "src/hpack/huffman_table.py",
+     2147
+    ],
+    "3197": [
+     "src/hpack/huffman_table.py",
+     2482
+    ],
+    "3212": [
+     "src/hpack/huffman_table.py",
+     2497
+    ],
+    "3265": [
+     "src/hpack/huffman_table.py",
+     2550
+    ],
+    "3277": [
+     "src/hpack/huffman_table.py",
+     2562
+    ],
+    "3313": [
+     "src/hpack/huffman_table.py",
+     2598
+    ],
+    "3368": [
+     "src/hpack/huffman_table.py",
+     2653
+    ],
+    "3413": [
+     "src/hpack/huffman_table.py",
+     2698
+    ],
+    "3431": [
+     "src/hpack/huffman_table.py",
+     2716
+    ],
+    "3646": [
+     "src/hpack/huffman_table.py",
+     2931
+    ],
+    "3881": [
+     "src/hpack/huffman_table.py",
+     3166
+    ],
+    "3974": [
+     "src/hpack/huffman_table.py",
+     3259
+    ],
+    "4025": [
+     "src/hpack/huffman_table.py",
+     3310
+    ],
+    "4238": [
+     "src/hpack/huffman_table.py",
+     3523
+    ],
+    "4279": [
+     "src/hpack/huffman_table.py",
+     3564
+    ],
+    "4300": [
+     "src/hpack/huffman_table.py",
+     3585
+    ],
+    "4328": [
+     "src/hpack/huffman_table.py",
+     3613
+    ],
+    "4351": [
+     "src/hpack/huffman_table.py",
+     3636
+    ],
+    "4358": [
+     "src/hpack/huffman_table.py",
+     3643
+    ],
+    "4368": [
+     "src/hpack/huffman_table.py",
+     3653
+    ],
+    "4399": [
+     "src/hpack/huffman_table.py",
+     3684
+    ],
+    "4467": [
+     "src/hpack/huffman_table.py",
+     3752
+    ],
+    "4648": [
+     "src/hpack/huffman_table.py",
+     3933
+    ],
+    "4969": [
+     "src/hpack/huffman_table.py",
+     4254
+    ],
+    "5481": [
+     "src/hpack/huffman_table.py",
+     4766
+    ],
+    "5503": [
+     "src/hpack/huffman_table.py",
+     4788
+    ],
+    "5573": [
+     "src/hpack/huffman_table.py",
+     4858
+    ],
+    "5613": [
+     "src/hpack/huffman_table.py",
+     4898
+    ],
+    "5645": [
+     "src/hpack/huffman_table.py",
+     4930
+    ],
+    "5697": [
+     "src/hpack/huffman_table.py",
+     4982
+    ],
+    "5702": [
+     "src/hpack/huffman_table.py",
+     4987
+    ],
+    "5708": [
+     "src/hpack/huffman_table.py",
+     4993
+    ],
+    "5774": [
+     "src/hpack/huffman_table.py",
+     5059
+    ],
+    "5865": [
+     "src/hpack/huffman_table.py",
+     5150
+    ],
+    "5997": [
+     "src/hpack/huffman_table.py",
+     5282
+    ],
+    "6075": [
+     "src/hpack/huffman_table.py",
+     5360
+    ],
+    "6219": [
+     "src/hpack/huffman_table.py",
+     5504
+    ],
+    "6386": [
+     "src/hpack/huffman_table.py",
+     5671
+    ],
+    "6389": [
+     "src/hpack/huffman_table.py",
+     5674
+    ],
+    "6393": [
+     "src/hpack/huffman_table.py",
+     5678
+    ],
+    "6493": [
+     "src/hpack/huffman_table.py",
+     5778
+    ],
+    "6606": [
+     "src/hpack/huffman_table.py",
+     5891
+    ],
+    "6622": [
+     "src/hpack/huffman_table.py",
+     5907
+    ],
+    "6729": [
+     "src/hpack/huffman_table.py",
+     6014
+    ],
+    "6770": [
+     "src/hpack/huffman_table.py",
+     6055
+    ],
+    "6811": [
+     "src/hpack/huffman_table.py",
+     6096
+    ],
+    "7051": [
+     "src/hpack/huffman_table.py",
+     6336
+    ],
+    "7198": [
+     "src/hpack/huffman_table.py",
+     6483
+    ],
+    "7210": [
+     "src/hpack/huffman_table.py",
+     6495
+    ],
+    "7739": [
+     "src/hpack/huffman_table.py",
+     7024
+    ],
+    "7851": [
+     "src/hpack/huffman_table.py",
+     7136
+    ],
+    "7900": [
+     "src/hpack/huffman_table.py",
+     7185
+    ],
+    "7925": [
+     "src/hpack/huffman_table.py",
+     7210
+    ],
+    "8052": [
+     "src/hpack/huffman_table.py",
+     7337
+    ],
+    "8104": [
+     "src/hpack/huffman_table.py",
+     7389
+    ],
+    "8143": [
+     "src/hpack/huffman_table.py",
+     7428
+    ],
+    "8179": [
+     "src/hpack/huffman_table.py",
+     7464
+    ],
+    "8701": [
+     "src/hpack/huffman_table.py",
+     7986
+    ],
+    "8707": [
+     "src/hpack/huffman_table.py",
+     7992
+    ],
+    "8809": [
+     "src/hpack/huffman_table.py",
+     8094
+    ],
+    "8986": [
+     "src/hpack/huffman_table.py",
+     8271
+    ],
+    "9007": [
+     "src/hpack/huffman_table.py",
+     8292
+    ],
+    "9179": [
+     "src/hpack/huffman_table.py",
+     8464
+    ],
+    "9217": [
+     "src/hpack/huffman_table.py",
+     8502
+    ],
+    "9329": [
+     "src/hpack/huffman_table.py",
+     8614
+    ],
+    "9452": [
+     "src/hpack/huffman_table.py",
+     8737
+    ],
+    "9486": [
+     "src/hpack/huffman_table.py",
+     8771
+    ],
+    "9507": [
+     "src/hpack/huffman_table.py",
+     8792
+    ],
+    "9622": [
+     "src/hpack/huffman_table.py",
+     8907
+    ],
+    "9657": [
+     "src/hpack/huffman_table.py",
+     8942
+    ],
+    "9707": [
+     "src/hpack/huffman_table.py",
+     8992
+    ],
+    "9737": [
+     "src/hpack/huffman_table.py",
+     9022
+    ],
+    "9820": [
+     "src/hpack/huffman_table.py",
+     9105
+    ],
+    "9981": [
+     "src/hpack/huffman_table.py",
+     9266
+    ],
+    "10047": [
+     "src/hpack/huffman_table.py",
+     9332
+    ],
+    "10062": [
+     "src/hpack/huffman_table.py",
+     9347
+    ],
+    "10145": [
+     "src/hpack/huffman_table.py",
+     9430
+    ],
+    "10159": [
+     "src/hpack/huffman_table.py",
+     9444
+    ],
+    "10384": [
+     "src/hpack/hpack.py",
+     174
+    ]
+   }
+  }
+ ]
+}

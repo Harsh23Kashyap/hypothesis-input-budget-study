@@ -1,0 +1,23 @@
+main checks: 72 of 72 ok (922 s)
+corruption 'reorder: swap the two endpoints of the primary interval in primary.json': rejected=True (7 checks failed)
+corruption 'reorder: swap seeds 1 and 2 in decision.json seed-stability endpoints': rejected=True (1 checks failed)
+corruption 'reorder: reverse the row order of the released sweep CSV': rejected=True (1 checks failed)
+corruption 'score change: sBG error +0.05 points in primary.json': rejected=True (9 checks failed)
+corruption 'score change: primary interval lower end set to -0.1 in both files': rejected=True (5 checks failed)
+corruption 'score change: sBG pairwise seed spread -0.05 in decision.json': rejected=True (1 checks failed)
+corruption 'score change: one foundidx in the sweep set to 150': rejected=True (14 checks failed)
+corruption 'membership change: drop hpack from the strata in primary.json': rejected=True (2 checks failed)
+corruption 'membership change: move one unit from hpack to hyperlink in the strata': rejected=True (1 checks failed)
+corruption 'membership change: delete every hpack row from the sweep': rejected=True (23 checks failed)
+corruption 'label flip: one Killed row relabelled Survived': rejected=True (9 checks failed)
+corruption 'label flip: primary decision loses the fixed-cohort label': rejected=True (1 checks failed)
+corruption 'label flip: Musa-Okumoto vs sBG reversed -> tie': rejected=True (1 checks failed)
+corruption 'label flip: project-cluster interval beside relabelled supported': rejected=True (1 checks failed)
+corruption 'label flip: pair-level decision supported -> inconclusive': rejected=True (1 checks failed)
+corruption 'label flip: run-meta smoke false -> true': rejected=True (1 checks failed)
+corruption 'seal: AMENDMENT-2.md hash changed in the amendment 2 seal': rejected=True (2 checks failed)
+{
+ "passed": true,
+ "failed": [],
+ "not_rejected": []
+}

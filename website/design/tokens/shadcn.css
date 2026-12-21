@@ -1,0 +1,84 @@
+/* palette.py: brand #863803 oklch(0.4408 0.1208 46.62), anchor 800, drift 0.0, neutral hue 150.0, generated 2026-12-09 */
+/* shadcn/ui (Tailwind v4): replace the colour variables in app/globals.css or src/index.css. */
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.9859 0.0084 145.51);
+  --foreground: oklch(0.1918 0.0218 150.14);
+  --card: oklch(0.995 0.0034 145.55);
+  --card-foreground: oklch(0.1918 0.0218 150.14);
+  --popover: oklch(0.995 0.0034 145.55);
+  --popover-foreground: oklch(0.1918 0.0218 150.14);
+  --primary: oklch(0.4408 0.1208 46.62);
+  --primary-foreground: oklch(0.9859 0.0084 145.51);
+  --secondary: oklch(0.9662 0.0108 149.86);
+  --secondary-foreground: oklch(0.2454 0.0253 149.3);
+  --muted: oklch(0.9662 0.0108 149.86);
+  --muted-foreground: oklch(0.4703 0.0306 150.21);
+  --accent: oklch(0.9452 0.0267 47.22);
+  --accent-foreground: oklch(0.4408 0.1208 46.62);
+  --destructive: oklch(0.5645 0.1191 27.34);
+  --destructive-foreground: oklch(0.9859 0.0084 145.51);
+  --border: oklch(0.9242 0.0151 151.76);
+  --input: oklch(0.87 0.0198 147.82);
+  --ring: oklch(0.6617 0.1496 46.26);
+  --chart-1: oklch(0.6195 0.1203 46.93);
+  --chart-2: oklch(0.7212 0.1217 144.8);
+  --chart-3: oklch(0.5005 0.0899 234.73);
+  --chart-4: oklch(0.7995 0.1002 349.67);
+  --chart-5: oklch(0.4198 0.0818 95.09);
+}
+
+.dark {
+  --background: oklch(0.1918 0.0218 150.14);
+  --foreground: oklch(0.9859 0.0084 145.51);
+  --card: oklch(0.2454 0.0253 149.3);
+  --card-foreground: oklch(0.9859 0.0084 145.51);
+  --popover: oklch(0.2454 0.0253 149.3);
+  --popover-foreground: oklch(0.9859 0.0084 145.51);
+  --primary: oklch(0.7491 0.1271 46.74);
+  --primary-foreground: oklch(0.1918 0.0218 150.14);
+  --secondary: oklch(0.3054 0.0263 149.17);
+  --secondary-foreground: oklch(0.9859 0.0084 145.51);
+  --muted: oklch(0.3054 0.0263 149.17);
+  --muted-foreground: oklch(0.7206 0.0276 150.61);
+  --accent: oklch(0.3735 0.0959 46.81);
+  --accent-foreground: oklch(0.9452 0.0267 47.22);
+  --destructive: oklch(0.6492 0.1203 27.21);
+  --destructive-foreground: oklch(0.1918 0.0218 150.14);
+  --border: oklch(0.3054 0.0263 149.17);
+  --input: oklch(0.391 0.0298 150.39);
+  --ring: oklch(0.7491 0.1271 46.74);
+  --chart-1: oklch(0.6801 0.1215 46.57);
+  --chart-2: oklch(0.7801 0.1208 145.26);
+  --chart-3: oklch(0.5611 0.0903 234.71);
+  --chart-4: oklch(0.861 0.0847 350.09);
+  --chart-5: oklch(0.4789 0.0933 94.82);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}

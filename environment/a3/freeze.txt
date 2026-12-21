@@ -1,0 +1,16 @@
+attrs==25.1.0
+click==8.1.7
+glob2==0.7
+hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python
+idna==2.10
+iniconfig==2.0.0
+junit-xml==1.9
+mutmut @ file://<workspace>/cache/src/saviravi__mutmut
+packaging==24.1
+parso==0.8.4
+pluggy==1.5.0
+pony==0.7.19
+pytest==8.3.3
+six==1.17.0
+sortedcontainers==2.4.0
+toml==0.10.2

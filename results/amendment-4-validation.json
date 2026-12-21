@@ -1,0 +1,976 @@
+{
+ "label": "second implementation",
+ "amendment": "AMENDMENT-4.md",
+ "validated": "results/run-8/analysis.json",
+ "started": "2026-12-10T14:51:54+0530",
+ "seconds": 414.6,
+ "command": "environment/.venv/bin/python -B validate/validate_amendment4.py --out results/amendment-4-validation.json",
+ "imports": "numpy, scipy, toolkit prt.integrity, validate/validate_amendment3.py (receipt statistics parser, sweep reader, mutation table, sBG/Goel-Okumoto/Musa-Okumoto prediction formulas and the row-wise endpoint); nothing from src/ or scripts/",
+ "inputs": {
+  "run8_sessions_sha256": "d95caafef61ebf409732254de1b5fef9dd02b0fb253764e4fcc5162f9ac37bfa",
+  "run7_sessions_sha256": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71",
+  "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "run8_receipts": 400,
+  "run7_replicate_receipts": 3460
+ },
+ "tolerances": {
+  "E1, E2, E4 and S1 counts": "exact",
+  "Wilson intervals": "1e-12",
+  "E3 point values": "0.01 points",
+  "bootstrap and resampled intervals": "0.5 points (own resampling streams, so not bit-equal); at B 10,000 for all six error quantities; at B 2,000 for the three the sealed labels use (D, D(MO), sBG error), the other three reported per quantity without a gate because their 2.5/97.5 percentiles at B 2,000 carry more Monte Carlo spread than 0.5 points (seen at B 400 before this run: none error upper end 21.6 vs 19.6)"
+ },
+ "recomputed": {
+  "E1": {
+   "sessions_ok": 400,
+   "failures": 97,
+   "rate": {
+    "k": 97,
+    "n": 400,
+    "p": 0.2425,
+    "lo": 0.2030764095091307,
+    "hi": 0.286822422073032
+   },
+   "fail_within_100": {
+    "k": 10,
+    "n": 400,
+    "p": 0.025,
+    "lo": 0.013635091745936023,
+    "hi": 0.045401587871645666
+   },
+   "fail_after_100_within_500": {
+    "k": 87,
+    "n": 400,
+    "p": 0.2175,
+    "lo": 0.1798616207098898,
+    "hi": 0.2605128255889877
+   },
+   "share_of_failures_after_100": {
+    "k": 87,
+    "n": 97,
+    "p": 0.8969072164948454,
+    "lo": 0.8205423256074809,
+    "hi": 0.9430325066141896
+   },
+   "found_at_summary": {
+    "min": 65,
+    "median": 258,
+    "max": 492
+   },
+   "labels": {
+    "flaky_on_unmutated": "confirmed",
+    "mostly_after_100": "yes"
+   }
+  },
+  "E3_released_without_idn": {
+   "observed_additions": 25,
+   "D": 6.694044370223262,
+   "D_musa_okumoto": 1.0676739494702936,
+   "sbg_error_pp": 1.1139720811133347,
+   "goel_okumoto_error_pp": 7.808016451336597,
+   "musa_okumoto_error_pp": -2.1816460305836283
+  },
+  "E3_bootstrap_B2000": {
+   "D": {
+    "lo": -5.129646156207446,
+    "hi": 10.172844502268834,
+    "finite": 2000
+   },
+   "D_musa_okumoto": {
+    "lo": -4.1198385241188715,
+    "hi": 6.32124489726672,
+    "finite": 2000
+   },
+   "sbg_error_pp": {
+    "lo": -5.386120450691067,
+    "hi": 5.860034522938127,
+    "finite": 2000
+   },
+   "goel_okumoto_error_pp": {
+    "lo": -0.00017452237572018747,
+    "hi": 14.913377757609645,
+    "finite": 2000
+   },
+   "musa_okumoto_error_pp": {
+    "lo": -10.656833302788787,
+    "hi": 2.4720130887004905,
+    "finite": 2000
+   },
+   "none_error_pp": {
+    "lo": 0.0,
+    "hi": 19.565217391304344,
+    "finite": 2000
+   }
+  },
+  "E3_bootstrap_B10000": {
+   "D": {
+    "lo": -5.203500689395067,
+    "hi": 10.13683694577819,
+    "finite": 10000
+   },
+   "D_musa_okumoto": {
+    "lo": -4.093671546933599,
+    "hi": 6.262598128160691,
+    "finite": 10000
+   },
+   "sbg_error_pp": {
+    "lo": -5.371856126548702,
+    "hi": 6.017202977652465,
+    "finite": 10000
+   },
+   "goel_okumoto_error_pp": {
+    "lo": -0.0001511850848653906,
+    "hi": 15.093962984515947,
+    "finite": 10000
+   },
+   "musa_okumoto_error_pp": {
+    "lo": -10.55480365553948,
+    "hi": 2.5699342608789877,
+    "finite": 10000
+   },
+   "none_error_pp": {
+    "lo": 0.0,
+    "hi": 19.999999999999996,
+    "finite": 10000
+   }
+  },
+  "E3_labels_own_B2000": {
+   "primary": "inconclusive",
+   "sbg_accuracy": "accurate",
+   "sbg_half_width": 5.623077486814597,
+   "sbg_reliable": true,
+   "mo_sbg_tie": false
+  },
+  "E3_labels_own_B10000": {
+   "primary": "inconclusive",
+   "sbg_accuracy": "accurate",
+   "sbg_half_width": 5.694529552100583,
+   "sbg_reliable": true,
+   "mo_sbg_tie": false
+  },
+  "E3_run7": {
+   "runs_D_positive": 20,
+   "runs_sbg_within_3": 19,
+   "runs_mo_closer_than_sbg": 3,
+   "median": {
+    "observed_additions": 22.5,
+    "D": 6.580938247861878,
+    "D_musa_okumoto": 2.4830841159619146,
+    "sbg_error_pp": 0.4155558962695094,
+    "goel_okumoto_error_pp": 7.093182360388623,
+    "musa_okumoto_error_pp": -2.8986400122314238
+   },
+   "min": {
+    "observed_additions": 16,
+    "D": 2.4270885707883165,
+    "sbg_error_pp": -2.384531023326386
+   },
+   "max": {
+    "observed_additions": 33,
+    "D": 6.929641687108555,
+    "sbg_error_pp": 3.9520615839598427
+   }
+  },
+  "E4_released": {
+   "late_finds": 46,
+   "still_late": 25,
+   "after_500_or_never": 21,
+   "per_project": {
+    "hpack": {
+     "late": 22,
+     "still_late": 22
+    },
+    "hyperlink": {
+     "late": 24,
+     "still_late": 3
+    }
+   },
+   "survive_share": {
+    "k": 25,
+    "n": 46,
+    "p": 0.5434782608695652,
+    "lo": 0.4018018105980127,
+    "hi": 0.6784526621771542
+   },
+   "earlier_without_test": 0
+  },
+  "E4_run7_share_mean": {
+   "mean": 0.5975533369501502,
+   "lo": 0.5597599131919178,
+   "hi": 0.63522524048827
+  },
+  "S1": {
+   "ids": 73,
+   "sessions": 1435,
+   "idn_failures": 372,
+   "idn_failures_after_100": 323,
+   "rate": {
+    "k": 372,
+    "n": 1435,
+    "p": 0.25923344947735194,
+    "lo": 0.2372244526298104,
+    "hi": 0.2825280567492572
+   },
+   "difference": 0.016733449477351947,
+   "difference_ci95": {
+    "lo": -0.03186237067853172,
+    "hi": 0.06452797202797203
+   },
+   "label": "consistent with the unmutated rate"
+  },
+  "bootstrap_seconds": 396.4
+ },
+ "checks": [
+  {
+   "check": "all six seals intact",
+   "passed": true
+  },
+  {
+   "check": "sessions.jsonl sha256 equals analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "run-7 sessions.jsonl sha256 equals analysis inputs",
+   "passed": true
+  },
+  {
+   "check": "sweep sha256 equals analysis inputs and the released hash",
+   "passed": true
+  },
+  {
+   "check": "400 sessions, unique names, indices 1..400",
+   "passed": true
+  },
+  {
+   "check": "seed of every session follows the AMENDMENT-4 rule (row and receipt)",
+   "passed": true
+  },
+  {
+   "check": "every receipt runs exactly test_hostnames_idn",
+   "passed": true
+  },
+  {
+   "check": "one test-file hash across all receipts (same tree, no mutant)",
+   "passed": true
+  },
+  {
+   "check": "no duplicate statistics block in any receipt",
+   "passed": true
+  },
+  {
+   "check": "sessions.jsonl test stats equal the receipts' stdout",
+   "passed": true
+  },
+  {
+   "check": "found_at = foundidx + 1 in sessions.jsonl",
+   "passed": true
+  },
+  {
+   "check": "exit code 1 exactly when a failure is recorded",
+   "passed": true
+  },
+  {
+   "check": "run-end counts equal the receipts",
+   "passed": true,
+   "detail": {
+    "rc_counts": {
+     "0": 303,
+     "1": 97
+    }
+   }
+  },
+  {
+   "check": "run-meta names the test and the tree commit",
+   "passed": true
+  },
+  {
+   "check": "E1 sessions exact",
+   "passed": true,
+   "detail": [
+    400,
+    400
+   ]
+  },
+  {
+   "check": "E1 sessions_ok exact",
+   "passed": true,
+   "detail": [
+    400,
+    400
+   ]
+  },
+  {
+   "check": "E1 sessions_not_ok exact",
+   "passed": true,
+   "detail": [
+    0,
+    0
+   ]
+  },
+  {
+   "check": "E1 failures exact",
+   "passed": true,
+   "detail": [
+    97,
+    97
+   ]
+  },
+  {
+   "check": "E1 rate Wilson exact (1e-12)",
+   "passed": true,
+   "detail": [
+    {
+     "k": 97,
+     "n": 400,
+     "p": 0.2425,
+     "lo": 0.2030764095091307,
+     "hi": 0.286822422073032
+    },
+    {
+     "k": 97,
+     "n": 400,
+     "p": 0.2425,
+     "lo": 0.2030764095091307,
+     "hi": 0.286822422073032
+    }
+   ]
+  },
+  {
+   "check": "E1 fail_within_100 Wilson exact (1e-12)",
+   "passed": true,
+   "detail": [
+    {
+     "k": 10,
+     "n": 400,
+     "p": 0.025,
+     "lo": 0.013635091745936023,
+     "hi": 0.045401587871645666
+    },
+    {
+     "k": 10,
+     "n": 400,
+     "p": 0.025,
+     "lo": 0.013635091745936023,
+     "hi": 0.045401587871645666
+    }
+   ]
+  },
+  {
+   "check": "E1 fail_after_100_within_500 Wilson exact (1e-12)",
+   "passed": true,
+   "detail": [
+    {
+     "k": 87,
+     "n": 400,
+     "p": 0.2175,
+     "lo": 0.1798616207098898,
+     "hi": 0.2605128255889877
+    },
+    {
+     "k": 87,
+     "n": 400,
+     "p": 0.2175,
+     "lo": 0.1798616207098898,
+     "hi": 0.2605128255889877
+    }
+   ]
+  },
+  {
+   "check": "E1 share_of_failures_after_100 Wilson exact (1e-12)",
+   "passed": true,
+   "detail": [
+    {
+     "k": 87,
+     "n": 97,
+     "p": 0.8969072164948454,
+     "lo": 0.8205423256074809,
+     "hi": 0.9430325066141896
+    },
+    {
+     "k": 87,
+     "n": 97,
+     "p": 0.8969072164948454,
+     "lo": 0.8205423256074809,
+     "hi": 0.9430325066141896
+    }
+   ]
+  },
+  {
+   "check": "E1 failure input index list exact, session order",
+   "passed": true
+  },
+  {
+   "check": "E1 found_at summary exact",
+   "passed": true
+  },
+  {
+   "check": "E1 labels by the sealed rules",
+   "passed": true,
+   "detail": [
+    {
+     "flaky_on_unmutated": "confirmed",
+     "mostly_after_100": "yes"
+    },
+    {
+     "flaky_on_unmutated": "confirmed",
+     "mostly_after_100": "yes"
+    }
+   ]
+  },
+  {
+   "check": "E1 split: within 100 + after 100 = failures",
+   "passed": true
+  },
+  {
+   "check": "E2 one entry per failure, same sessions",
+   "passed": true
+  },
+  {
+   "check": "E2 exception sequence, first exception and message equal per failure",
+   "passed": true
+  },
+  {
+   "check": "E2 falsifying hostname and its char, byte and label counts equal per failure",
+   "passed": true
+  },
+  {
+   "check": "E2 approximate punycode length equal per failure (own punycode codec)",
+   "passed": true,
+   "detail": {
+    "equal": 97,
+    "of": 97
+   }
+  },
+  {
+   "check": "E2 every approximate encoded length is over 253 bytes",
+   "passed": true,
+   "detail": {
+    "min": 254,
+    "max": 299
+   }
+  },
+  {
+   "check": "E2 min and max approximate length",
+   "passed": true
+  },
+  {
+   "check": "E2 first-exception counts",
+   "passed": true
+  },
+  {
+   "check": "E2 label",
+   "passed": true,
+   "detail": [
+    "one cause in every failure",
+    "one cause in every failure"
+   ]
+  },
+  {
+   "check": "E3 released with_idn point values within 0.01 points",
+   "passed": true,
+   "detail": {
+    "max_diff": 4.293126299792505e-06
+   }
+  },
+  {
+   "check": "E3 released without_idn point values within 0.01 points",
+   "passed": true,
+   "detail": {
+    "max_diff": 2.000619456765662e-05
+   }
+  },
+  {
+   "check": "E3 late finds 46 with the test, recomputed without it",
+   "passed": true,
+   "detail": {
+    "with_idn": 46,
+    "without_idn": 25
+   }
+  },
+  {
+   "check": "E3 binned endpoint equals the row-wise endpoint (1e-4, optimiser tolerance)",
+   "passed": true,
+   "detail": 3.894665324466473e-06
+  },
+  {
+   "check": "E3 bootstrap clusters = 37 projects",
+   "passed": true
+  },
+  {
+   "check": "E3 bootstrap B 2,000 interval ends within 0.5 points for D, D_musa_okumoto, sbg_error_pp (own resampling stream)",
+   "passed": true,
+   "detail": {
+    "max_diff_gated": 0.21776287444160225,
+    "per_quantity_max_diff": {
+     "D": 0.20411367257910396,
+     "D_musa_okumoto": 0.1419774520848227,
+     "sbg_error_pp": 0.21776287444160225,
+     "goel_okumoto_error_pp": 0.33996487343633675,
+     "musa_okumoto_error_pp": 0.08859122019526522,
+     "none_error_pp": 0.03554581097686338
+    }
+   }
+  },
+  {
+   "check": "E3 bootstrap B 2,000 all replicates finite",
+   "passed": true
+  },
+  {
+   "check": "E3 B 2,000 labels by the PROTOCOL.md rules on the reported intervals",
+   "passed": true,
+   "detail": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.767494535505014,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  {
+   "check": "E3 B 2,000 labels on the own intervals agree",
+   "passed": true,
+   "detail": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.623077486814597,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  {
+   "check": "E3 bootstrap B 10,000 interval ends within 0.5 points for D, D_musa_okumoto, sbg_error_pp, goel_okumoto_error_pp, musa_okumoto_error_pp, none_error_pp (own resampling stream)",
+   "passed": true,
+   "detail": {
+    "max_diff_gated": 0.18018018018018012,
+    "per_quantity_max_diff": {
+     "D": 0.030353418365310247,
+     "D_musa_okumoto": 0.07804541214034533,
+     "sbg_error_pp": 0.08033716139760827,
+     "goel_okumoto_error_pp": 0.020373131550838863,
+     "musa_okumoto_error_pp": 0.02465411615454194,
+     "none_error_pp": 0.18018018018018012
+    }
+   }
+  },
+  {
+   "check": "E3 bootstrap B 10,000 all replicates finite",
+   "passed": true
+  },
+  {
+   "check": "E3 B 10,000 labels by the PROTOCOL.md rules on the reported intervals",
+   "passed": true,
+   "detail": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.636822343288914,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  {
+   "check": "E3 B 10,000 labels on the own intervals agree",
+   "passed": true,
+   "detail": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.694529552100583,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  {
+   "check": "identity D = |GO| - |sBG| (with_idn)",
+   "passed": true
+  },
+  {
+   "check": "identity D(MO) = |MO| - |sBG| (with_idn)",
+   "passed": true
+  },
+  {
+   "check": "identity D = |GO| - |sBG| (without_idn)",
+   "passed": true
+  },
+  {
+   "check": "identity D(MO) = |MO| - |sBG| (without_idn)",
+   "passed": true
+  },
+  {
+   "check": "E3 run-7 per-run values within 0.01 points (20 runs x 6)",
+   "passed": true,
+   "detail": {
+    "max_diff": 0.0004036120316310843
+   }
+  },
+  {
+   "check": "E3 run-7 per-run late finds exact",
+   "passed": true
+  },
+  {
+   "check": "E3 run-7 runs_D_positive",
+   "passed": true,
+   "detail": [
+    20,
+    20
+   ]
+  },
+  {
+   "check": "E3 run-7 runs_sbg_within_3",
+   "passed": true,
+   "detail": [
+    19,
+    19
+   ]
+  },
+  {
+   "check": "E3 run-7 runs_mo_closer_than_sbg",
+   "passed": true,
+   "detail": [
+    3,
+    3
+   ]
+  },
+  {
+   "check": "E3 run-7 medians within 0.01",
+   "passed": true
+  },
+  {
+   "check": "identity per run: D = |GO| - |sBG| (1e-9)",
+   "passed": true,
+   "detail": {
+    "runs_with_both_errors_positive": 13
+   }
+  },
+  {
+   "check": "E4 released counts exact",
+   "passed": true,
+   "detail": {
+    "late_finds": 46,
+    "still_late": 25,
+    "after_500_or_never": 21,
+    "per_project": {
+     "hpack": {
+      "late": 22,
+      "still_late": 22
+     },
+     "hyperlink": {
+      "late": 24,
+      "still_late": 3
+     }
+    },
+    "survive_share": {
+     "k": 25,
+     "n": 46,
+     "p": 0.5434782608695652,
+     "lo": 0.4018018105980127,
+     "hi": 0.6784526621771542
+    },
+    "earlier_without_test": 0
+   }
+  },
+  {
+   "check": "E4 split: still late + after 500 or never = 46",
+   "passed": true
+  },
+  {
+   "check": "E4 no late find moves earlier without the test",
+   "passed": true
+  },
+  {
+   "check": "E4 Wilson share exact",
+   "passed": true
+  },
+  {
+   "check": "E4 run-7 per-run late, still late, share exact",
+   "passed": true
+  },
+  {
+   "check": "E4 run-7 still late equals E3 late finds per run",
+   "passed": true
+  },
+  {
+   "check": "E4 run-7 share mean exact and interval within 0.5 points",
+   "passed": true,
+   "detail": [
+    {
+     "lo": 0.5597805318161743,
+     "hi": 0.6356763791135044,
+     "B": 10000,
+     "seed": 0,
+     "note": "resampling the 20 runs; run-to-run variation of 2 projects only"
+    },
+    {
+     "mean": 0.5975533369501502,
+     "lo": 0.5597599131919178,
+     "hi": 0.63522524048827
+    }
+   ]
+  },
+  {
+   "check": "S1 ids, sessions, failures exact",
+   "passed": true,
+   "detail": {
+    "ids": [
+     73,
+     73
+    ],
+    "sessions": [
+     1435,
+     1435
+    ],
+    "idn_failures": [
+     372,
+     372
+    ],
+    "idn_failures_after_100": [
+     323,
+     323
+    ]
+   }
+  },
+  {
+   "check": "S1 rate and difference exact",
+   "passed": true
+  },
+  {
+   "check": "S1 interval within 0.5 points",
+   "passed": true,
+   "detail": [
+    {
+     "lo": -0.031925773060796664,
+     "hi": 0.06462334178374958,
+     "B": 10000,
+     "seed": 0,
+     "method": "ids resampled with replacement; baseline sessions resampled as a binomial"
+    },
+    {
+     "lo": -0.03186237067853172,
+     "hi": 0.06452797202797203
+    }
+   ]
+  },
+  {
+   "check": "S1 label",
+   "passed": true
+  }
+ ],
+ "checks_passed": 69,
+ "checks_total": 69,
+ "corruption_tests": [
+  {
+   "kind": "reorder",
+   "corruption": "sessions.jsonl rows reversed (file rewritten)",
+   "rejected": true,
+   "caught_by": [
+    "sessions.jsonl sha256 equals analysis inputs"
+   ]
+  },
+  {
+   "kind": "reorder",
+   "corruption": "two entries of E1 failure_input_index swapped",
+   "rejected": true,
+   "caught_by": [
+    "E1 failure input index list exact, session order"
+   ]
+  },
+  {
+   "kind": "reorder",
+   "corruption": "run-7 per-run refits of runs 1 and 12 swapped",
+   "rejected": true,
+   "caught_by": [
+    "E3 run-7 per-run values within 0.01 points (20 runs x 6)",
+    "E3 run-7 per-run late finds exact"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "one failing session's foundidx +30 in sessions.jsonl",
+   "rejected": true,
+   "caught_by": [
+    "sessions.jsonl test stats equal the receipts' stdout"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "one failing receipt's foundidx moved inside 100",
+   "rejected": true,
+   "caught_by": [
+    "sessions.jsonl test stats equal the receipts' stdout",
+    "E1 fail_within_100 Wilson exact (1e-12)",
+    "E1 fail_after_100_within_500 Wilson exact (1e-12)",
+    "E1 share_of_failures_after_100 Wilson exact (1e-12)"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "released sBG error without the test +0.05 points",
+   "rejected": true,
+   "caught_by": [
+    "E3 released without_idn point values within 0.01 points",
+    "identity D = |GO| - |sBG| (without_idn)",
+    "identity D(MO) = |MO| - |sBG| (without_idn)"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "sealed-bootstrap D lower end +1.0 point",
+   "rejected": true,
+   "caught_by": [
+    "E3 bootstrap B 2,000 interval ends within 0.5 points for D, D_musa_okumoto, sbg_error_pp (own resampling stream)"
+   ]
+  },
+  {
+   "kind": "score change",
+   "corruption": "E1 Wilson lower bound +0.001",
+   "rejected": true,
+   "caught_by": [
+    "E1 rate Wilson exact (1e-12)",
+    "S1 rate and difference exact"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "one failing session dropped from sessions.jsonl",
+   "rejected": true,
+   "caught_by": [
+    "400 sessions, unique names, indices 1..400",
+    "run-end counts equal the receipts",
+    "E1 sessions exact",
+    "E1 sessions_ok exact"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "one session duplicated in sessions.jsonl",
+   "rejected": true,
+   "caught_by": [
+    "400 sessions, unique names, indices 1..400",
+    "run-end counts equal the receipts",
+    "E1 sessions exact",
+    "E1 sessions_ok exact"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "last E2 failure entry dropped",
+   "rejected": true,
+   "caught_by": [
+    "E2 one entry per failure, same sessions",
+    "E2 exception sequence, first exception and message equal per failure",
+    "E2 falsifying hostname and its char, byte and label counts equal per failure",
+    "E2 approximate punycode length equal per failure (own punycode codec)"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "a second test added to one receipt's command",
+   "rejected": true,
+   "caught_by": [
+    "every receipt runs exactly test_hostnames_idn"
+   ]
+  },
+  {
+   "kind": "membership change",
+   "corruption": "one extra hyperlink late find counted as surviving",
+   "rejected": true,
+   "caught_by": [
+    "E4 released counts exact"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "E1_failure_rate.labels.flaky_on_unmutated set to 'not confirmed'",
+   "rejected": true,
+   "caught_by": [
+    "E1 labels by the sealed rules"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "E1_failure_rate.labels.mostly_after_100 set to 'no'",
+   "rejected": true,
+   "caught_by": [
+    "E1 labels by the sealed rules"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "E2_cause.label set to 'more than one cause'",
+   "rejected": true,
+   "caught_by": [
+    "E2 label"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "E3_refit_without_idn.released.labels_sealed_rules_B_sealed.primary set to 'supported'",
+   "rejected": true,
+   "caught_by": [
+    "E3 B 2,000 labels by the PROTOCOL.md rules on the reported intervals",
+    "E3 B 2,000 labels on the own intervals agree"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "E3_refit_without_idn.released.labels_sealed_rules_B_large.sbg_reliable set to False",
+   "rejected": true,
+   "caught_by": [
+    "E3 B 10,000 labels by the PROTOCOL.md rules on the reported intervals",
+    "E3 B 10,000 labels on the own intervals agree"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "S1_mutant_sessions_vs_unmutated.label set to 'differs from the unmutated rate'",
+   "rejected": true,
+   "caught_by": [
+    "S1 label"
+   ]
+  },
+  {
+   "kind": "label flip",
+   "corruption": "one failure's first exception message changed",
+   "rejected": true,
+   "caught_by": [
+    "E2 exception sequence, first exception and message equal per failure",
+    "E2 label"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "analysis inputs sweep hash changed",
+   "rejected": true,
+   "caught_by": [
+    "sweep sha256 equals analysis inputs and the released hash"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "one receipt's test-file hash changed (a mutant or another tree)",
+   "rejected": true,
+   "caught_by": [
+    "one test-file hash across all receipts (same tree, no mutant)"
+   ]
+  },
+  {
+   "kind": "hash",
+   "corruption": "one session seed off the AMENDMENT-4 rule",
+   "rejected": true,
+   "caught_by": [
+    "seed of every session follows the AMENDMENT-4 rule (row and receipt)"
+   ]
+  }
+ ],
+ "corruptions_rejected": 23,
+ "corruptions_total": 23,
+ "notes": {
+  "amendment_3_identity_note_sign": {
+   "record": "results/amendment-3-run.json identity_note",
+   "text": "",
+   "finding": "reversed: with p = predicted share found by input 100 and both errors positive, D = |err_GO| - |err_sBG| = 100 * (p_GO - p_sBG); the record says sBG's minus Goel-Okumoto's. Noted, not edited.",
+   "check_on_released_without_idn": null,
+   "run7_runs_with_both_errors_positive_without_idn": 13
+  },
+  "C29": "the -3.28 Musa-Okumoto figure in C29 is a point estimate (D_musa_okumoto with the test, released sweep); its interval is not part of this validation; the claim text fix belongs to the findings stage",
+  "E2_cause_scope": "the logs show every failure raises idna.core.IDNAError 'Domain too long' first; the recomputed encoded lengths are approximations from Python's punycode codec, not the idna package's own output"
+ },
+ "passed": true
+}

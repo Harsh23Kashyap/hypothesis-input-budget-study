@@ -1,0 +1,23 @@
+{"t": "2026-12-09T22:05:55", "step": "loaded", "rows": 37247, "projects": 37, "mutations": 3219}
+{"t": "2026-12-09T22:06:13", "step": "primary_draws", "seed": 0, "done": 1000}
+{"t": "2026-12-09T22:06:33", "step": "primary_draws", "seed": 0, "done": 2000}
+{"t": "2026-12-09T22:06:52", "step": "primary_draws", "seed": 0, "done": 3000}
+{"t": "2026-12-09T22:07:12", "step": "primary_draws", "seed": 0, "done": 4000}
+{"t": "2026-12-09T22:07:31", "step": "primary_draws", "seed": 0, "done": 5000}
+{"t": "2026-12-09T22:07:50", "step": "primary_draws", "seed": 0, "done": 6000}
+{"t": "2026-12-09T22:08:10", "step": "primary_draws", "seed": 0, "done": 7000}
+{"t": "2026-12-09T22:08:30", "step": "primary_draws", "seed": 0, "done": 8000}
+{"t": "2026-12-09T22:08:51", "step": "primary_draws", "seed": 0, "done": 9000}
+{"t": "2026-12-09T22:09:10", "step": "primary_draws", "seed": 0, "done": 10000}
+{"t": "2026-12-09T22:09:10", "step": "primary", "seed": 0, "B": 10000}
+{"t": "2026-12-09T22:09:57", "step": "seed", "seed": 1, "B": 2000}
+{"t": "2026-12-09T22:10:35", "step": "seed", "seed": 2, "B": 2000}
+{"t": "2026-12-09T22:11:11", "step": "seed", "seed": 3, "B": 2000}
+{"t": "2026-12-09T22:12:02", "step": "seed", "seed": 4, "B": 2000}
+{"t": "2026-12-09T22:12:46", "step": "seed", "seed": 5, "B": 2000}
+{"t": "2026-12-09T22:13:22", "step": "seed", "seed": 6, "B": 2000}
+{"t": "2026-12-09T22:13:59", "step": "seed", "seed": 7, "B": 2000}
+{"t": "2026-12-09T22:14:43", "step": "seed", "seed": 8, "B": 2000}
+{"t": "2026-12-09T22:15:00", "step": "seed", "seed": 9, "B": 2000}
+{"t": "2026-12-09T22:15:13", "step": "pairs", "B": 1000}
+{"t": "2026-12-09T22:15:13", "step": "done", "seconds": 558.5}

@@ -1,0 +1,4145 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Using the notebook's own rule, 185, 257, 291 and 322 of 337 mutations are found within 1, 20, 100 and 350 inputs (54.9%, 76.3%, 86.4%, 95.5%); the paper reports 55%, 76%, 86% and 96%.",
+   "display_values": [
+    "185",
+    "257",
+    "291",
+    "322",
+    "337",
+    "1",
+    "20",
+    "100",
+    "350",
+    "54.9%",
+    "76.3%",
+    "86.4%",
+    "95.5%",
+    "55%",
+    "76%",
+    "86%",
+    "96%"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "All 12 Table 5 means are within 0.0005 of the paper's printed values.",
+   "display_values": [
+    "12",
+    "5",
+    "0.0005"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "46 of 337 mutations (13.6%) were first found between input 101 and input 500.",
+   "display_values": [
+    "46",
+    "337",
+    "13.6%",
+    "101",
+    "500"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "All 46 late finds come from 2 of the 26 projects with any find: hyperlink (24) and hpack (22).",
+   "display_values": [
+    "46",
+    "2",
+    "26",
+    "24",
+    "22"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Across projects (the sealed result): D = |error(Goel-Okumoto)| - |error(sBG)| = 6.85 points, 95% project-cluster interval -5.31 to 9.83 (B = 2,000, resampling stream 0), so the sealed decision is inconclusive. This is a bootstrap interval over the 37 projects, not a prediction interval for a new project, and only 2 projects carry late finds.",
+   "display_values": [
+    "6.85",
+    "95%",
+    "-5.31",
+    "9.83",
+    "2,000",
+    "0",
+    "37",
+    "2"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The validator's own bootstrap (B = 10,000, resampling stream 20261209) gives -5.19 to 9.97 for D, the same decision.",
+   "display_values": [
+    "10,000",
+    "20261209",
+    "-5.19",
+    "9.97"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "sBG predicts 22.4 more mutations from inputs 101 to 500 against 46 observed: a predicted share of 92.8% against the observed 86.4%, error +6.49 points, interval -5.33 to 18.42.",
+   "display_values": [
+    "22.4",
+    "101",
+    "500",
+    "46",
+    "92.8%",
+    "86.4%",
+    "+6.49",
+    "-5.33",
+    "18.42"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Across projects, the sBG interval's half-width is 11.88 points, above the 6-point reliability limit, so by the sealed rule the estimate is not reliable enough to act on; the interval is a bootstrap over these 37 projects, not a prediction interval for a new project (C5).",
+   "display_values": [
+    "11.88",
+    "6",
+    "37"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Goel-Okumoto, the control with one shared hazard, predicts 0.9 more mutations against 46 observed; its error of +13.34 points is almost the same as the +13.65 of predicting none.",
+   "display_values": [
+    "0.9",
+    "46",
+    "+13.34",
+    "+13.65"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Musa-Okumoto, the second control named in the sealed PROTOCOL.md with a tie rule but no decision rule of its own, has error +3.21 points; across projects, |error(Musa-Okumoto)| - |error(sBG)| = -3.28 points as a point estimate (interval -5.37 to 5.62), neither a win nor a tie under the 2-point margin, so the comparison is post hoc and inconclusive.",
+   "display_values": [
+    "+3.21",
+    "-3.28",
+    "-5.37",
+    "5.62",
+    "2"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Per project, sBG predicts 10.7 late finds for hyperlink (24 observed) and 51.1 for hpack (22 observed).",
+   "display_values": [
+    "10.7",
+    "24",
+    "51.1",
+    "22"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Leave-one-project-out, the sBG error ranges from 0.23 to 7.58 points over 37 refits; leave-one-test-out over 147 full pytest ids, from 1.11 to 7.48.",
+   "display_values": [
+    "0.23",
+    "7.58",
+    "37",
+    "147",
+    "1.11",
+    "7.48"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A rule that raises the budget when a project's predicted additions are at least 0.5 flags 10 of 26 projects: both projects with late finds and 8 without.",
+   "display_values": [
+    "0.5",
+    "10",
+    "26",
+    "8"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "On the 29 held-out projects (22 late finds, all from hpack, so this check covers hpack only), the sBG error is +0.52 points (interval -6.25 to 6.23) and D is 7.22 (interval -6.22 to 10.80): inconclusive.",
+   "display_values": [
+    "29",
+    "22",
+    "+0.52",
+    "-6.25",
+    "6.23",
+    "7.22",
+    "-6.22",
+    "10.80"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Fitting sBG from input 1, without the first-input split, gives error +3.50 points, smaller than the sealed two-phase sBG's +6.49.",
+   "display_values": [
+    "1",
+    "+3.50",
+    "+6.49"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "The first validation had 68 passing checks and 3 failures out of 71. The Goel-Okumoto fit stopped at a bound at cutoff 50 (error 20.121 against 20.144 at the optimum), and leave-one-test-out merged 19 same-named tests into 8 keys.",
+   "display_values": [
+    "68",
+    "3",
+    "71",
+    "50",
+    "20.121",
+    "20.144",
+    "19",
+    "8"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "After the sealed amendment, the validation passed 72 of 72 checks and rejected 11 of 11 planted corruptions; the primary result did not change.",
+   "display_values": [
+    "72",
+    "11"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "Clean reruns in fresh environments matched exactly: 1,050 fields for the sealed run, 1,087 for the first amended run and 588 for the fixed-cohort run, 0 differences.",
+   "display_values": [
+    "1,050",
+    "1,087",
+    "588",
+    "0"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "Under the project-cluster bootstrap, resampling-stream stability missed its 0.5-point expectation: the sBG interval moved up to 1.28 points from resampling stream 0 and 1.60 pairwise over resampling streams 0 to 4.",
+   "display_values": [
+    "0.5",
+    "1.28",
+    "0",
+    "1.60",
+    "4"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "foundidx 0 covers 988 of 1,213 PBT-kill rows; whether any of them came from example-database replay is unresolved, since under the pinned fork's default phases a stored example is never replayed and a replayed failure prints no statistics.",
+   "display_values": [
+    "0",
+    "988",
+    "1,213"
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "The fixed-cohort interval is a post hoc within-cohort analysis: AMENDMENT-2.md, a locally hash-sealed protocol, set it out before any interval under it was computed but after the across-projects result was known to be inconclusive; it holds the 37 projects fixed and does not carry to a new project.",
+   "display_values": [
+    "2",
+    "37"
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "Post hoc, within the cohort: with the 37 projects held fixed and the 3,219 mutations resampled within each project, D = 6.85 points has a 95% interval of 5.46 to 8.20 (B = 10,000, resampling stream 0, 0 non-finite replicates): supported (fixed cohort), for these 37 projects only. D is a difference in absolute errors, so this is a fixed-cohort accuracy difference; by the identity in C31 it is also the difference between the two predicted shares, and the cohort still includes test_hostnames_idn. For a new project the across-projects interval stands.",
+   "display_values": [
+    "37",
+    "3,219",
+    "6.85",
+    "95%",
+    "5.46",
+    "8.20",
+    "10,000",
+    "0"
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "On the fixed cohort, the sBG error of +6.49 points has interval 2.78 to 10.33 (half-width 3.78, inside the 6-point reliability limit). The point estimate misses the 3-point target, which the sealed rule labels under-predicting the late finds, but the interval's lower end is below 3, so the interval itself does not show a miss.",
+   "display_values": [
+    "+6.49",
+    "2.78",
+    "10.33",
+    "3.78",
+    "6",
+    "3"
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "On the same fixed cohort, the post hoc comparison with Musa-Okumoto gives |error(Musa-Okumoto)| - |error(sBG)| = -3.28 points, interval -4.03 to -2.23, reversed (fixed cohort); this cohort includes test_hostnames_idn and was not refit without it.",
+   "display_values": [
+    "-3.28",
+    "-4.03",
+    "-2.23"
+   ]
+  },
+  {
+   "id": "C25",
+   "text": "Descriptive: at pair level (37,247 (project, mutation, test) units, 52 late finds), the fixed-cohort D = 2.79 points, interval 2.26 to 3.31 (B = 1,000); it resamples the rows as if independent, though pairs of one mutation share it, so the interval is likely too narrow and carries no inferential label, and it includes test_hostnames_idn.",
+   "display_values": [
+    "37,247",
+    "52",
+    "2.79",
+    "2.26",
+    "3.31",
+    "1,000"
+   ]
+  },
+  {
+   "id": "C26",
+   "text": "A validator written by an agent that did not write the fixed-cohort code ran its own stratified bootstrap (B = 10,000, resampling stream 20261210): D 5.46 to 8.19, largest endpoint gap over 8 intervals 0.10 points; it passed 72 of 72 checks and rejected 17 of 17 planted corruptions.",
+   "display_values": [
+    "10,000",
+    "20261210",
+    "5.46",
+    "8.19",
+    "8",
+    "0.10",
+    "72",
+    "17"
+   ]
+  },
+  {
+   "id": "C27",
+   "text": "Fixed-cohort resampling-stream stability met its 0.5-point expectation: over resampling streams 1 to 9 (B = 2,000 each), the largest endpoint deviation from resampling stream 0 is 0.21 points for sBG, 0.11 for D(Goel-Okumoto) and 0.18 for D(Musa-Okumoto).",
+   "display_values": [
+    "0.5",
+    "1",
+    "9",
+    "2,000",
+    "0.21",
+    "0",
+    "0.11",
+    "0.18"
+   ]
+  },
+  {
+   "id": "C28",
+   "text": "The result matches the Failure outcome that GAP.md listed before the analysis; GAP.md is not in a seal list, so this is not a pre-registered outcome: every model misses by more than 3 points in the same direction (Goel-Okumoto +13.34, sBG +6.49, Musa-Okumoto +3.21).",
+   "display_values": [
+    "3",
+    "+13.34",
+    "+6.49",
+    "+3.21"
+   ]
+  },
+  {
+   "id": "C29",
+   "text": "The sealed hypothesis is not confirmed: sBG missed its 3-point target as a point estimate (+6.49), and the D interval crosses 0, so the sealed test is inconclusive; Musa-Okumoto's absolute error was smaller by 3.28 points as a point estimate (-3.28, interval -5.37 to 5.62 across projects, inconclusive), and sBG's own no-split ablation had error +3.50.",
+   "display_values": [
+    "3",
+    "+6.49",
+    "3.28",
+    "-3.28",
+    "-5.37",
+    "5.62",
+    "+3.50"
+   ]
+  },
+  {
+   "id": "C30",
+   "text": "The 6-point reliability limit and the 2-point tie margin are in the sealed PROTOCOL.md; the 2-point tolerance for the fixed-cohort validator was set later, in AMENDMENT-2.md, so it is post-seal.",
+   "display_values": [
+    "6",
+    "2"
+   ]
+  },
+  {
+   "id": "C31",
+   "text": "When both errors are positive, D = p_GO - p_sBG, the two models' predicted shares found by 100 inputs (99.69% minus 92.84% = 6.85 on the released sweep), so the observed late finds cancel; Goel-Okumoto's error (+13.34) is close to that of predicting none (+13.65).",
+   "display_values": [
+    "99.69%",
+    "92.84%",
+    "6.85",
+    "100",
+    "+13.34",
+    "+13.65"
+   ]
+  },
+  {
+   "id": "C32",
+   "text": "AMENDMENT-3 ran hpack and hyperlink 20 times each with distinct seeds, 500 inputs and the example database off: 3,879 sessions, 0 errors, 0 timeouts, all 20 runs complete.",
+   "display_values": [
+    "20",
+    "500",
+    "3,879",
+    "0"
+   ]
+  },
+  {
+   "id": "C33",
+   "text": "Over the 20 runs, late finds per run averaged 39.6 (SD 5.94, range 28 to 52); the released 46 lies within that range, near its upper end: 17 runs fall below it, 1 equals it and 2 are above.",
+   "display_values": [
+    "20",
+    "39.6",
+    "5.94",
+    "28",
+    "52",
+    "46",
+    "17",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "C34",
+   "text": "hpack averaged 22.35 late finds per run (15 to 32; released 22) and hyperlink 17.25 (8 to 25; released 24).",
+   "display_values": [
+    "22.35",
+    "15",
+    "32",
+    "22",
+    "17.25",
+    "8",
+    "25",
+    "24"
+   ]
+  },
+  {
+   "id": "C35",
+   "text": "Found within 500 inputs in every run, in none and in some: hpack 35, 10 and 53 of 98 ids; hyperlink 2, 0 and 73 of 75.",
+   "display_values": [
+    "500",
+    "35",
+    "10",
+    "53",
+    "98",
+    "2",
+    "0",
+    "73",
+    "75"
+   ]
+  },
+  {
+   "id": "C36",
+   "text": "All 3 released foundidx-0 pairs of these two projects are found at the first input in 20 of 20 database-free runs, so none of them needs database replay; they are 3 of the sweep's 988 foundidx-0 kill rows.",
+   "display_values": [
+    "3",
+    "0",
+    "20",
+    "988"
+   ]
+  },
+  {
+   "id": "C37",
+   "text": "Refit per run, D has median 6.86 (6.49 to 7.30, SD 0.22) and is above 0 in 20 of 20 runs, an empirical result; the sealed label is stable across runs. Because both errors stayed positive in every run, D there is a difference of the two predicted shares (C38), so its stability says nothing about which model is accurate. The sBG error has median 4.87 points (1.04 to 8.88) and is within 3 points in 2 of 20; Musa-Okumoto, a post hoc comparator, is closer than sBG in 18 of 20.",
+   "display_values": [
+    "6.86",
+    "6.49",
+    "7.30",
+    "0.22",
+    "0",
+    "20",
+    "4.87",
+    "1.04",
+    "8.88",
+    "3",
+    "2",
+    "18"
+   ]
+  },
+  {
+   "id": "C38",
+   "text": "When both errors are positive, D = p_GO - p_sBG and the observed late finds cancel; that cancellation is algebraic. The spread that remains across runs (SD 0.22, against 5.94 for the late finds) is the run-to-run variation of the two fitted predicted shares, so D's stability says nothing about which model is accurate.",
+   "display_values": [
+    "0.22",
+    "5.94"
+   ]
+  },
+  {
+   "id": "C39",
+   "text": "hpack mutant identity is not confirmed: the best mapping agrees with the released found-test set on 79 of 98 ids and leads the next by 1 id (the sealed rule needs 5); replicate runs agree on 74 to 84 of 98 per run.",
+   "display_values": [
+    "79",
+    "98",
+    "1",
+    "5",
+    "74",
+    "84"
+   ]
+  },
+  {
+   "id": "C40",
+   "text": "hyperlink's test_hostnames_idn fails on unmutated code in 5 of 20 baseline sessions, all after input 100; in the released sweep it is the only PBT that finds 21 of hyperlink's 24 late finds.",
+   "display_values": [
+    "5",
+    "20",
+    "100",
+    "21",
+    "24"
+   ]
+  },
+  {
+   "id": "C41",
+   "text": "In the 20 fresh runs, 323 of the 345 hyperlink late finds come from that test alone; without it, hyperlink has 0 to 3 late finds per run.",
+   "display_values": [
+    "20",
+    "323",
+    "345",
+    "0",
+    "3"
+   ]
+  },
+  {
+   "id": "C42",
+   "text": "A second implementation parsed all 3,879 receipts with its own parser and refit with its own likelihoods: 44 of 44 checks passed, 17 of 17 planted corruptions rejected, refits within 0.01 points.",
+   "display_values": [
+    "3,879",
+    "44",
+    "17",
+    "0.01"
+   ]
+  },
+  {
+   "id": "C43",
+   "text": "A clean re-execution of 30 replicate sessions in fresh venvs matched 340 of 340 tests exactly, and the sealed analysis rerun matched 1,536 of 1,536 values.",
+   "display_values": [
+    "30",
+    "340",
+    "1,536"
+   ]
+  },
+  {
+   "id": "C44",
+   "text": "AMENDMENT-4 ran hyperlink's test_hostnames_idn alone on unmutated hyperlink in 400 sessions with fresh seeds, 500 inputs and the example database off; 400 of 400 ended normally (0 errors, 0 timeouts).",
+   "display_values": [
+    "400",
+    "500",
+    "0"
+   ]
+  },
+  {
+   "id": "C45",
+   "text": "test_hostnames_idn fails on unmutated hyperlink in 97 of 400 sessions, 24.3% (95% interval 20.3% to 28.7%); 87 of the 97 failures come after input 100 (89.7%, 82.1% to 94.3%).",
+   "display_values": [
+    "97",
+    "400",
+    "24.3%",
+    "20.3%",
+    "28.7%",
+    "87",
+    "100",
+    "89.7%",
+    "82.1%",
+    "94.3%"
+   ]
+  },
+  {
+   "id": "C46",
+   "text": "Failures fall between input 65 and input 492 (median 258); 10 of 400 sessions fail within the default 100 inputs and 87 of 400 (21.8%) in inputs 101 to 500.",
+   "display_values": [
+    "65",
+    "492",
+    "258",
+    "10",
+    "400",
+    "100",
+    "87",
+    "21.8%",
+    "101",
+    "500"
+   ]
+  },
+  {
+   "id": "C47",
+   "text": "In 97 of 97 failures the first exception is idna.core.IDNAError \"Domain too long\"; the falsifying hostnames have an approximate encoded length of 254 to 299 bytes, over the 253-byte DNS limit.",
+   "display_values": [
+    "97",
+    "254",
+    "299",
+    "253"
+   ]
+  },
+  {
+   "id": "C48",
+   "text": "On hyperlink mutants that no other PBT finds (73 ids, 1,435 sessions), the test fails in 372 sessions (25.9%, 23.7% to 28.3%) against 24.3% on unmutated code, a difference of +1.7 points (-3.2 to 6.5): the two rates are not distinguished. The 73 ids were selected by an outcome, so this is a rate difference over a selected set, not a causal bound, and it says nothing about any single mutant.",
+   "display_values": [
+    "73",
+    "1,435",
+    "372",
+    "25.9%",
+    "23.7%",
+    "28.3%",
+    "24.3%",
+    "+1.7",
+    "-3.2",
+    "6.5"
+   ]
+  },
+  {
+   "id": "C49",
+   "text": "Without the test, 25 of the released 46 late finds remain late finds (54.3%): hpack 22 of 22, hyperlink 3 of 24. This is a count over the whole sweep, so no interval is given.",
+   "display_values": [
+    "25",
+    "46",
+    "54.3%",
+    "22",
+    "3",
+    "24"
+   ]
+  },
+  {
+   "id": "C50",
+   "text": "With the test removed, the notebook's rule finds 185, 257, 288 and 308 of 313 mutations within 1, 20, 100 and 350 inputs (59.1%, 82.1%, 92.0%, 98.4%), and the share that inputs 101 to 500 add falls from 13.6% to 8.0%.",
+   "display_values": [
+    "185",
+    "257",
+    "288",
+    "308",
+    "313",
+    "1",
+    "20",
+    "100",
+    "350",
+    "59.1%",
+    "82.1%",
+    "92.0%",
+    "98.4%",
+    "101",
+    "500",
+    "13.6%",
+    "8.0%"
+   ]
+  },
+  {
+   "id": "C51",
+   "text": "Post hoc sensitivity analysis: refit on the released sweep without the test, D = 6.69 (-5.33 to 10.00), still inconclusive; sBG's error falls from +6.49 to +1.11 points (-5.46 to 6.08, half-width 5.77). These numbers fall inside the sealed PROTOCOL.md thresholds for the labels accurate and reliable, but no label applies: the test was removed after the fact, +1.11 is the minimum of 147 leave-one-test-out refits, the interval crosses the 3-point target and 22 of the 25 remaining late finds are in hpack.",
+   "display_values": [
+    "6.69",
+    "-5.33",
+    "10.00",
+    "+6.49",
+    "+1.11",
+    "-5.46",
+    "6.08",
+    "5.77",
+    "147",
+    "3",
+    "22",
+    "25"
+   ]
+  },
+  {
+   "id": "C52",
+   "text": "Without the test (post hoc sensitivity analysis), Goel-Okumoto's error falls from +13.34 to +7.81 and Musa-Okumoto's moves from +3.21 to -2.18; |error(Musa-Okumoto)| - |error(sBG)| is +1.07 (-4.26 to 6.35), neither a win nor a tie, so inconclusive.",
+   "display_values": [
+    "+13.34",
+    "+7.81",
+    "+3.21",
+    "-2.18",
+    "+1.07",
+    "-4.26",
+    "6.35"
+   ]
+  },
+  {
+   "id": "C53",
+   "text": "Over the 20 run-7 runs without the test (post hoc, after the test was chosen), sBG is within 3 points in 19 of 20 (2 of 20 with it) and Musa-Okumoto is closer than sBG in 3 of 20 (18 of 20 with it); sBG's error has median +0.42 (-2.38 to 3.95) and late finds median 22.5 (16 to 33).",
+   "display_values": [
+    "20",
+    "3",
+    "19",
+    "2",
+    "18",
+    "+0.42",
+    "-2.38",
+    "3.95",
+    "22.5",
+    "16",
+    "33"
+   ]
+  },
+  {
+   "id": "C54",
+   "text": "In run-7 the share of late finds that remain without the test ranges from 40.0% to 75.0% per run, mean 59.8% (95% interval of the mean 56.0% to 63.6%, 2 projects only).",
+   "display_values": [
+    "40.0%",
+    "75.0%",
+    "59.8%",
+    "56.0%",
+    "63.6%",
+    "2"
+   ]
+  },
+  {
+   "id": "C55",
+   "text": "AMENDMENT-4 was hash-sealed before any of its 400 sessions ran but written after the sealed hypothesis had failed and after a post hoc diagnostic had named the test; its refit is a sensitivity analysis, not 21 corrected kills, and the sealed result stands as reported.",
+   "display_values": [
+    "400",
+    "21"
+   ]
+  },
+  {
+   "id": "C56",
+   "text": "The sealed leave-one-test-out had already pointed at this test: of 147 single-test removals, dropping test_hostnames_idn gives the smallest sBG error, +1.11. Because that test was chosen after the fact and +1.11 is the minimum of 147 refits, the figure is optimistic for sBG.",
+   "display_values": [
+    "147",
+    "+1.11"
+   ]
+  },
+  {
+   "id": "C57",
+   "text": "Without the test, both errors are positive in only 13 of 20 run-7 runs, so D = p_GO - p_sBG holds in those 13; D = |error(Goel-Okumoto)| - |error(sBG)| holds in all 20 by definition.",
+   "display_values": [
+    "13",
+    "20"
+   ]
+  },
+  {
+   "id": "C58",
+   "text": "A second implementation of AMENDMENT-4 passed 69 of 69 checks and rejected 23 of 23 planted corruptions; its bootstrap interval ends are within 0.22 points of the sealed analysis.",
+   "display_values": [
+    "69",
+    "23",
+    "0.22"
+   ]
+  },
+  {
+   "id": "C59",
+   "text": "A clean re-execution of 30 run-8 sessions in fresh venvs matched 30 of 30 exactly, and the sealed analysis rerun matched 2,266 of 2,266 values.",
+   "display_values": [
+    "30",
+    "2,266"
+   ]
+  },
+  {
+   "id": "C60",
+   "text": "Descriptive check on the released sweep: test_hostnames_idn records a find for 26 of hyperlink's 75 mutants (34.7%, 24.9% to 46.0%) against 97 of 400 unmutated run-8 sessions (24.3%), a difference of +10.4 points (-0.3 to 22.4, Fisher p = 0.063), not distinguished from 0 and not small.",
+   "display_values": [
+    "26",
+    "75",
+    "34.7%",
+    "24.9%",
+    "46.0%",
+    "97",
+    "400",
+    "24.3%",
+    "+10.4",
+    "-0.3",
+    "22.4",
+    "0.063"
+   ]
+  },
+  {
+   "id": "C61",
+   "text": "Descriptive check: the released find positions of the test do not differ detectably from its failure positions on unmutated code (Kolmogorov-Smirnov D = 0.199, p = 0.335, 26 against 97), which is a non-rejection, not a match; for the 21 late-only finds against the 87 unmutated failures after input 100, D = 0.322 and p = 0.046.",
+   "display_values": [
+    "0.199",
+    "0.335",
+    "26",
+    "97",
+    "21",
+    "87",
+    "100",
+    "0.322",
+    "0.046"
+   ]
+  },
+  {
+   "id": "C62",
+   "text": "By source-level location, 20 of the 21 late-only released finds are mutants outside src/hyperlink/hypothesis.py, the module that holds hostnames() and every function it calls: 8 in import-time code and 12 in function bodies. Execution-traced on the mutant files in this setup (AMENDMENT-6), the mutated line ran during the test in 0 of the 21 ids over 420 sessions; it ran at import for 10 ids and never for 11. AMENDMENT-7's trace on unmutated code gives 9 and 12 (C83); the one id that moves, 1083, deletes an @overload line, so the line numbers of its mutant file shift.",
+   "display_values": [
+    "20",
+    "21",
+    "8",
+    "12",
+    "0",
+    "420",
+    "10",
+    "11",
+    "9",
+    "1083"
+   ]
+  },
+  {
+   "id": "C63",
+   "text": "AMENDMENT-5 was hash-sealed after that released-sweep check and before any of its 3,000 sessions: 75 mutants x 20 seeds = 1,500 pairs, each running unmutated and mutant hyperlink with the same seed, 500 inputs, the example database off, idna 2.10, the Hypothesis fork 6.123.4 and Python 3.12.13, with the filter_too_much and too_slow health checks suppressed.",
+   "display_values": [
+    "3,000",
+    "75",
+    "20",
+    "1,500",
+    "500",
+    "2.10",
+    "6.123.4",
+    "3.12.13"
+   ]
+  },
+  {
+   "id": "C64",
+   "text": "Run-9: 3,000 of 3,000 sessions ended normally (0 errors, 0 timeouts, 0 missing statistics); the test failed in 368 unmutated and 367 mutant sessions.",
+   "display_values": [
+    "3,000",
+    "0",
+    "368",
+    "367"
+   ]
+  },
+  {
+   "id": "C65",
+   "text": "In this setup, 420 of 420 same-seed pairs of the 21 released late-only mutants give the identical outcome in both arms (same totalcalls, validcount and foundidx), failing at the same input in 95 and in neither in 325; none is detected as mutant-attributable under the sealed criterion. Each mutant's paired excess is 0.0 points, with upper 95% bounds of 9.1 to 17.1 points, so a smaller per-mutant effect is not excluded.",
+   "display_values": [
+    "0",
+    "21",
+    "420",
+    "95",
+    "325",
+    "0.0",
+    "9.1",
+    "17.1"
+   ]
+  },
+  {
+   "id": "C66",
+   "text": "Over all 75 mutants, 0 are mutant-attributable and 1,480 of 1,500 pairs are identical; only id 109 (hostnames() min_size 1 to 2) changes any outcome, excess -5.0 points (-30.5 to 21.4); id 117 (hostnames() labels[:-1] to labels[:-2]) is identical in 20 of 20 pairs because its mutated line never ran in those seeds (C77).",
+   "display_values": [
+    "75",
+    "0",
+    "1,480",
+    "1,500",
+    "109",
+    "1",
+    "2",
+    "-5.0",
+    "-30.5",
+    "21.4",
+    "117",
+    "20"
+   ]
+  },
+  {
+   "id": "C67",
+   "text": "On unmutated hyperlink the test fails in 368 of 1,500 run-9 sessions (24.5%, 22.4% to 26.8%), 0.28 points from run-8 (-4.63 to 4.82).",
+   "display_values": [
+    "368",
+    "1,500",
+    "24.5%",
+    "22.4%",
+    "26.8%",
+    "0.28",
+    "-4.63",
+    "4.82"
+   ]
+  },
+  {
+   "id": "C68",
+   "text": "A second implementation of AMENDMENT-5 passed 51 of 51 checks and rejected 28 of 28 planted corruptions; a plain-phi variant of the paired interval gives the same attribution (0 of 21, 0 of 75).",
+   "display_values": [
+    "51",
+    "28",
+    "0",
+    "21",
+    "75"
+   ]
+  },
+  {
+   "id": "C69",
+   "text": "A clean rerun of 30 pairs (60 sessions) in a fresh venv with idna 2.10 matched all 60 sessions exactly, and the sealed analysis rerun matched 1,538 of 1,538 values.",
+   "display_values": [
+    "30",
+    "60",
+    "2.10",
+    "1,538"
+   ]
+  },
+  {
+   "id": "C70",
+   "text": "Without the test, 313 of the 337 mutations found by input 500 are still found. The other 24 are the 21 late-only finds and 3 that only this test finds within 100 inputs (ids 307, 1078 and 422, at inputs 67, 85 and 89), which is why 291 becomes 288 within 100; all 3 are identical in 20 of 20 run-9 pairs.",
+   "display_values": [
+    "24",
+    "337",
+    "313",
+    "21",
+    "3",
+    "100",
+    "307",
+    "1078",
+    "422",
+    "67",
+    "85",
+    "89",
+    "291",
+    "288",
+    "20"
+   ]
+  },
+  {
+   "id": "C71",
+   "text": "AMENDMENT-6 primary: of the 25 released late finds left without test_hostnames_idn, 3 sit on a PBT that fails on unmutated code in this setup (hyperlink's test_decoded_urls, ids 146, 605 and 718); the other 22 sit on hpack's test_ordering_applies_to_encoding, which failed in 0 of 300 unmutated sessions (Wilson 95% upper bound 1.26%); 0 unrun.",
+   "display_values": [
+    "25",
+    "3",
+    "146",
+    "605",
+    "718",
+    "22",
+    "0",
+    "300",
+    "1.26%"
+   ]
+  },
+  {
+   "id": "C72",
+   "text": "Unmutated-control audit, 300 sessions per project: each of hpack's 9 PBTs fails 0 of 300 (0.0% to 1.26%); hyperlink's test_decoded_urls fails 11 of 300 (3.7%, 2.06% to 6.45%), 1 of them within 100 inputs; hyperlink's other 12 audited PBTs fail 0 of 300.",
+   "display_values": [
+    "300",
+    "9",
+    "0",
+    "0.0%",
+    "1.26%",
+    "11",
+    "3.7%",
+    "2.06%",
+    "6.45%",
+    "1",
+    "100",
+    "12"
+   ]
+  },
+  {
+   "id": "C73",
+   "text": "For test_decoded_urls's 3 late-find mutants, 60 of 60 same-seed pairs are identical and 0 of 3 are mutant-attributable: excess 0.0 points with bounds -17.05 to 17.05 for ids 146 and 605 and -16.11 to 16.11 for id 718.",
+   "display_values": [
+    "3",
+    "60",
+    "0",
+    "0.0",
+    "-17.05",
+    "17.05",
+    "146",
+    "605",
+    "-16.11",
+    "16.11",
+    "718"
+   ]
+  },
+  {
+   "id": "C74",
+   "text": "Across the 46 released late finds, 21 sit on test_hostnames_idn (24.3% unmutated failure rate in this setup) and 3 on test_decoded_urls (3.7%), kept as separate counts; the other 22 sit on hpack's test_ordering_applies_to_encoding, with no unmutated failure in 300 sessions. In run-7 that hpack PBT finds those 22 mutants in 301 of 440 sessions (68.4%, descriptive, under the unconfirmed hpack mapping).",
+   "display_values": [
+    "46",
+    "21",
+    "24.3%",
+    "3",
+    "3.7%",
+    "22",
+    "300",
+    "301",
+    "440",
+    "68.4%"
+   ]
+  },
+  {
+   "id": "C75",
+   "text": "Planted positive control through the unchanged AMENDMENT-5 session function (hostnames() joining labels with two dots): the mutant arm fails at input 1 in 20 of 20 pairs, while the unmutated arm fails somewhere in its 500 inputs in 8 of 20; paired excess +60.0 points (33.26 to 78.12), mutant-attributable; the control passes, which shows the harness is not inert.",
+   "display_values": [
+    "1",
+    "20",
+    "500",
+    "8",
+    "+60.0",
+    "33.26",
+    "78.12"
+   ]
+  },
+  {
+   "id": "C76",
+   "text": "Line trace of the AMENDMENT-5 harness: 474 of 474 traced mutant sessions loaded the mutated file (sha256 equal to run-9's mutant source) and repeated run-9's mutant arm exactly on the same seed.",
+   "display_values": [
+    "474"
+   ]
+  },
+  {
+   "id": "C77",
+   "text": "id 117 changes labels[:-1] to labels[:-2] on line 245 of src/hyperlink/hypothesis.py, inside a loop that runs only for a drawn host name over 252 characters; in its 20 run-9 seeds the line ran 0 times, so the mutant never executed, which is why its 20 pairs are identical (2 both fail, 18 neither).",
+   "display_values": [
+    "117",
+    "1",
+    "2",
+    "245",
+    "252",
+    "20",
+    "0",
+    "18"
+   ]
+  },
+  {
+   "id": "C78",
+   "text": "Zero-event bound for AMENDMENT-5: 0 of 420 late-only pairs are discordant, Clopper-Pearson two-sided 95% upper bound 0.87% (one-sided 0.71%); outside id 109, 0 of 1,480 (upper bound 0.25%). The pairs are 20 per id, so these pair-level bounds treat clustered pairs as independent; counted per mutant, 0 of 21 ids have any discordant pair, upper bound 16.11% (one-sided 13.29%), and 0 of 74 ids outside id 109 (upper bound 4.86%).",
+   "display_values": [
+    "0",
+    "420",
+    "95%",
+    "0.87%",
+    "0.71%",
+    "109",
+    "1,480",
+    "0.25%",
+    "20",
+    "21",
+    "16.11%",
+    "13.29%",
+    "74",
+    "4.86%"
+   ]
+  },
+  {
+   "id": "C79",
+   "text": "run-7's 40 unmutated baseline sessions (20 per project) already showed each of the 22 other PBTs failing 0 of 20 times (Wilson 0.0% to 16.1%), against 5 of 20 for test_hostnames_idn.",
+   "display_values": [
+    "40",
+    "20",
+    "22",
+    "0",
+    "0.0%",
+    "16.1%",
+    "5"
+   ]
+  },
+  {
+   "id": "C80",
+   "text": "AMENDMENT-6 was hash-sealed before any of its sessions; run-10 ran 1,234 sessions (474 trace, 40 control, 600 audit, 120 paired) with 0 errors, 0 timeouts and 0 missing statistics, in 37 minutes on 6 workers.",
+   "display_values": [
+    "1,234",
+    "474",
+    "40",
+    "600",
+    "120",
+    "0",
+    "37",
+    "6"
+   ]
+  },
+  {
+   "id": "C81",
+   "text": "A second implementation of AMENDMENT-6 passed 34 of 34 checks and rejected 30 of 30 planted corruptions; a clean rerun of 30 run-10 sessions in a fresh venv matched every PBT statistic and trace record exactly, and the sealed analysis rerun matched 941 of 941 values.",
+   "display_values": [
+    "34",
+    "30",
+    "941"
+   ]
+  },
+  {
+   "id": "C82",
+   "text": "Two separate facts. In the released sweep, test_hostnames_idn is the only PBT behind 21 of the 46 late finds. In this study's pinned, database-off setup, it fails on unmutated hyperlink. What caused the authors' 21 finds is not observed. As a post hoc deletion sensitivity result, not a corrected figure, removing the test moves the notebook's 100-input share from 86.4% to 92.0%.",
+   "display_values": [
+    "21",
+    "46",
+    "100",
+    "86.4%",
+    "92.0%"
+   ]
+  },
+  {
+   "id": "C83",
+   "text": "AMENDMENT-7's sealed primary R is 0 of 21 and misses its target: in 100 unmutated sessions of test_hostnames_idn, none of the 21 mutated lines ran during the test (9 ran only at import, 12 never), which means they did not execute in 100 sessions, not that they cannot execute; the sealed static name graph calls all 21 reachable, because it takes the test module's module-level imports as roots, so the static check is uninformative here. AMENDMENT-6's trace on the mutant files gave 10 and 11 (C62), because id 1083 deletes an @overload line and shifts its mutant file's line numbers.",
+   "display_values": [
+    "0",
+    "21",
+    "100",
+    "9",
+    "12",
+    "10",
+    "11",
+    "1083"
+   ]
+  },
+  {
+   "id": "C84",
+   "text": "Coverage budget: over 100 unmutated sessions each, test_hostnames_idn covers 67 hyperlink lines during the test, test_decoded_urls 211 and hpack's test_ordering_applies_to_encoding 227, and 0 test-time lines are first seen in sessions 51 to 100 in any of the three.",
+   "display_values": [
+    "100",
+    "67",
+    "211",
+    "227",
+    "0",
+    "51"
+   ]
+  },
+  {
+   "id": "C85",
+   "text": "For test_decoded_urls's 3 late finds, the mutated line of id 605 ran during the test in 100 of 100 sessions, id 146 only at import and id 718 never; every mutated line of the 22 hpack late finds sits in the module-level HUFFMAN_TABLE data and ran only at import.",
+   "display_values": [
+    "3",
+    "605",
+    "100",
+    "146",
+    "718",
+    "22"
+   ]
+  },
+  {
+   "id": "C86",
+   "text": "In this setup, under the unconfirmed hpack mapping, 20 of hpack's 22 late finds are mutant-attributable in 20 same-seed pairs each, with 0 of 440 unmutated failures (Wilson 0.0% to 0.87%); 10 ids fail in 20 of 20 mutant sessions (excess 100.0 points, 77.21 to 100.0), and ids 9657 and 10145 fail in 4 of 20 (excess 20.0, -0.05 to 41.6), not detected under the criterion.",
+   "display_values": [
+    "20",
+    "22",
+    "0",
+    "440",
+    "0.0%",
+    "0.87%",
+    "10",
+    "100.0",
+    "77.21",
+    "9657",
+    "10145",
+    "4",
+    "20.0",
+    "-0.05",
+    "41.6"
+   ]
+  },
+  {
+   "id": "C87",
+   "text": "The changed hpack line ran during the test in 0 of 22 ids, yet 20 are attributable, because the Huffman table built at import is what the test reads: a line that runs only at import can still change the outcome, so for the 9 import-time ids among the 21 the absence of an effect rests on the 420 of 420 identical pairs, not on reachability.",
+   "display_values": [
+    "0",
+    "22",
+    "20",
+    "9",
+    "21",
+    "420"
+   ]
+  },
+  {
+   "id": "C88",
+   "text": "Over the 46 released late finds, same-seed pairs in this setup attribute 20 to the mutant, all in hpack, each judged pointwise by its own interval and under the unconfirmed hpack mapping (it leads the next mapping by 1 id where the rule needs 5), and detect none of hyperlink's 24 (0 of 21 on test_hostnames_idn, 0 of 3 on test_decoded_urls).",
+   "display_values": [
+    "46",
+    "20",
+    "1",
+    "5",
+    "24",
+    "0",
+    "21",
+    "3"
+   ]
+  },
+  {
+   "id": "C89",
+   "text": "Traced positive control: the planted two-dot mutant's line has a test-time count of 2 in 20 of 20 sessions, all 20 fail at input 1 and repeat run-10's control mutant arm exactly on the same seed, so the line tracer counts a line that must run.",
+   "display_values": [
+    "2",
+    "20",
+    "1"
+   ]
+  },
+  {
+   "id": "C90",
+   "text": "Deterministic reproducer: run-8 session idn-baseline-0002, seed 38571920305601, gives (totalcalls, validcount, foundidx) = (577, 465, 465) in 3 of 3 reruns with the same falsifying host name; that name has 100 characters in 5 labels, each passes check_label, and its A-labels total 275 bytes with the dots, over the 253-byte limit, so idna 2.10 raises IDNAError \"Domain too long\".",
+   "display_values": [
+    "0002",
+    "38571920305601",
+    "577",
+    "465",
+    "3",
+    "100",
+    "5",
+    "275",
+    "253",
+    "2.10"
+   ]
+  },
+  {
+   "id": "C91",
+   "text": "Counter-signals in the released sweep, descriptive only (different configurations and an outcome-selected late-only set, so the p-values carry no inferential weight): test_hostnames_idn records a find with an index for 26 of 75 hyperlink mutants (34.7%) against 24.3% unmutated here, +10.4 points (-0.3 to 22.4, Fisher p = 0.063), and the 4 further Killed ids with no index on its rows (30 of 75 in all) are kills by other tests; its 21 late-only find positions differ from the 87 late unmutated failures by Kolmogorov-Smirnov D = 0.322, p = 0.046. Whether the authors' late finds came from the same unmutated failure is not shown.",
+   "display_values": [
+    "26",
+    "75",
+    "34.7%",
+    "24.3%",
+    "+10.4",
+    "-0.3",
+    "22.4",
+    "0.063",
+    "4",
+    "30",
+    "21",
+    "87",
+    "0.322",
+    "0.046"
+   ]
+  },
+  {
+   "id": "C92",
+   "text": "hyperlink has one possible mutant mapping, so its 35 to 45 of 75 per-run agreement with the released found-test set is not a mapping choice; 73 of 75 hyperlink ids change found status between runs and 323 of 345 run-7 hyperlink late finds come from test_hostnames_idn, which is the reading offered for the low agreement, not separately tested.",
+   "display_values": [
+    "35",
+    "45",
+    "75",
+    "73",
+    "323",
+    "345"
+   ]
+  },
+  {
+   "id": "C93",
+   "text": "AMENDMENT-7 was hash-sealed before any session; run-11 ran 1,203 sessions plus one direct reproducer call (reach 300, control 20, repro 3, paired 880) with 0 errors, 0 timeouts and 0 not valid, in 14 minutes on 6 workers.",
+   "display_values": [
+    "1,203",
+    "300",
+    "20",
+    "3",
+    "880",
+    "0",
+    "14",
+    "6"
+   ]
+  },
+  {
+   "id": "C94",
+   "text": "A second implementation of AMENDMENT-7 passed 39 of 39 checks and rejected 31 of 31 planted corruptions; a clean rerun of 30 run-11 sessions plus all 23 control and reproducer sessions in a fresh venv matched exactly, and the sealed analysis rerun matched 1,580 of 1,580 values.",
+   "display_values": [
+    "39",
+    "31",
+    "30",
+    "23",
+    "1,580"
+   ]
+  },
+  {
+   "id": "C95",
+   "text": "With the fork's default 200 ms deadline and every health check on (database off, run-8's 400 seeds), test_hostnames_idn fails with \"Domain too long\" in 97 of 400 unmutated sessions, 24.3% (Wilson 20.3% to 28.7%), label \"survives the study's overrides\"; 303 pass, and 0 fail on a health check, a deadline or another error.",
+   "display_values": [
+    "200",
+    "400",
+    "97",
+    "24.3%",
+    "20.3%",
+    "28.7%",
+    "303",
+    "0"
+   ]
+  },
+  {
+   "id": "C96",
+   "text": "Same-seed pairs of those 400 sessions with run-8: 97 fail in both, 0 in one arm only, 303 in neither (difference 0.0 points, Newcombe -0.69 to 0.69), and 400 of 400 repeat exit code, totalcalls, validcount and foundidx (AMENDMENT-9's count), so in this setup the deadline and health checks change no session.",
+   "display_values": [
+    "400",
+    "97",
+    "0",
+    "303",
+    "0.0",
+    "-0.69",
+    "0.69"
+   ]
+  },
+  {
+   "id": "C97",
+   "text": "Under the fork's default phases (explicit and generate, no replay), an example database shared across a chain of the 75 hyperlink mutants changes no session: 750 of 750 match their fresh-database pair (AMENDMENT-9's count), label \"database inert under the fork's default phases\"; both arms kill 18.1 mutants per chain (chain-bootstrap 95% confidence interval of the mean 15.7 to 20.4), none without an index.",
+   "display_values": [
+    "75",
+    "750",
+    "18.1",
+    "95%",
+    "15.7",
+    "20.4"
+   ]
+  },
+  {
+   "id": "C98",
+   "text": "With replay on (Phase.reuse), chains over the 75 mutants in released id order kill 72.3 per chain (70.8 to 73.6), and 713 of 723 kills (98.6%) have no find index, against the released 30 kills, 4 of them without an index and 0 at input 1; label \"persistent database reproduces the released pattern: no\".",
+   "display_values": [
+    "75",
+    "72.3",
+    "70.8",
+    "73.6",
+    "713",
+    "723",
+    "98.6%",
+    "30",
+    "4",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "C99",
+   "text": "AMENDMENT-8's sealed identity count included wall-clock time and read 0 of 400 and 138 of 750 identical (label \"database changes outcomes\"), wrong by construction; AMENDMENT-9, sealed before it ran, compares exit code, totalcalls, validcount and foundidx and gives 400 of 400 and 750 of 750 in a new file, with AMENDMENT-8's output kept on record.",
+   "display_values": [
+    "0",
+    "400",
+    "138",
+    "750"
+   ]
+  },
+  {
+   "id": "C100",
+   "text": "A second implementation of AMENDMENT-8 and AMENDMENT-9 passed 39 of 39 checks and rejected 33 of 33 planted corruptions; a clean rerun in fresh venvs matched 30 of 30 default sessions and two whole chains (75 of 75 sessions each) and every count, interval and label of both sealed analyses, but its record reads matched false because 2 of 560 compared values are the run-name field.",
+   "display_values": [
+    "39",
+    "33",
+    "30",
+    "75",
+    "2",
+    "560"
+   ]
+  },
+  {
+   "id": "C101",
+   "text": "In the released CSV a Killed status is the mutant's mutmut status for the whole hyperlink suite, the same on every test row (0 of 3,219 mutants mixed); the 86 timed-out mutants of the raw logs are absent from the CSV, so timeouts are not counted as kills; label \"timed-out mutants are absent from the released CSV\".",
+   "display_values": [
+    "0",
+    "3,219",
+    "86"
+   ]
+  },
+  {
+   "id": "C102",
+   "text": "Of hyperlink's 30 released kills, 26 have a test_hostnames_idn find; on the other 4, test_hostnames_idn passed 500 valid inputs, test_decoded_urls finds ids 146, 508 and 605 at inputs 209, 1 and 218, and the test that killed id 109 is not in the released records.",
+   "display_values": [
+    "30",
+    "26",
+    "4",
+    "500",
+    "146",
+    "508",
+    "605",
+    "209",
+    "1",
+    "218",
+    "109"
+   ]
+  },
+  {
+   "id": "C103",
+   "text": "Under the fork's default 200 ms deadline and health checks, test_hostnames_idn on each of ids 109, 146, 508 and 605 shows 0 of 40 deadline or health-check failures (one-sided 95% upper bound 7.2%) and 12 of 40 kills (Wilson 18.1% to 45.4%), all \"Domain too long\"; label \"none of the 4 carries one\".",
+   "display_values": [
+    "200",
+    "109",
+    "146",
+    "508",
+    "605",
+    "0",
+    "40",
+    "95%",
+    "7.2%",
+    "12",
+    "18.1%",
+    "45.4%",
+    "4"
+   ]
+  },
+  {
+   "id": "C104",
+   "text": "The fork's defaults change no session on the 75 mutants: default and override sessions are identical in 3,040 of 3,040 same-seed pairs, expected kills per pass are 22.5 in both arms and the difference is 0.0 (0.0 to 0.0); the sealed label \"defaults close the gap\" is wrong by construction, and AMENDMENT-11's corrected label is \"defaults do not close the gap\".",
+   "display_values": [
+    "75",
+    "3,040",
+    "22.5",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C105",
+   "text": "In each arm, 74 of 75 mutants repeat unmutated hyperlink in all 40 same-seed sessions (2,960 of 3,000); id 109 differs in all 40 but has 12 kills against 12.",
+   "display_values": [
+    "74",
+    "75",
+    "40",
+    "2,960",
+    "3,000",
+    "109",
+    "12"
+   ]
+  },
+  {
+   "id": "C106",
+   "text": "If each mutant got its own seed and behaved as unmutated hyperlink, one pass would give Binomial(75, 0.2425) test_hostnames_idn kills (p = 97 of 400): expected 18.19 (15.23 to 21.51), central 95% range 11 to 26; the released 26 finds sit at its upper edge (P(X >= 26) = 0.028, 0.154 at the Wilson upper bound) and the released 30 kills outside it (P(X >= 30) = 0.0018).",
+   "display_values": [
+    "75",
+    "0.2425",
+    "97",
+    "400",
+    "18.19",
+    "15.23",
+    "21.51",
+    "95%",
+    "11",
+    "26",
+    "0.028",
+    "0.154",
+    "30",
+    "0.0018"
+   ]
+  },
+  {
+   "id": "C107",
+   "text": "The open gap: database-off chains kill 18.1 of 75 mutants per chain (95% confidence interval of the mean 15.7 to 20.4) against 30 released kills; 4 of the 30 are other tests' kills, and the other 26 test_hostnames_idn finds exceed the 18.19 expected by about 7.8, which the fork's defaults, the two database regimes tested and the same-seed pairs do not explain in this setup.",
+   "display_values": [
+    "18.1",
+    "75",
+    "95%",
+    "15.7",
+    "20.4",
+    "30",
+    "4",
+    "26",
+    "18.19",
+    "7.8"
+   ]
+  },
+  {
+   "id": "C108",
+   "text": "Descriptive, 5 sessions: under the fork's pure defaults the whole hyperlink suite fails on unmutated hyperlink in 5 of 5 sessions with FailedHealthCheck in the ASCII hostname tests, so in this setup's reading the authors' runs did not use this fork's default health checks for those tests.",
+   "display_values": [
+    "5"
+   ]
+  },
+  {
+   "id": "C109",
+   "text": "A second implementation of AMENDMENT-10 and AMENDMENT-11 passed 58 of 58 checks and rejected 27 of 27 planted corruptions; the clean rerun re-executed a sample, 30 of 6,080 pair sessions and 5 suite sessions, which matched 30 of 30 and 5 of 5 in fresh venvs, and both sealed analyses matched 3,627 of 3,627 values.",
+   "display_values": [
+    "58",
+    "27",
+    "30",
+    "6,080",
+    "5",
+    "3,627"
+   ]
+  }
+ ],
+ "run": "run-3",
+ "fig24": {
+  "n": 337,
+  "points": [
+   [
+    1,
+    185
+   ],
+   [
+    5,
+    240
+   ],
+   [
+    10,
+    255
+   ],
+   [
+    20,
+    257
+   ],
+   [
+    30,
+    262
+   ],
+   [
+    40,
+    265
+   ],
+   [
+    50,
+    269
+   ],
+   [
+    100,
+    291
+   ],
+   [
+    150,
+    297
+   ],
+   [
+    200,
+    301
+   ],
+   [
+    250,
+    309
+   ],
+   [
+    300,
+    316
+   ],
+   [
+    350,
+    322
+   ],
+   [
+    400,
+    327
+   ],
+   [
+    450,
+    334
+   ],
+   [
+    500,
+    337
+   ]
+  ]
+ },
+ "endpoint": {
+  "cutoff": 100,
+  "horizon": 500,
+  "n_projects": 37,
+  "found_by_cutoff": 291,
+  "found_by_horizon": 337,
+  "observed_additions": 46,
+  "models": {
+   "sbg": {
+    "predicted_additions": 22.44261407783174,
+    "error_pp": 6.489812419172947
+   },
+   "goel_okumoto": {
+    "predicted_additions": 0.9084706126623416,
+    "error_pp": 13.33863400593489
+   },
+   "musa_okumoto": {
+    "predicted_additions": 33.92778146262344,
+    "error_pp": 3.2082140134044757
+   },
+   "none": {
+    "predicted_additions": 0.0,
+    "error_pp": 13.649851632047483
+   }
+  }
+ },
+ "primary": {
+  "point": 6.848821586761944,
+  "ci95": [
+   -5.307972460387068,
+   9.829894417355098
+  ],
+  "B": 2000,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "ci95": [
+   -5.333768805438955,
+   18.424196278118277
+  ],
+  "half_width": 11.878982541778615
+ },
+ "project_validator": {
+  "d_ci95": [
+   -5.194455729875042,
+   9.97068568889592
+  ],
+  "B": 10000
+ },
+ "fixed_cohort": {
+  "run": "run-5",
+  "label": "fixed cohort: the 37 projects of the released sweep held fixed; mutation-level sampling noise only",
+  "primary": {
+   "point": 6.848821586761944,
+   "ci95": [
+    5.460368276402595,
+    8.199785945989483
+   ],
+   "B": 10000,
+   "seed": 0,
+   "decision": "supported (fixed cohort)"
+  },
+  "co_primary": {
+   "ci95": [
+    2.78078769634478,
+    10.334999329480482
+   ],
+   "half_width": 3.777105816567851,
+   "reliable_for_action": true,
+   "met": false
+  },
+  "musa_okumoto_vs_sbg": {
+   "point": -3.281598405768471,
+   "ci95": [
+    -4.031705176483054,
+    -2.228365015678293
+   ],
+   "decision": "reversed (fixed cohort)"
+  },
+  "validator": {
+   "d_ci95": [
+    5.462444337963561,
+    8.194560092217046
+   ],
+   "B": 10000
+  }
+ },
+ "amendment_3": {
+  "run": "run-7",
+  "complete_runs": 20,
+  "sessions": {
+   "replicate": 3460,
+   "replicate_failed": 0,
+   "replicate_failed_share": 0.0,
+   "baseline": 40,
+   "identity": 379
+  },
+  "identity": {
+   "index": 23,
+   "agree": 79,
+   "n": 98,
+   "lead": 1,
+   "confirmed": false
+  },
+  "released": {
+   "hpack": 22,
+   "hyperlink": 24,
+   "total": 46
+  },
+  "released_position": {
+   "runs_below": 17,
+   "runs_equal": 1,
+   "runs_above": 2,
+   "label": "typical"
+  },
+  "late": {
+   "hpack": [
+    20,
+    21,
+    20,
+    32,
+    25,
+    24,
+    24,
+    18,
+    20,
+    28,
+    21,
+    15,
+    22,
+    19,
+    20,
+    22,
+    22,
+    21,
+    24,
+    29
+   ],
+   "hyperlink": [
+    8,
+    17,
+    19,
+    20,
+    16,
+    20,
+    14,
+    10,
+    19,
+    12,
+    14,
+    25,
+    24,
+    15,
+    22,
+    18,
+    20,
+    18,
+    13,
+    21
+   ],
+   "total": [
+    28,
+    38,
+    39,
+    52,
+    41,
+    44,
+    38,
+    28,
+    39,
+    40,
+    35,
+    40,
+    46,
+    34,
+    42,
+    40,
+    42,
+    39,
+    37,
+    50
+   ]
+  },
+  "per_id": {
+   "hpack": {
+    "always": 35,
+    "never": 10,
+    "some": 53
+   },
+   "hyperlink": {
+    "always": 2,
+    "never": 0,
+    "some": 73
+   }
+  },
+  "first_input": {
+   "all": 3,
+   "none": 0,
+   "some": 0
+  },
+  "refit": {
+   "D": [
+    7.114947624701939,
+    6.864569612362471,
+    6.815568387384308,
+    6.487931602632203,
+    6.734452826241378,
+    6.737984895930481,
+    7.138803485435819,
+    7.063332075029871,
+    7.303530148812287,
+    6.939546578825606,
+    6.775091747889872,
+    7.272849793129077,
+    6.696262827234079,
+    6.900387170520006,
+    7.2718113531257575,
+    6.736442822840915,
+    6.854153640735616,
+    6.746967978121344,
+    7.04173131011725,
+    6.76939093862906
+   ],
+   "sbg_error_pp": [
+    1.2645838716901614,
+    4.408344923529716,
+    4.7967063266130205,
+    8.875910853202706,
+    5.474589790350692,
+    6.265215819852521,
+    4.009612540081742,
+    1.0445396797505002,
+    4.081891009425231,
+    4.972898395889757,
+    3.897084791174321,
+    3.6378172166580347,
+    6.760069112066169,
+    3.0585495190310175,
+    4.975961694067321,
+    5.3736766207636455,
+    5.62697156433587,
+    4.936565496861611,
+    4.021850858915899,
+    7.686071080354962
+   ],
+   "musa_okumoto_error_pp": [
+    -1.9884339896785508,
+    1.1378918259276838,
+    1.51882660485132,
+    5.584347374775877,
+    2.1907995222556043,
+    2.9888728118769414,
+    0.7566338433994346,
+    -2.212179650359092,
+    0.8805659716365599,
+    1.7183076190973923,
+    0.5652858177875864,
+    0.4460513053415771,
+    3.4084398251447934,
+    -0.21485743131136603,
+    1.7383420367901858,
+    2.1032005730863945,
+    2.3610941363557902,
+    1.6003047470498744,
+    0.7812553205754913,
+    4.4352274711878525
+   ],
+   "runs_D_positive": 20,
+   "runs_sbg_within_3": 2,
+   "runs_mo_closer_than_sbg": 18,
+   "labels": {
+    "sign_of_D": "stable across runs",
+    "sbg_3_point_target": "not met across runs"
+   }
+  },
+  "idn": {
+   "label": "authored diagnostic, post hoc (not in the sealed AMENDMENT-3 analysis)",
+   "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+   "baseline_failures": [
+    478,
+    282,
+    140,
+    129,
+    244
+   ],
+   "hyperlink_late_without_test": [
+    1,
+    2,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    0,
+    1,
+    0,
+    2
+   ],
+   "late_only_via_test_total": 323,
+   "late_total": 345
+  },
+  "rerun": {
+   "matched": true
+  }
+ },
+ "amendment_4": {
+  "run": "run-8",
+  "sessions": 400,
+  "sessions_ok": 400,
+  "failures": 97,
+  "rate": {
+   "k": 97,
+   "n": 400,
+   "p": 0.2425,
+   "lo": 0.2030764095091307,
+   "hi": 0.286822422073032
+  },
+  "fail_within_100": {
+   "k": 10,
+   "n": 400,
+   "p": 0.025,
+   "lo": 0.013635091745936023,
+   "hi": 0.045401587871645666
+  },
+  "fail_after_100_within_500": {
+   "k": 87,
+   "n": 400,
+   "p": 0.2175,
+   "lo": 0.1798616207098898,
+   "hi": 0.2605128255889877
+  },
+  "share_after_100": {
+   "k": 87,
+   "n": 97,
+   "p": 0.8969072164948454,
+   "lo": 0.8205423256074809,
+   "hi": 0.9430325066141896
+  },
+  "found_at_summary": {
+   "min": 65,
+   "median": 258,
+   "max": 492
+  },
+  "found_at": [
+   65,
+   69,
+   72,
+   73,
+   73,
+   82,
+   82,
+   91,
+   92,
+   100,
+   107,
+   107,
+   108,
+   108,
+   115,
+   116,
+   121,
+   126,
+   130,
+   133,
+   135,
+   144,
+   148,
+   158,
+   159,
+   161,
+   162,
+   170,
+   172,
+   174,
+   177,
+   179,
+   183,
+   184,
+   184,
+   185,
+   196,
+   196,
+   215,
+   217,
+   220,
+   245,
+   247,
+   248,
+   249,
+   253,
+   254,
+   256,
+   258,
+   266,
+   271,
+   272,
+   272,
+   273,
+   275,
+   282,
+   288,
+   289,
+   291,
+   299,
+   311,
+   313,
+   318,
+   330,
+   331,
+   337,
+   342,
+   349,
+   358,
+   365,
+   371,
+   375,
+   375,
+   378,
+   378,
+   388,
+   388,
+   398,
+   403,
+   404,
+   408,
+   411,
+   420,
+   429,
+   433,
+   434,
+   437,
+   455,
+   459,
+   460,
+   460,
+   466,
+   468,
+   473,
+   481,
+   490,
+   492
+  ],
+  "labels": {
+   "flaky_on_unmutated": "confirmed",
+   "mostly_after_100": "yes"
+  },
+  "cause": {
+   "exception": {
+    "idna.core.IDNAError": 97
+   },
+   "message": {
+    "Domain too long": 97
+   },
+   "bytes_min": 254,
+   "bytes_max": 299
+  },
+  "released": {
+   "with_idn": {
+    "observed_additions": 46,
+    "observed_share": 0.8635014836795252,
+    "D": 6.848821586761944,
+    "D_musa_okumoto": -3.281598405768471,
+    "sbg_error_pp": 6.489812419172947,
+    "goel_okumoto_error_pp": 13.33863400593489,
+    "musa_okumoto_error_pp": 3.2082140134044757,
+    "none_error_pp": 13.649851632047483
+   },
+   "without_idn": {
+    "observed_additions": 25,
+    "observed_share": 0.9201277955271565,
+    "D": 6.694064360006967,
+    "D_musa_okumoto": 1.0676935589994496,
+    "sbg_error_pp": 1.113952074918767,
+    "goel_okumoto_error_pp": 7.808016434925735,
+    "musa_okumoto_error_pp": -2.1816456339182166,
+    "none_error_pp": 7.987220447284349
+   },
+   "ci95": {
+    "D": [
+     -5.33375982878655,
+     10.003952862360952
+    ],
+    "D_musa_okumoto": [
+     -4.261815976203694,
+     6.349417438328187
+    ],
+    "sbg_error_pp": [
+     -5.457191673630297,
+     6.0777973973797295
+    ]
+   },
+   "B": 2000,
+   "labels": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.767494535505014,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  "run7": {
+   "sbg_error_pp": [
+    -0.3002258259474977,
+    0.4196192213375305,
+    -0.48972933765537574,
+    3.9520777325896206,
+    1.5478335275741162,
+    1.3773847249607618,
+    1.170651067669315,
+    -0.7442447474967584,
+    -0.47899213208769664,
+    1.7874758544510705,
+    0.41147837902699713,
+    -2.384559494452365,
+    0.6554208210197254,
+    -0.7186584857533318,
+    -0.14933325942649844,
+    0.9912828863328227,
+    0.027651205979362103,
+    0.1337442046786097,
+    0.846911109749493,
+    2.8874820052354755
+   ],
+   "D": [
+    6.304493011293143,
+    6.745993162100527,
+    5.768868264961702,
+    6.404113263353329,
+    6.586972141292414,
+    6.53912269220247,
+    6.929609517990176,
+    5.478184851922984,
+    6.1056379491508554,
+    6.880418039857627,
+    6.609273925806402,
+    2.427060172436779,
+    6.5748760828072355,
+    5.389015612517046,
+    6.5576881817510095,
+    6.659100058070388,
+    6.854153640735616,
+    6.746967978121344,
+    6.772106828647795,
+    6.658567538919248
+   ],
+   "late": [
+    21,
+    23,
+    20,
+    33,
+    26,
+    25,
+    26,
+    21,
+    21,
+    28,
+    22,
+    16,
+    23,
+    20,
+    21,
+    24,
+    22,
+    22,
+    24,
+    31
+   ],
+   "runs_D_positive": 20,
+   "runs_sbg_within_3": 19,
+   "runs_mo_closer_than_sbg": 3
+  },
+  "surviving": {
+   "late": 46,
+   "still_late": 25,
+   "per_project": {
+    "hpack": {
+     "late": 22,
+     "still_late": 22
+    },
+    "hyperlink": {
+     "late": 24,
+     "still_late": 3
+    }
+   },
+   "share": {
+    "k": 25,
+    "n": 46,
+    "p": 0.5434782608695652,
+    "lo": 0.4018018105980127,
+    "hi": 0.6784526621771542
+   }
+  },
+  "fig24_without_idn": {
+   "1": 185,
+   "20": 257,
+   "100": 288,
+   "350": 308,
+   "500": 313
+  },
+  "mutant_sessions": {
+   "ids": 73,
+   "sessions": 1435,
+   "idn_failures": 372,
+   "rate": {
+    "k": 372,
+    "n": 1435,
+    "p": 0.25923344947735194,
+    "lo": 0.2372244526298104,
+    "hi": 0.2825280567492572
+   },
+   "difference": 0.016733449477351947,
+   "difference_ci95": {
+    "lo": -0.031925773060796664,
+    "hi": 0.06462334178374958,
+    "B": 10000,
+    "seed": 0,
+    "method": "ids resampled with replacement; baseline sessions resampled as a binomial"
+   }
+  },
+  "rerun": {
+   "matched": true,
+   "values": 2266
+  }
+ },
+ "amendment_5": {
+  "run": "run-9",
+  "late21": {
+   "n": 21,
+   "k": 0,
+   "label": "mostly not mutant-attributable",
+   "identical_pairs": 420,
+   "valid_pairs": 420
+  },
+  "all75": {
+   "n": 75,
+   "k": 0,
+   "identical_pairs": 1480,
+   "valid_pairs": 1500
+  },
+  "wt_rate": {
+   "failed": 368,
+   "n": 1500,
+   "rate_pct": 24.53,
+   "wilson95": [
+    22.42,
+    26.77
+   ]
+  },
+  "rows": [
+   {
+    "id": 18,
+    "group": "function bodies outside it",
+    "both": 7,
+    "neither": 13,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -10.19,
+     10.19
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 117,
+    "group": "strategy module (hypothesis.py)",
+    "both": 2,
+    "neither": 18,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -15.71,
+     15.71
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 258,
+    "group": "import-time code outside it",
+    "both": 3,
+    "neither": 17,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -14.41,
+     14.41
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 308,
+    "group": "function bodies outside it",
+    "both": 1,
+    "neither": 19,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -17.05,
+     17.05
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 324,
+    "group": "function bodies outside it",
+    "both": 3,
+    "neither": 17,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -14.41,
+     14.41
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 375,
+    "group": "import-time code outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 388,
+    "group": "import-time code outside it",
+    "both": 9,
+    "neither": 11,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -9.12,
+     9.12
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 401,
+    "group": "import-time code outside it",
+    "both": 7,
+    "neither": 13,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -10.19,
+     10.19
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 415,
+    "group": "import-time code outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 460,
+    "group": "function bodies outside it",
+    "both": 5,
+    "neither": 15,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -12.06,
+     12.06
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 471,
+    "group": "function bodies outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 496,
+    "group": "import-time code outside it",
+    "both": 3,
+    "neither": 17,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -14.41,
+     14.41
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 597,
+    "group": "function bodies outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 618,
+    "group": "function bodies outside it",
+    "both": 5,
+    "neither": 15,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -12.06,
+     12.06
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 625,
+    "group": "function bodies outside it",
+    "both": 8,
+    "neither": 12,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -9.54,
+     9.54
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 639,
+    "group": "import-time code outside it",
+    "both": 3,
+    "neither": 17,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -14.41,
+     14.41
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   },
+   {
+    "id": 834,
+    "group": "function bodies outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 898,
+    "group": "function bodies outside it",
+    "both": 5,
+    "neither": 15,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -12.06,
+     12.06
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 948,
+    "group": "function bodies outside it",
+    "both": 5,
+    "neither": 15,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -12.06,
+     12.06
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 1008,
+    "group": "function bodies outside it",
+    "both": 4,
+    "neither": 16,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -13.19,
+     13.19
+    ],
+    "attributable": false,
+    "line_ran": "never",
+    "trace_sessions": 20
+   },
+   {
+    "id": 1083,
+    "group": "import-time code outside it",
+    "both": 5,
+    "neither": 15,
+    "pairs": 20,
+    "excess_pp": 0.0,
+    "excess_ci95": [
+     -12.06,
+     12.06
+    ],
+    "attributable": false,
+    "line_ran": "import",
+    "trace_sessions": 20
+   }
+  ],
+  "rerun": {
+   "matched": true
+  }
+ },
+ "amendment_6": {
+  "run": "run-10",
+  "rows": [
+   {
+    "project": "hyperlink",
+    "test": "test_hostnames_idn",
+    "run": "run-8",
+    "failures": 97,
+    "sessions": 400,
+    "wilson95": [
+     20.31,
+     28.68
+    ],
+    "late_finds": 21
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_decoded_urls",
+    "run": "run-10",
+    "failures": 11,
+    "sessions": 300,
+    "wilson95": [
+     2.06,
+     6.45
+    ],
+    "late_finds": 3
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_encoded_urls",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostname_labels_long_idn_punycode",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostname_labels_valid_ascii",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostname_labels_valid_idn",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostnames_ascii",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostnames_ascii_nolead",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_hostnames_idn_nolead",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_idna_text_min_max",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_idna_text_valid",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_paths",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_port_numbers_bounds",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hyperlink",
+    "test": "test_port_numbers_bounds_allow_zero",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_decode_either_succeeds_or_raises_error",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_decode_fails_for_invalid_prefixes",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_encode_decode_round_trips",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_encode_fails_for_invalid_prefixes",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_encode_fails_for_negative_integers",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_encode_positive_integer_always_valid",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_ordering",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   },
+   {
+    "project": "hpack",
+    "test": "test_ordering_applies_to_encoding",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 22
+   },
+   {
+    "project": "hpack",
+    "test": "test_huffman_decoder_properly_handles_all_bytestrings",
+    "run": "run-10",
+    "failures": 0,
+    "sessions": 300,
+    "wilson95": [
+     0.0,
+     1.26
+    ],
+    "late_finds": 0
+   }
+  ],
+  "endpoint": {
+   "E": 3,
+   "of": 25,
+   "unrun": 0
+  },
+  "control": {
+   "valid_pairs": 20,
+   "mutant_fails": 20,
+   "wt_fails": 8,
+   "excess_pct": 60.0,
+   "ci95_pct": [
+    33.26,
+    78.12
+   ],
+   "passes": true
+  },
+  "trace": {
+   "sessions": 474,
+   "same_as_run9": 474,
+   "late_only_21": {
+    "ids": 21,
+    "line_ran_in_test_any": 0,
+    "line_ran_at_import_any": 10,
+    "line_never_ran": 11
+   }
+  },
+  "rerun": {
+   "matched": true
+  }
+ },
+ "amendment_7": {
+  "run": "run-11",
+  "sessions": 1203,
+  "R": {
+   "value": 0,
+   "of": 21
+  },
+  "groups": {
+   "idn_21": {
+    "test": "test_hostnames_idn",
+    "n": 21,
+    "dynamic": {
+     "import": 9,
+     "never": 12,
+     "test": 0
+    },
+    "ids": [
+     {
+      "id": 18,
+      "dynamic": "never"
+     },
+     {
+      "id": 117,
+      "dynamic": "never"
+     },
+     {
+      "id": 258,
+      "dynamic": "import"
+     },
+     {
+      "id": 308,
+      "dynamic": "never"
+     },
+     {
+      "id": 324,
+      "dynamic": "never"
+     },
+     {
+      "id": 375,
+      "dynamic": "import"
+     },
+     {
+      "id": 388,
+      "dynamic": "import"
+     },
+     {
+      "id": 401,
+      "dynamic": "import"
+     },
+     {
+      "id": 415,
+      "dynamic": "import"
+     },
+     {
+      "id": 460,
+      "dynamic": "never"
+     },
+     {
+      "id": 471,
+      "dynamic": "never"
+     },
+     {
+      "id": 496,
+      "dynamic": "import"
+     },
+     {
+      "id": 597,
+      "dynamic": "never"
+     },
+     {
+      "id": 618,
+      "dynamic": "import"
+     },
+     {
+      "id": 625,
+      "dynamic": "import"
+     },
+     {
+      "id": 639,
+      "dynamic": "import"
+     },
+     {
+      "id": 834,
+      "dynamic": "never"
+     },
+     {
+      "id": 898,
+      "dynamic": "never"
+     },
+     {
+      "id": 948,
+      "dynamic": "never"
+     },
+     {
+      "id": 1008,
+      "dynamic": "never"
+     },
+     {
+      "id": 1083,
+      "dynamic": "never"
+     }
+    ]
+   },
+   "decoded_3": {
+    "test": "test_decoded_urls",
+    "n": 3,
+    "dynamic": {
+     "import": 1,
+     "never": 1,
+     "test": 1
+    },
+    "ids": [
+     {
+      "id": 146,
+      "dynamic": "import"
+     },
+     {
+      "id": 605,
+      "dynamic": "test"
+     },
+     {
+      "id": 718,
+      "dynamic": "never"
+     }
+    ]
+   },
+   "hpack_22": {
+    "test": "test_ordering_applies_to_encoding",
+    "n": 22,
+    "dynamic": {
+     "import": 22,
+     "never": 0,
+     "test": 0
+    },
+    "ids": [
+     {
+      "id": 1683,
+      "dynamic": "import"
+     },
+     {
+      "id": 2052,
+      "dynamic": "import"
+     },
+     {
+      "id": 2231,
+      "dynamic": "import"
+     },
+     {
+      "id": 2382,
+      "dynamic": "import"
+     },
+     {
+      "id": 3265,
+      "dynamic": "import"
+     },
+     {
+      "id": 3277,
+      "dynamic": "import"
+     },
+     {
+      "id": 3413,
+      "dynamic": "import"
+     },
+     {
+      "id": 3431,
+      "dynamic": "import"
+     },
+     {
+      "id": 3646,
+      "dynamic": "import"
+     },
+     {
+      "id": 4238,
+      "dynamic": "import"
+     },
+     {
+      "id": 4351,
+      "dynamic": "import"
+     },
+     {
+      "id": 5573,
+      "dynamic": "import"
+     },
+     {
+      "id": 5613,
+      "dynamic": "import"
+     },
+     {
+      "id": 6729,
+      "dynamic": "import"
+     },
+     {
+      "id": 7210,
+      "dynamic": "import"
+     },
+     {
+      "id": 7900,
+      "dynamic": "import"
+     },
+     {
+      "id": 7925,
+      "dynamic": "import"
+     },
+     {
+      "id": 8052,
+      "dynamic": "import"
+     },
+     {
+      "id": 9452,
+      "dynamic": "import"
+     },
+     {
+      "id": 9622,
+      "dynamic": "import"
+     },
+     {
+      "id": 9657,
+      "dynamic": "import"
+     },
+     {
+      "id": 10145,
+      "dynamic": "import"
+     }
+    ]
+   }
+  },
+  "coverage": {
+   "test_decoded_urls": {
+    "sessions": 100,
+    "test_lines_covered": 211,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0
+   },
+   "test_hostnames_idn": {
+    "sessions": 100,
+    "test_lines_covered": 67,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 24
+   },
+   "test_ordering_applies_to_encoding": {
+    "sessions": 100,
+    "test_lines_covered": 227,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0
+   }
+  },
+  "paired": {
+   "ids": 22,
+   "attributable": 20,
+   "unmutated_arm": {
+    "failures": 0,
+    "sessions": 440,
+    "wilson_pct": [
+     0.0,
+     0.87
+    ]
+   },
+   "line_ran_in_test_ids": 0,
+   "rows": [
+    {
+     "id": 1683,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 2231,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 3265,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 3277,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 3413,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 3431,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 4351,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 7900,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 7925,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 9452,
+     "excess_pp": 100.0,
+     "excess_ci95": [
+      77.21,
+      100.0
+     ],
+     "attributable": true,
+     "mutant_only": 20,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 3646,
+     "excess_pp": 60.0,
+     "excess_ci95": [
+      33.26,
+      78.12
+     ],
+     "attributable": true,
+     "mutant_only": 12,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 5573,
+     "excess_pp": 55.0,
+     "excess_ci95": [
+      28.7,
+      74.18
+     ],
+     "attributable": true,
+     "mutant_only": 11,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 7210,
+     "excess_pp": 55.0,
+     "excess_ci95": [
+      28.7,
+      74.18
+     ],
+     "attributable": true,
+     "mutant_only": 11,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 9622,
+     "excess_pp": 50.0,
+     "excess_ci95": [
+      24.26,
+      70.07
+     ],
+     "attributable": true,
+     "mutant_only": 10,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 2052,
+     "excess_pp": 45.0,
+     "excess_ci95": [
+      19.95,
+      65.79
+     ],
+     "attributable": true,
+     "mutant_only": 9,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 2382,
+     "excess_pp": 45.0,
+     "excess_ci95": [
+      19.95,
+      65.79
+     ],
+     "attributable": true,
+     "mutant_only": 9,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 4238,
+     "excess_pp": 35.0,
+     "excess_ci95": [
+      11.66,
+      56.71
+     ],
+     "attributable": true,
+     "mutant_only": 7,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 5613,
+     "excess_pp": 35.0,
+     "excess_ci95": [
+      11.66,
+      56.71
+     ],
+     "attributable": true,
+     "mutant_only": 7,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 6729,
+     "excess_pp": 30.0,
+     "excess_ci95": [
+      7.68,
+      51.9
+     ],
+     "attributable": true,
+     "mutant_only": 6,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 8052,
+     "excess_pp": 30.0,
+     "excess_ci95": [
+      7.68,
+      51.9
+     ],
+     "attributable": true,
+     "mutant_only": 6,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 9657,
+     "excess_pp": 20.0,
+     "excess_ci95": [
+      -0.05,
+      41.6
+     ],
+     "attributable": false,
+     "mutant_only": 4,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    },
+    {
+     "id": 10145,
+     "excess_pp": 20.0,
+     "excess_ci95": [
+      -0.05,
+      41.6
+     ],
+     "attributable": false,
+     "mutant_only": 4,
+     "pairs": 20,
+     "line_ran_in_test": 0
+    }
+   ]
+  },
+  "control": {
+   "sessions": 20,
+   "valid": 20,
+   "fails": 20,
+   "hits_test_min": 2,
+   "hits_test_positive": 20,
+   "same_as_run10": 20,
+   "passes": true
+  },
+  "repro": {
+   "run8_session": "idn-baseline-0002",
+   "seed": 38571920305601,
+   "stat": [
+    577,
+    465,
+    465
+   ],
+   "reruns_same": 3,
+   "reruns": 3,
+   "hostname_chars": 100,
+   "labels": 5,
+   "idna": "2.10"
+  },
+  "rerun": {
+   "matched": true,
+   "controls_matched": true
+  }
+ },
+ "amendment_8": {
+  "run": "run-12",
+  "ids": [
+   10,
+   18,
+   22,
+   109,
+   117,
+   146,
+   151,
+   234,
+   258,
+   272,
+   299,
+   305,
+   307,
+   308,
+   324,
+   330,
+   332,
+   335,
+   368,
+   375,
+   388,
+   400,
+   401,
+   415,
+   422,
+   425,
+   435,
+   448,
+   459,
+   460,
+   471,
+   496,
+   504,
+   507,
+   508,
+   526,
+   544,
+   548,
+   597,
+   605,
+   612,
+   618,
+   625,
+   639,
+   700,
+   718,
+   722,
+   780,
+   799,
+   818,
+   834,
+   839,
+   845,
+   872,
+   889,
+   897,
+   898,
+   926,
+   934,
+   947,
+   948,
+   950,
+   999,
+   1000,
+   1008,
+   1013,
+   1031,
+   1034,
+   1046,
+   1052,
+   1061,
+   1074,
+   1078,
+   1080,
+   1083
+  ],
+  "default": {
+   "sessions": 400,
+   "failures": 97,
+   "wilson": [
+    0.2030764095091307,
+    0.286822422073032
+   ],
+   "label": "survives the study's overrides",
+   "within_100": 10,
+   "causes": {
+    "pass": 303,
+    "domain_too_long": 97,
+    "health_check_no_domain": 0,
+    "deadline_or_flaky_no_domain": 0,
+    "other_failure": 0
+   },
+   "pairs": {
+    "pairs": 400,
+    "both": 97,
+    "default_only": 0,
+    "run8_only": 0,
+    "neither": 303,
+    "difference_newcombe": [
+     0.0,
+     -0.006912256267394606,
+     0.006912256267394606
+    ]
+   },
+   "identical_a9": 400,
+   "identical_a8": 0
+  },
+  "chains": {
+   "seeded_nodb": {
+    "strips": [
+     "-----k-----k---------k---------kk-----k-k-k----k---kk-------kk-------------",
+     "--k--k-k-kk------k--k-k------k-k--k--k------k--kkkkk-----k-k-------------k-",
+     "--kkk-k------k--k------k---k--k---kk------kk----k--k-----kk-----kk---k--k--",
+     "--------kkkk--------k--------k-------kkk---------------k--k--------k-kkk---",
+     "-kk---k---k--kk-----kk--k--k---kk-----k-kk---k-k------k--------k-------k--k",
+     "-k--k-----k-----k-k---k--k-----------k---k-------------------k-----kk------",
+     "kk-k-----k--k---k---k-------k---k------kk------k-----k-k-k------k------k---",
+     "--k-------------kk--k-k----k----k----k-k---k-k---k---------k-k------kk-----",
+     "-k--k-k-k------k-kk-------k----k---k-kkk-----------k---------kkk-k-kk---k-k",
+     "-----kkk-k-k------k-k--k------k-kk---kk-------k-k--k-----k---kk----k-k-k-k-"
+    ],
+    "mean_kills": 18.1,
+    "mean_kills_interval": [
+     15.7,
+     20.4
+    ],
+    "kills": 181,
+    "kills_without_index": 0,
+    "found_at_1": 0
+   },
+   "shareddb": {
+    "strips": [
+     "-----k-----k---------k---------kk-----k-k-k----k---kk-------kk-------------",
+     "--k--k-k-kk------k--k-k------k-k--k--k------k--kkkkk-----k-k-------------k-",
+     "--kkk-k------k--k------k---k--k---kk------kk----k--k-----kk-----kk---k--k--",
+     "--------kkkk--------k--------k-------kkk---------------k--k--------k-kkk---",
+     "-kk---k---k--kk-----kk--k--k---kk-----k-kk---k-k------k--------k-------k--k",
+     "-k--k-----k-----k-k---k--k-----------k---k-------------------k-----kk------",
+     "kk-k-----k--k---k---k-------k---k------kk------k-----k-k-k------k------k---",
+     "--k-------------kk--k-k----k----k----k-k---k-k---k---------k-k------kk-----",
+     "-k--k-k-k------k-kk-------k----k---k-kkk-----------k---------kkk-k-kk---k-k",
+     "-----kkk-k-k------k-k--k------k-kk---kk-------k-k--k-----k---kk----k-k-k-k-"
+    ],
+    "mean_kills": 18.1,
+    "mean_kills_interval": [
+     15.7,
+     20.4
+    ],
+    "kills": 181,
+    "kills_without_index": 0,
+    "found_at_1": 0
+   },
+   "shareddb_reuse": {
+    "strips": [
+     "-----krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "--krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "--krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "--------krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "-krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "-krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "--krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "-krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+     "-----krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+    ],
+    "mean_kills": 72.3,
+    "mean_kills_interval": [
+     70.8,
+     73.6
+    ],
+    "kills": 723,
+    "kills_without_index": 713,
+    "found_at_1": 0
+   }
+  },
+  "released": {
+   "codes": "-k-rkr--k---kkk----kk-kkk----kkk--r---kr-kkk-k----k-----k---k--kk-------k-k",
+   "kills": 30,
+   "kills_without_index": 4,
+   "found_at_1": 0
+  },
+  "B1": {
+   "a9": {
+    "pairs": 750,
+    "both_valid": 750,
+    "identical": 750,
+    "label": "database inert under the fork's default phases"
+   },
+   "a8": {
+    "pairs": 750,
+    "both_valid": 750,
+    "identical": 138,
+    "label": "database changes outcomes"
+   }
+  },
+  "B2": {
+   "label": "no",
+   "reuse_mean_kills": 72.3,
+   "reuse_mean_kills_interval": [
+    70.8,
+    73.6
+   ],
+   "released_kills": 30
+  },
+  "rerun": {
+   "matched": false,
+   "disposition": "non-match reported"
+  }
+ },
+ "amendment_10": {
+  "run": "run-13",
+  "ids": [
+   10,
+   18,
+   22,
+   109,
+   117,
+   146,
+   151,
+   234,
+   258,
+   272,
+   299,
+   305,
+   307,
+   308,
+   324,
+   330,
+   332,
+   335,
+   368,
+   375,
+   388,
+   400,
+   401,
+   415,
+   422,
+   425,
+   435,
+   448,
+   459,
+   460,
+   471,
+   496,
+   504,
+   507,
+   508,
+   526,
+   544,
+   548,
+   597,
+   605,
+   612,
+   618,
+   625,
+   639,
+   700,
+   718,
+   722,
+   780,
+   799,
+   818,
+   834,
+   839,
+   845,
+   872,
+   889,
+   897,
+   898,
+   926,
+   934,
+   947,
+   948,
+   950,
+   999,
+   1000,
+   1008,
+   1013,
+   1031,
+   1034,
+   1046,
+   1052,
+   1061,
+   1074,
+   1078,
+   1080,
+   1083
+  ],
+  "released": {
+   "codes": "-k-oko--k---kkk----kk-kkk----kkk--o---ko-kkk-k----k-----k---k--kk-------k-k",
+   "kills": 30,
+   "idn_finds": 26,
+   "other_test_kills": [
+    109,
+    146,
+    508,
+    605
+   ]
+  },
+  "csv": {
+   "mutants": 3219,
+   "mixed": 0,
+   "timeouts_raw": 86,
+   "timeouts_in_csv": 0,
+   "label": "timed-out mutants are absent from the released CSV"
+  },
+  "seeds": {
+   "arm": "default",
+   "targets": 76,
+   "rows": [
+    "----------------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "----x-----------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----x-----------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----x-----------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----x-----------------------------------------------------------------------",
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----x-----------------------------------------------------------------------",
+    "----x-----------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "----x-----------------------------------------------------------------------",
+    "----------------------------------------------------------------------------",
+    "xxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "----------------------------------------------------------------------------",
+    "----x-----------------------------------------------------------------------"
+   ],
+   "unmutated_failures": 12
+  },
+  "E1": {
+   "label": "none of the 4 carries one",
+   "per_id": {
+    "109": {
+     "valid": 40,
+     "kills": 12,
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146
+    },
+    "146": {
+     "valid": 40,
+     "kills": 12,
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146
+    },
+    "508": {
+     "valid": 40,
+     "kills": 12,
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146
+    },
+    "605": {
+     "valid": 40,
+     "kills": 12,
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146
+    }
+   }
+  },
+  "E2": {
+   "k_default": 22.500000000000032,
+   "k_override": 22.500000000000032,
+   "delta": 0.0,
+   "delta_interval": [
+    0.0,
+    0.0
+   ],
+   "sealed_label": "defaults close the gap",
+   "label": "defaults do not close the gap"
+  },
+  "identity": {
+   "default_vs_override": [
+    3040,
+    3040
+   ],
+   "mutants_all_identical": 74,
+   "sessions_identical": 2960,
+   "sessions": 3000
+  },
+  "reference": {
+   "p": 0.2425,
+   "failures": 97,
+   "sessions": 400,
+   "expected": 18.1875,
+   "expected_wilson": [
+    15.230730713184801,
+    21.5116816554774
+   ],
+   "central": [
+    11,
+    26
+   ],
+   "pmf": [
+    8.988718670754632e-10,
+    2.1581824531267304e-08,
+    2.556342186228329e-07,
+    1.991359628237931e-06,
+    1.147496340232154e-05,
+    5.216374452263264e-05,
+    0.00019482498641841339,
+    0.0006147871919370301,
+    0.0016729110222840965,
+    0.003986889891391398,
+    0.008423785176464596,
+    0.015935183179600743,
+    0.02720726545075946,
+    0.0422095961334326,
+    0.05984170465498908,
+    0.07790613123070854,
+    0.0935259248685486,
+    0.10391164201566758,
+    0.1071886501613762,
+    0.10294355510548009,
+    0.09227547711765145,
+    0.07736754210634457,
+    0.06079375720867579,
+    0.04484728164870169,
+    0.031106942881745234,
+    0.020314989628514014,
+    0.01250668947680794,
+    0.007266140457556305,
+    0.003987641439224677,
+    0.0020689265188830424,
+    0.0010155720712052955,
+    0.0004719442234441728,
+    0.0002077411247586354,
+    8.66574888857154e-05,
+    3.426932728794452e-05,
+    1.2851401661872263e-05,
+    4.571272318304398e-06,
+    1.5425138863745906e-06,
+    4.9380807583609e-07,
+    1.4997691327542753e-07,
+    4.3211170062524164e-08,
+    1.1808896591988212e-08,
+    3.0603285368833183e-09,
+    7.518698017164402e-10,
+    1.750527951190992e-10,
+    3.860533589461908e-11,
+    8.060089500167996e-12,
+    1.5920954823377975e-12,
+    2.9731376031555673e-13,
+    5.2445931047783584e-14,
+    8.730603175083183e-15,
+    1.3700713582849098e-15,
+    2.0243247791871471e-16,
+    2.812297516885563e-17,
+    3.667915231043754e-18,
+    4.483374332814957e-19,
+    5.125970182497064e-20,
+    5.46995718044241e-21,
+    5.434474358172554e-22,
+    5.0128367268705827e-23,
+    4.279385368593588e-24,
+    3.3687743933905054e-25,
+    2.435215387109712e-26,
+    1.608678612365942e-27,
+    9.656053551949033e-29,
+    5.231281614587264e-30,
+    2.537425325607383e-31,
+    1.0911641344048301e-32,
+    4.109606718589343e-34,
+    1.3346835805817013e-35,
+    3.6623566426145693e-37,
+    8.256602852545279e-39,
+    1.4684460518828236e-40,
+    1.931903798082651e-42,
+    1.6715250059229074e-44,
+    7.134782203499317e-47
+   ],
+   "tail_26": 0.027665250156844796,
+   "tail_30": 0.0018358522643728307
+  },
+  "chains_mean": 18.1,
+  "chains_interval": [
+   15.7,
+   20.4
+  ],
+  "rerun": {
+   "matched": true
+  }
+ },
+ "projects": [
+  {
+   "project": "aiosmtplib",
+   "found_by_100": 3,
+   "observed_additions": 0,
+   "predicted_additions": 4.717851234214976e-05
+  },
+  {
+   "project": "anonlink",
+   "found_by_100": 14,
+   "observed_additions": 0,
+   "predicted_additions": 0.6236375801340772
+  },
+  {
+   "project": "argon2cffi",
+   "found_by_100": 14,
+   "observed_additions": 0,
+   "predicted_additions": 1.22982533121076
+  },
+  {
+   "project": "attrs",
+   "found_by_100": 6,
+   "observed_additions": 0,
+   "predicted_additions": 0.3412649287523334
+  },
+  {
+   "project": "barva",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.076776851322464e-05
+  },
+  {
+   "project": "buku",
+   "found_by_100": 3,
+   "observed_additions": 0,
+   "predicted_additions": 7.564830427275737e-05
+  },
+  {
+   "project": "chalice",
+   "found_by_100": 2,
+   "observed_additions": 0,
+   "predicted_additions": 0.005815497282665172
+  },
+  {
+   "project": "chocolate",
+   "found_by_100": 10,
+   "observed_additions": 0,
+   "predicted_additions": 6.995434588663585e-05
+  },
+  {
+   "project": "ciw",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.727514952593495e-05
+  },
+  {
+   "project": "clkhash",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 0.6995910464734917
+  },
+  {
+   "project": "corrscope",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 5.612616123462644e-05
+  },
+  {
+   "project": "cryptoconditions",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 7.076776851322464e-05
+  },
+  {
+   "project": "datatyping",
+   "found_by_100": 36,
+   "observed_additions": 0,
+   "predicted_additions": 3.091005981037398e-05
+  },
+  {
+   "project": "dcstatthink",
+   "found_by_100": 22,
+   "observed_additions": 0,
+   "predicted_additions": 1.4165892418338832
+  },
+  {
+   "project": "dpath",
+   "found_by_100": 20,
+   "observed_additions": 0,
+   "predicted_additions": 2.532720313485496
+  },
+  {
+   "project": "dsntnn",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 6.426038750051433e-05
+  },
+  {
+   "project": "dvrip",
+   "found_by_100": 7,
+   "observed_additions": 0,
+   "predicted_additions": 0.5121328748033811
+  },
+  {
+   "project": "elmops",
+   "found_by_100": 11,
+   "observed_additions": 0,
+   "predicted_additions": 6.751407800686948e-05
+  },
+  {
+   "project": "geovoronoi",
+   "found_by_100": 35,
+   "observed_additions": 0,
+   "predicted_additions": 2.600918483008451
+  },
+  {
+   "project": "h2",
+   "found_by_100": 25,
+   "observed_additions": 0,
+   "predicted_additions": 0.39168414885996117
+  },
+  {
+   "project": "habitipy",
+   "found_by_100": 20,
+   "observed_additions": 0,
+   "predicted_additions": 3.868576741286968
+  },
+  {
+   "project": "harmonbot",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.971541740570132e-05
+  },
+  {
+   "project": "hissp",
+   "found_by_100": 2,
+   "observed_additions": 0,
+   "predicted_additions": 0.3432067923709672
+  },
+  {
+   "project": "hpack",
+   "found_by_100": 29,
+   "observed_additions": 22,
+   "predicted_additions": 51.065451679952204
+  },
+  {
+   "project": "hyperdome",
+   "found_by_100": 11,
+   "observed_additions": 0,
+   "predicted_additions": 0.43935192052156347
+  },
+  {
+   "project": "hyperlink",
+   "found_by_100": 5,
+   "observed_additions": 24,
+   "predicted_additions": 10.660879206238086
+  }
+ ],
+ "rule": {
+  "text": "raise the budget when the project's predicted additions are at least 0.5 mutations",
+  "threshold": 0.5,
+  "n_projects": 26,
+  "flagged": 10,
+  "with_late_find": 2,
+  "agree": 18
+ },
+ "validation": {
+  "records": [
+   "amendment-1-validation.json",
+   "amendment-10-validation.json",
+   "amendment-2-validation.json",
+   "amendment-3-validation.json",
+   "amendment-4-validation.json",
+   "amendment-5-validation.json",
+   "amendment-6-validation.json",
+   "amendment-7-validation.json",
+   "amendment-8-validation.json"
+  ],
+  "checks": [
+   {
+    "record": "amendment-1-validation.json",
+    "ok": 72,
+    "total": 72
+   },
+   {
+    "record": "amendment-2-validation.json",
+    "ok": 72,
+    "total": 72
+   },
+   {
+    "record": "amendment-3-validation.json",
+    "ok": 44,
+    "total": 44
+   },
+   {
+    "record": "amendment-4-validation.json",
+    "ok": 69,
+    "total": 69
+   },
+   {
+    "record": "amendment-5-validation.json",
+    "ok": 51,
+    "total": 51
+   },
+   {
+    "record": "amendment-6-validation.json",
+    "ok": 34,
+    "total": 34
+   },
+   {
+    "record": "amendment-7-validation.json",
+    "ok": 39,
+    "total": 39
+   },
+   {
+    "record": "amendment-8-validation.json",
+    "ok": 39,
+    "total": 39
+   },
+   {
+    "record": "amendment-10-validation.json",
+    "ok": 58,
+    "total": 58
+   }
+  ]
+ },
+ "superseded": [
+  "extension-validation.json"
+ ],
+ "ledger": [
+  {
+   "record": "extension-validation.json",
+   "passed": false,
+   "ok": 68,
+   "total": 71,
+   "rejected": 11,
+   "planted": 11,
+   "superseded": true
+  },
+  {
+   "record": "amendment-1-validation.json",
+   "passed": true,
+   "ok": 72,
+   "total": 72,
+   "rejected": 11,
+   "planted": 11,
+   "superseded": false
+  },
+  {
+   "record": "amendment-2-validation.json",
+   "passed": true,
+   "ok": 72,
+   "total": 72,
+   "rejected": 17,
+   "planted": 17,
+   "superseded": false
+  },
+  {
+   "record": "amendment-3-validation.json",
+   "passed": true,
+   "ok": 44,
+   "total": 44,
+   "rejected": 17,
+   "planted": 17,
+   "superseded": false
+  },
+  {
+   "record": "amendment-4-validation.json",
+   "passed": true,
+   "ok": 69,
+   "total": 69,
+   "rejected": 23,
+   "planted": 23,
+   "superseded": false
+  },
+  {
+   "record": "amendment-5-validation.json",
+   "passed": true,
+   "ok": 51,
+   "total": 51,
+   "rejected": 28,
+   "planted": 28,
+   "superseded": false
+  },
+  {
+   "record": "amendment-6-validation.json",
+   "passed": true,
+   "ok": 34,
+   "total": 34,
+   "rejected": 30,
+   "planted": 30,
+   "superseded": false
+  },
+  {
+   "record": "amendment-7-validation.json",
+   "passed": true,
+   "ok": 39,
+   "total": 39,
+   "rejected": 31,
+   "planted": 31,
+   "superseded": false
+  },
+  {
+   "record": "amendment-8-validation.json",
+   "passed": true,
+   "ok": 39,
+   "total": 39,
+   "rejected": 33,
+   "planted": 33,
+   "superseded": false
+  },
+  {
+   "record": "amendment-10-validation.json",
+   "passed": true,
+   "ok": 58,
+   "total": 58,
+   "rejected": 27,
+   "planted": 27,
+   "superseded": false
+  }
+ ],
+ "data_sha256": "1593c4021cab8feacab01e7a3965c4f0d9ab3537d95c79d6497aafad418d0fd5"
+}

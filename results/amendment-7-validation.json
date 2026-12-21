@@ -1,0 +1,1523 @@
+{
+ "validator": "validate/validate_amendment7.py",
+ "label": "second implementation",
+ "amendment": "AMENDMENT-7.md",
+ "validated": "results/run-11 (1,203 sessions and 1 direct call)",
+ "started": "2026-12-11T13:12:45+0530",
+ "seconds": 7.9,
+ "command": "environment/.venv/bin/python -B validate/validate_amendment7.py --out results/amendment-7-validation.json",
+ "imports": "the standard library and toolkit prt.integrity (hashing); nothing from src/ or scripts/; the idna check is an inline script run in environment/a3/.venv (idna 2.10)",
+ "inputs": {
+  "sessions": "6574946179c8dff54c48dd4102288b1d992800f791d677bef8f55aa9e11352b7",
+  "run_meta": "0c70c46d9565c5f6a841756a0cd9d5e6ca0ccad1818f6696b7859dc87a1bf443",
+  "analysis": "a3f1448e73136a9fc7fed46fa9c3d4e457636c00d20892a07bd16f8576420539",
+  "run8_sessions": "d95caafef61ebf409732254de1b5fef9dd02b0fb253764e4fcc5162f9ac37bfa",
+  "run10_sessions": "b230aca8e8ffcfaf4702c1373fe783de79c8f3919bddcd9ec3c00652b6f0be81",
+  "sweep": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "freeze_txt": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+  "receipts parsed": 1205
+ },
+ "tolerances": {
+  "counts, classes, pair tables, trace counts, labels, ids, hashes, seeds, host names": "exact",
+  "Wilson and Newcombe paired bounds": "0.01 points"
+ },
+ "recomputed": {
+  "primary_endpoint": {
+   "R": 0,
+   "of": 21,
+   "reading": "missed: the dynamic half holds for all 21 (no test-time run in 100 unmutated sessions), the sealed static half calls all 21 reachable"
+  },
+  "groups": {
+   "idn_21": {
+    "n": 21,
+    "dynamic": {
+     "import": 9,
+     "never": 12,
+     "test": 0
+    },
+    "static_reachable": 21,
+    "static_unreachable": 0,
+    "cannot_run_in_test_both": 0,
+    "runs_in_test": [],
+    "never_dynamic_but_static_reachable": [
+     18,
+     117,
+     258,
+     308,
+     324,
+     375,
+     388,
+     401,
+     415,
+     460,
+     471,
+     496,
+     597,
+     618,
+     625,
+     639,
+     834,
+     898,
+     948,
+     1008,
+     1083
+    ]
+   },
+   "decoded_3": {
+    "n": 3,
+    "dynamic": {
+     "import": 1,
+     "never": 1,
+     "test": 1
+    },
+    "static_reachable": 3,
+    "static_unreachable": 0,
+    "cannot_run_in_test_both": 0,
+    "runs_in_test": [
+     605
+    ],
+    "never_dynamic_but_static_reachable": [
+     146,
+     718
+    ]
+   },
+   "hpack_22": {
+    "n": 22,
+    "dynamic": {
+     "import": 22,
+     "never": 0,
+     "test": 0
+    },
+    "static_reachable": 22,
+    "static_unreachable": 0,
+    "cannot_run_in_test_both": 0,
+    "runs_in_test": [],
+    "never_dynamic_but_static_reachable": [
+     1683,
+     2052,
+     2231,
+     2382,
+     3265,
+     3277,
+     3413,
+     3431,
+     3646,
+     4238,
+     4351,
+     5573,
+     5613,
+     6729,
+     7210,
+     7900,
+     7925,
+     8052,
+     9452,
+     9622,
+     9657,
+     10145
+    ]
+   }
+  },
+  "coverage": {
+   "test_hostnames_idn": {
+    "sessions": 100,
+    "valid_with_cover": 100,
+    "test_lines_covered": 67,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 24,
+    "failure_wilson_pct": [
+     16.69,
+     33.23
+    ]
+   },
+   "test_decoded_urls": {
+    "sessions": 100,
+    "valid_with_cover": 100,
+    "test_lines_covered": 211,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0,
+    "failure_wilson_pct": [
+     0.0,
+     3.7
+    ]
+   },
+   "test_ordering_applies_to_encoding": {
+    "sessions": 100,
+    "valid_with_cover": 100,
+    "test_lines_covered": 227,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0,
+    "failure_wilson_pct": [
+     0.0,
+     3.7
+    ]
+   }
+  },
+  "dynamic_per_id": {
+   "18": [
+    "never",
+    0,
+    0
+   ],
+   "117": [
+    "never",
+    0,
+    0
+   ],
+   "146": [
+    "import",
+    0,
+    100
+   ],
+   "258": [
+    "import",
+    0,
+    100
+   ],
+   "308": [
+    "never",
+    0,
+    0
+   ],
+   "324": [
+    "never",
+    0,
+    0
+   ],
+   "375": [
+    "import",
+    0,
+    100
+   ],
+   "388": [
+    "import",
+    0,
+    100
+   ],
+   "401": [
+    "import",
+    0,
+    100
+   ],
+   "415": [
+    "import",
+    0,
+    100
+   ],
+   "460": [
+    "never",
+    0,
+    0
+   ],
+   "471": [
+    "never",
+    0,
+    0
+   ],
+   "496": [
+    "import",
+    0,
+    100
+   ],
+   "597": [
+    "never",
+    0,
+    0
+   ],
+   "605": [
+    "test",
+    100,
+    100
+   ],
+   "618": [
+    "import",
+    0,
+    100
+   ],
+   "625": [
+    "import",
+    0,
+    100
+   ],
+   "639": [
+    "import",
+    0,
+    100
+   ],
+   "718": [
+    "never",
+    0,
+    0
+   ],
+   "834": [
+    "never",
+    0,
+    0
+   ],
+   "898": [
+    "never",
+    0,
+    0
+   ],
+   "948": [
+    "never",
+    0,
+    0
+   ],
+   "1008": [
+    "never",
+    0,
+    0
+   ],
+   "1083": [
+    "never",
+    0,
+    0
+   ],
+   "1683": [
+    "import",
+    0,
+    100
+   ],
+   "2052": [
+    "import",
+    0,
+    100
+   ],
+   "2231": [
+    "import",
+    0,
+    100
+   ],
+   "2382": [
+    "import",
+    0,
+    100
+   ],
+   "3265": [
+    "import",
+    0,
+    100
+   ],
+   "3277": [
+    "import",
+    0,
+    100
+   ],
+   "3413": [
+    "import",
+    0,
+    100
+   ],
+   "3431": [
+    "import",
+    0,
+    100
+   ],
+   "3646": [
+    "import",
+    0,
+    100
+   ],
+   "4238": [
+    "import",
+    0,
+    100
+   ],
+   "4351": [
+    "import",
+    0,
+    100
+   ],
+   "5573": [
+    "import",
+    0,
+    100
+   ],
+   "5613": [
+    "import",
+    0,
+    100
+   ],
+   "6729": [
+    "import",
+    0,
+    100
+   ],
+   "7210": [
+    "import",
+    0,
+    100
+   ],
+   "7900": [
+    "import",
+    0,
+    100
+   ],
+   "7925": [
+    "import",
+    0,
+    100
+   ],
+   "8052": [
+    "import",
+    0,
+    100
+   ],
+   "9452": [
+    "import",
+    0,
+    100
+   ],
+   "9622": [
+    "import",
+    0,
+    100
+   ],
+   "9657": [
+    "import",
+    0,
+    100
+   ],
+   "10145": [
+    "import",
+    0,
+    100
+   ]
+  },
+  "static_own_read": {
+   "test_module_import_names": [
+    "DecodedURL",
+    "DrawCallable",
+    "EncodedURL",
+    "HyperlinkTestCase",
+    "IDNAError",
+    "SearchStrategy",
+    "Sequence",
+    "Text",
+    "check_label",
+    "composite",
+    "data",
+    "decoded_urls",
+    "digits",
+    "encoded_urls",
+    "given",
+    "hostname_labels",
+    "hostnames",
+    "hypothesis",
+    "idna_encode",
+    "idna_text",
+    "patch",
+    "paths",
+    "port_numbers",
+    "settings"
+   ],
+   "huffman_table_span": [
+    131,
+    4739
+   ],
+   "huffman_table_readers": [
+    "huffman_table.py:decode_huffman"
+   ]
+  },
+  "control": {
+   "sessions": 20,
+   "valid": 20,
+   "hits_test_positive": 20,
+   "hits_test_min": 2,
+   "fails": 20,
+   "same_as_run10": 20,
+   "passes": true,
+   "fails_at_input_1": 20
+  },
+  "repro": {
+   "deterministic": true,
+   "stat": [
+    577,
+    465,
+    465
+   ],
+   "reruns": [
+    {
+     "rerun": 1,
+     "valid": true,
+     "stat": [
+      577,
+      465,
+      465
+     ],
+     "same_stat": true,
+     "same_hostname": true
+    },
+    {
+     "rerun": 2,
+     "valid": true,
+     "stat": [
+      577,
+      465,
+      465
+     ],
+     "same_stat": true,
+     "same_hostname": true
+    },
+    {
+     "rerun": 3,
+     "valid": true,
+     "stat": [
+      577,
+      465,
+      465
+     ],
+     "same_stat": true,
+     "same_hostname": true
+    }
+   ],
+   "own_idna": {
+    "idna": "2.10",
+    "chars": 100,
+    "labels": [
+     {
+      "chars": 16,
+      "check_label": "ok",
+      "alabel_bytes": 49
+     },
+     {
+      "chars": 21,
+      "check_label": "ok",
+      "alabel_bytes": 57
+     },
+     {
+      "chars": 21,
+      "check_label": "ok",
+      "alabel_bytes": 57
+     },
+     {
+      "chars": 19,
+      "check_label": "ok",
+      "alabel_bytes": 54
+     },
+     {
+      "chars": 19,
+      "check_label": "ok",
+      "alabel_bytes": 54
+     }
+    ],
+    "encode": [
+     "IDNAError",
+     "Domain too long",
+     true
+    ]
+   },
+   "domain_bytes_with_dots": 275
+  },
+  "paired": {
+   "1683": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "2052": {
+    "abcd": [
+     0,
+     9,
+     0,
+     11
+    ],
+    "identical": 11,
+    "excess_pp": 45.0,
+    "ci95": [
+     19.95,
+     65.79
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "2231": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "2382": {
+    "abcd": [
+     0,
+     9,
+     0,
+     11
+    ],
+    "identical": 11,
+    "excess_pp": 45.0,
+    "ci95": [
+     19.95,
+     65.79
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "3265": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "3277": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "3413": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "3431": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "3646": {
+    "abcd": [
+     0,
+     12,
+     0,
+     8
+    ],
+    "identical": 8,
+    "excess_pp": 60.0,
+    "ci95": [
+     33.26,
+     78.12
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "4238": {
+    "abcd": [
+     0,
+     7,
+     0,
+     13
+    ],
+    "identical": 13,
+    "excess_pp": 35.0,
+    "ci95": [
+     11.66,
+     56.71
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "4351": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "5573": {
+    "abcd": [
+     0,
+     11,
+     0,
+     9
+    ],
+    "identical": 9,
+    "excess_pp": 55.0,
+    "ci95": [
+     28.7,
+     74.18
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "5613": {
+    "abcd": [
+     0,
+     7,
+     0,
+     13
+    ],
+    "identical": 13,
+    "excess_pp": 35.0,
+    "ci95": [
+     11.66,
+     56.71
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "6729": {
+    "abcd": [
+     0,
+     6,
+     0,
+     14
+    ],
+    "identical": 14,
+    "excess_pp": 30.0,
+    "ci95": [
+     7.68,
+     51.9
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "7210": {
+    "abcd": [
+     0,
+     11,
+     0,
+     9
+    ],
+    "identical": 9,
+    "excess_pp": 55.0,
+    "ci95": [
+     28.7,
+     74.18
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "7900": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "7925": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "8052": {
+    "abcd": [
+     0,
+     6,
+     0,
+     14
+    ],
+    "identical": 14,
+    "excess_pp": 30.0,
+    "ci95": [
+     7.68,
+     51.9
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "9452": {
+    "abcd": [
+     0,
+     20,
+     0,
+     0
+    ],
+    "identical": 0,
+    "excess_pp": 100.0,
+    "ci95": [
+     77.21,
+     100.0
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "9622": {
+    "abcd": [
+     0,
+     10,
+     0,
+     10
+    ],
+    "identical": 10,
+    "excess_pp": 50.0,
+    "ci95": [
+     24.26,
+     70.07
+    ],
+    "attributable": true,
+    "line_ran_in_test": 0
+   },
+   "9657": {
+    "abcd": [
+     0,
+     4,
+     0,
+     16
+    ],
+    "identical": 16,
+    "excess_pp": 20.0,
+    "ci95": [
+     -0.05,
+     41.6
+    ],
+    "attributable": false,
+    "line_ran_in_test": 0
+   },
+   "10145": {
+    "abcd": [
+     0,
+     4,
+     0,
+     16
+    ],
+    "identical": 16,
+    "excess_pp": 20.0,
+    "ci95": [
+     -0.05,
+     41.6
+    ],
+    "attributable": false,
+    "line_ran_in_test": 0
+   }
+  },
+  "paired_summary": {
+   "attributable": 20,
+   "of": 22,
+   "unmutated_arm": [
+    0,
+    440
+   ],
+   "unmutated_wilson_pct": [
+    0.0,
+    0.87
+   ]
+  }
+ },
+ "seal_problems": {},
+ "checks": [
+  {
+   "name": "all ten seals verify (PROTOCOL.md and AMENDMENT-1 to AMENDMENT-7)",
+   "ok": true
+  },
+  {
+   "name": "AMENDMENT-7 seal covers the design, runner, analysis, coverage plugin, static index, repro check and tests",
+   "ok": true
+  },
+  {
+   "name": "pinned versions in run-meta (idna 2.10, Hypothesis 6.123.4, Python 3.12.13); freeze.txt sha256 equals run-meta",
+   "ok": true
+  },
+  {
+   "name": "one receipt per row, names unique",
+   "ok": true
+  },
+  {
+   "name": "row statistics equal the own parse of every receipt's stdout",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "receipt seed, node ids, exit code, timeout, profile and cache-off flag equal the row",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "coverage plugin in reach sessions only; line tracer in mutant arms only",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "falsifying host name of every test_hostnames_idn row equals the own parse of its receipt",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "wt receipts hash only the test file; mutant receipts and traces hash the mutated file at run-meta's sha256",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "one test-file sha256 per test file over all sessions",
+   "ok": true,
+   "detail": {
+    "src/hyperlink/test/test_hypothesis.py": 1,
+    "test/test_hpack.py": 1
+   }
+  },
+  {
+   "name": "control file sha256 equals run-10's planted control",
+   "ok": true
+  },
+  {
+   "name": "phase sizes reach 300, control 20, repro 3, paired 880",
+   "ok": true,
+   "detail": {
+    "reach": 300,
+    "control": 20,
+    "repro": 3,
+    "paired": 880
+   }
+  },
+  {
+   "name": "reach: k = 1 to 100 for each of the 3 recording PBTs, alone, unmutated",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; run-meta late lists equal the sweep",
+   "ok": true,
+   "detail": [
+    46,
+    21,
+    {
+     "test_ordering_applies_to_encoding": 22,
+     "test_decoded_urls": 3
+    }
+   ]
+  },
+  {
+   "name": "paired: 22 hpack ids x 20 pairs x 2 arms, test_ordering_applies_to_encoding alone",
+   "ok": true
+  },
+  {
+   "name": "control: pairs 1 to 20, mutant arm only, test_hostnames_idn alone, traced line 247",
+   "ok": true
+  },
+  {
+   "name": "repro: the lowest-index failed run-8 session is the one in run-meta; 3 reruns with its seed",
+   "ok": true,
+   "detail": [
+    "idn-baseline-0002",
+    2
+   ]
+  },
+  {
+   "name": "every seed follows its AMENDMENT-7 rule (control seeds equal run-10's control seeds)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "both arms of every pair share one seed",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "every paired mutant traces the changed line recorded in run-meta",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01",
+   "ok": true,
+   "detail": {
+    "test_hostnames_idn": [
+     67,
+     0,
+     24
+    ],
+    "test_decoded_urls": [
+     211,
+     0,
+     0
+    ],
+    "test_ordering_applies_to_encoding": [
+     227,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "R recomputed from the own dynamic classes and the sealed static flags: 0 of 21",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)",
+   "ok": true,
+   "detail": {
+    "idn_21": {
+     "import": 9,
+     "never": 12,
+     "test": 0
+    },
+    "decoded_3": {
+     "import": 1,
+     "never": 1,
+     "test": 1
+    },
+    "hpack_22": {
+     "import": 22,
+     "never": 0,
+     "test": 0
+    }
+   }
+  },
+  {
+   "name": "no mutant has a test-time hit in the reach phase without a matching dynamic label",
+   "ok": true
+  },
+  {
+   "name": "static: the sealed graph calls none of the 46 unreachable, so no unreachable line needs an own reading (vacuous)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "static: the test module imports DecodedURL and EncodedURL at module level and the sealed root set contains both",
+   "ok": true,
+   "detail": [
+    "DecodedURL",
+    "DrawCallable",
+    "EncodedURL",
+    "HyperlinkTestCase",
+    "IDNAError",
+    "SearchStrategy",
+    "Sequence",
+    "Text",
+    "check_label",
+    "composite",
+    "data",
+    "decoded_urls",
+    "digits",
+    "encoded_urls",
+    "given",
+    "hostname_labels",
+    "hostnames",
+    "hypothesis",
+    "idna_encode",
+    "idna_text",
+    "patch",
+    "paths",
+    "port_numbers",
+    "settings"
+   ]
+  },
+  {
+   "name": "static: every hpack mutated line lies inside the module-level HUFFMAN_TABLE assignment, which a function or call of hpack reads",
+   "ok": true,
+   "detail": {
+    "span": [
+     131,
+     4739
+    ],
+    "readers": [
+     "huffman_table.py:decode_huffman"
+    ]
+   }
+  },
+  {
+   "name": "control: 20 valid, test-time count above 0 in 20 of 20 (min 2), 20 fail, 20 repeat run-10's mutant arm, passes",
+   "ok": true,
+   "detail": {
+    "sessions": 20,
+    "valid": 20,
+    "hits_test_positive": 20,
+    "hits_test_min": 2,
+    "fails": 20,
+    "same_as_run10": 20,
+    "passes": true,
+    "fails_at_input_1": 20
+   }
+  },
+  {
+   "name": "control rows per pair exact",
+   "ok": true
+  },
+  {
+   "name": "repro: run-8 receipt host name equals run-meta's; 3 of 3 reruns valid with (577, 465, 465) and the same host name",
+   "ok": true,
+   "detail": [
+    577,
+    465,
+    465
+   ]
+  },
+  {
+   "name": "repro: escaped host name equals ascii() of the host name",
+   "ok": true
+  },
+  {
+   "name": "repro-direct record equals its receipt stdout and analysis.json",
+   "ok": true
+  },
+  {
+   "name": "own idna check in the pinned venv: 100 characters, 5 labels pass check_label, A-labels 49, 57, 57, 54, 54 bytes, encode raises IDNAError 'Domain too long' (a UnicodeError); 275 bytes with dots, over the 253 limit",
+   "ok": true,
+   "detail": {
+    "own": {
+     "idna": "2.10",
+     "chars": 100,
+     "labels": [
+      {
+       "chars": 16,
+       "check_label": "ok",
+       "alabel_bytes": 49
+      },
+      {
+       "chars": 21,
+       "check_label": "ok",
+       "alabel_bytes": 57
+      },
+      {
+       "chars": 21,
+       "check_label": "ok",
+       "alabel_bytes": 57
+      },
+      {
+       "chars": 19,
+       "check_label": "ok",
+       "alabel_bytes": 54
+      },
+      {
+       "chars": 19,
+       "check_label": "ok",
+       "alabel_bytes": 54
+      }
+     ],
+     "encode": [
+      "IDNAError",
+      "Domain too long",
+      true
+     ]
+    },
+    "domain_bytes_with_dots": 275
+   }
+  },
+  {
+   "name": "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit",
+   "ok": true,
+   "detail": {
+    "attributable": 20,
+    "wt": [
+     0,
+     440
+    ],
+    "wilson": [
+     0.0,
+     0.87
+    ]
+   }
+  },
+  {
+   "name": "paired: 10 ids fail 20 of 20 in the mutant arm (excess 100.0); the rest fail 4 to 12 of 20",
+   "ok": true,
+   "detail": [
+    1683,
+    2231,
+    3265,
+    3277,
+    3413,
+    3431,
+    4351,
+    7900,
+    7925,
+    9452
+   ]
+  },
+  {
+   "name": "failure handling: 0 of 1,203 not valid",
+   "ok": true
+  },
+  {
+   "name": "run-end counts equal the rows (sessions, phases, rc counts, errors, timeouts, missing statistics)",
+   "ok": true,
+   "detail": {
+    "1": 343,
+    "0": 860
+   }
+  }
+ ],
+ "checks_passed": 39,
+ "checks_total": 39,
+ "corruption_tests": [
+  {
+   "name": "rows reversed and the statistics of the two arms of pair 1 of id 1683 swapped",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "row statistics equal the own parse of every receipt's stdout",
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)",
+    "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit",
+    "paired: 10 ids fail 20 of 20 in the mutant arm (excess 100.0); the rest fail 4 to 12 of 20"
+   ]
+  },
+  {
+   "name": "coverage records of two reach sessions of different PBTs swapped (k = 3)",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)"
+   ]
+  },
+  {
+   "name": "two paired mutant receipts swapped between rows (ids 9657 and 1683, pair 2)",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "row statistics equal the own parse of every receipt's stdout",
+    "receipt seed, node ids, exit code, timeout, profile and cache-off flag equal the row",
+    "wt receipts hash only the test file; mutant receipts and traces hash the mutated file at run-meta's sha256"
+   ]
+  },
+  {
+   "name": "run-8 indices reordered so a different session becomes the lowest-index failure",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "repro: the lowest-index failed run-8 session is the one in run-meta; 3 reruns with its seed",
+    "every seed follows its AMENDMENT-7 rule (control seeds equal run-10's control seeds)",
+    "repro: run-8 receipt host name equals run-meta's; 3 of 3 reruns valid with (577, 465, 465) and the same host name"
+   ]
+  },
+  {
+   "name": "the changed lines of hpack ids 9657 and 10145 swapped in run-meta",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "every paired mutant traces the changed line recorded in run-meta",
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)"
+   ]
+  },
+  {
+   "name": "id 117's line 245 added to the test-time coverage of one reach session",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)"
+   ]
+  },
+  {
+   "name": "id 258's line (an import-time id) removed from the import-time coverage of every test_hostnames_idn reach session",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)"
+   ]
+  },
+  {
+   "name": "a new test-time line planted in reach session 90 (saturation count)",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01"
+   ]
+  },
+  {
+   "name": "one unmutated test_hostnames_idn failure hidden in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01"
+   ]
+  },
+  {
+   "name": "an unmutated paired-arm failure planted for id 9657 in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)",
+    "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit"
+   ]
+  },
+  {
+   "name": "one more mutant-arm failure planted for id 9657 in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)",
+    "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit"
+   ]
+  },
+  {
+   "name": "control pair 7 test-time count set to 0",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "control: 20 valid, test-time count above 0 in 20 of 20 (min 2), 20 fail, 20 repeat run-10's mutant arm, passes",
+    "control rows per pair exact"
+   ]
+  },
+  {
+   "name": "a repro rerun validcount changed in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "repro: run-8 receipt host name equals run-meta's; 3 of 3 reruns valid with (577, 465, 465) and the same host name"
+   ]
+  },
+  {
+   "name": "a paired mutant trace given 1 test-time hit (id 2231)",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)",
+    "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit"
+   ]
+  },
+  {
+   "name": "Newcombe interval of id 2052 moved",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)"
+   ]
+  },
+  {
+   "name": "reach session k = 100 of test_hostnames_idn dropped",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes reach 300, control 20, repro 3, paired 880",
+    "reach: k = 1 to 100 for each of the 3 recording PBTs, alone, unmutated",
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "coverage summary per PBT: sessions, test-time lines, lines first seen in sessions 51 to 100, unmutated failures exact; Wilson within 0.01"
+   ]
+  },
+  {
+   "name": "a paired wt session duplicated",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes reach 300, control 20, repro 3, paired 880",
+    "paired summary: 20 of 22 attributable, 9657 and 10145 not; unmutated arm 0 of 440 (Wilson 0.0 to 0.87); 0 ids with a test-time hit",
+    "failure handling: 0 of 1,203 not valid",
+    "run-end counts equal the rows (sessions, phases, rc counts, errors, timeouts, missing statistics)"
+   ]
+  },
+  {
+   "name": "control pair 20 dropped",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes reach 300, control 20, repro 3, paired 880",
+    "control: pairs 1 to 20, mutant arm only, test_hostnames_idn alone, traced line 247",
+    "control: 20 valid, test-time count above 0 in 20 of 20 (min 2), 20 fail, 20 repeat run-10's mutant arm, passes",
+    "failure handling: 0 of 1,203 not valid"
+   ]
+  },
+  {
+   "name": "AMENDMENT-5 late list edited (1083 replaced by 307)",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; run-meta late lists equal the sweep",
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)"
+   ]
+  },
+  {
+   "name": "a late find moved from hpack's PBT to test_decoded_urls in run-meta",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; run-meta late lists equal the sweep",
+    "paired: 22 hpack ids x 20 pairs x 2 arms, test_ordering_applies_to_encoding alone",
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)"
+   ]
+  },
+  {
+   "name": "R changed to 21",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "R recomputed from the own dynamic classes and the sealed static flags: 0 of 21"
+   ]
+  },
+  {
+   "name": "control pass label flipped to false",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "control: 20 valid, test-time count above 0 in 20 of 20 (min 2), 20 fail, 20 repeat run-10's mutant arm, passes"
+   ]
+  },
+  {
+   "name": "id 9657 labelled attributable",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "paired: tables, identity counts, traced test-time counts and labels exact; Newcombe bounds within 0.01 points (22 ids)"
+   ]
+  },
+  {
+   "name": "repro deterministic flipped to false",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "repro: run-8 receipt host name equals run-meta's; 3 of 3 reruns valid with (577, 465, 465) and the same host name"
+   ]
+  },
+  {
+   "name": "id 18 dynamic class relabelled test",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "dynamic class per mutant: file, line, group, sessions, test-time and import-time session counts (exact, 46 ids)"
+   ]
+  },
+  {
+   "name": "id 18 static flag flipped to unreachable",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "R recomputed from the own dynamic classes and the sealed static flags: 0 of 21",
+    "group tallies exact (idn_21 9 import 12 never; decoded_3 1 test 1 import 1 never; hpack_22 22 import)",
+    "static: the sealed graph calls none of the 46 unreachable, so no unreachable line needs an own reading (vacuous)"
+   ]
+  },
+  {
+   "name": "one reach seed changed in row and receipt",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "every seed follows its AMENDMENT-7 rule (control seeds equal run-10's control seeds)"
+   ]
+  },
+  {
+   "name": "a paired mutant receipt hashes a different mutated file",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts and traces hash the mutated file at run-meta's sha256"
+   ]
+  },
+  {
+   "name": "a paired wt receipt also hashes the mutated file",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts and traces hash the mutated file at run-meta's sha256"
+   ]
+  },
+  {
+   "name": "run-meta control sha256 edited",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts and traces hash the mutated file at run-meta's sha256",
+    "control file sha256 equals run-10's planted control"
+   ]
+  },
+  {
+   "name": "the wt arm of one pair given a different seed in row and receipt",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "every seed follows its AMENDMENT-7 rule (control seeds equal run-10's control seeds)",
+    "both arms of every pair share one seed"
+   ]
+  }
+ ],
+ "corruptions_rejected": 31,
+ "corruptions_total": 31,
+ "not_independently_checked": [
+  "The static name graph itself (109 of 133 hyperlink functions reached, 39 of 83 hpack) is not rebuilt. AMENDMENT-7 scopes the own static check to mutants the graph calls unreachable; it calls none, so that check is vacuous. What this implementation reads itself: the test module's module-level imports (DecodedURL and EncodedURL among them, both in the sealed root set) and the hpack lines inside the module-level HUFFMAN_TABLE assignment with the functions that read it.",
+  "The import-time versus test-time split is the coverage plugin's (lines after the first test call); this implementation re-reads the recorded split, it does not re-trace.",
+  "The hpack changed lines are taken from run-meta (difflib in the runner); this implementation checks that every paired trace counts that line and that every line lies in HUFFMAN_TABLE, not the difflib step itself."
+ ],
+ "notes": [
+  "A dynamic class is test if the mutated line is in the test-time coverage of at least one valid reach session of the recording PBT, else import if it is in the import-time coverage of one, else never. Saturation counts test-time (file, line) pairs first seen in reach sessions k = 51 to 100.",
+  "Row corruptions keep the original file hashes, as if an editor had also rewritten the analysis inputs; they must be caught by the receipts, the design checks or the recomputation. Coverage and trace records exist only in sessions.jsonl; the receipts carry the plugin flags, the seed, the host name and the hashed mutant file."
+ ],
+ "passed": true
+}

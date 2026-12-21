@@ -1,0 +1,38 @@
+{
+ "finished": "2026-12-11T13:02:25+0530",
+ "sessions": 1203,
+ "phases": [
+  {
+   "phase": "reach",
+   "sessions": 300,
+   "finished": "2026-12-11T12:52:54+0530"
+  },
+  {
+   "phase": "control",
+   "sessions": 20,
+   "finished": "2026-12-11T12:52:59+0530"
+  },
+  {
+   "phase": "repro",
+   "sessions": 3,
+   "finished": "2026-12-11T12:53:02+0530"
+  },
+  {
+   "phase": "repro-direct",
+   "calls": 1,
+   "finished": "2026-12-11T12:53:02+0530"
+  },
+  {
+   "phase": "paired",
+   "sessions": 880,
+   "finished": "2026-12-11T13:02:25+0530"
+  }
+ ],
+ "errors": 0,
+ "timed_out": 0,
+ "missing_stats": 0,
+ "rc_counts": {
+  "0": 860,
+  "1": 343
+ }
+}

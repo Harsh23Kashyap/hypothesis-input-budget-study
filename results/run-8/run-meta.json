@@ -1,0 +1,33 @@
+{
+ "amendment": 4,
+ "run": "run-8",
+ "started": "2026-12-10T14:22:25+0530",
+ "sessions": 400,
+ "workers": 6,
+ "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+ "python": "<workspace>/projects/study-297/environment/a3/.venv/bin/python",
+ "session_timeout_s": 600,
+ "seed_rule": "int(sha256('amendment-4:hyperlink:idn-baseline:<i>')[:12], 16), i = 1..N",
+ "profile": "scripts/a3_profile.py (max_examples 500, database None, deadline None)",
+ "freeze_txt_sha256": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+ "tree": {
+  "commit": "ec7d17268809f89f044e04d71225d6a6e4df264d",
+  "sha256": "2025842a04feb3c6e87b55e6a17b84e54dd0ae4ed21c306568eb9dcf5a3630d5"
+ },
+ "command_example": [
+  "<workspace>/projects/study-297/environment/a3/.venv/bin/python",
+  "-B",
+  "-m",
+  "pytest",
+  "-p",
+  "a3_profile",
+  "-p",
+  "no:cacheprovider",
+  "-q",
+  "-o",
+  "addopts=",
+  "--hypothesis-show-statistics",
+  "--hypothesis-seed=31487698821894",
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn"
+ ]
+}

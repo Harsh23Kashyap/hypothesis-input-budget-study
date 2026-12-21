@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "scope": "Two environment files; not a complete source-release manifest",
+  "files": [
+    {
+      "path": "environment/a3/build_env.sh",
+      "original_sha256": "3b08e97c627fb855c2b7174a0a22f180dadd8da14808dd1aca4ed3d32335e710",
+      "received_release_sha256": "67e3bdfe8234c48bb8e05d44d563de5915db7be20c0cc46b8d430f70eb12b32c",
+      "candidate_sha256": "f00ce1d492546b6ae46113c035bc0e9eea88184ac007d78d047f34c2e374cc54",
+      "original_seal": "results/freeze-amendment-3.json",
+      "original_seal_applies_to_candidate": false
+    },
+    {
+      "path": "environment/a3/freeze.txt",
+      "original_sha256": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+      "received_release_sha256": "24f8bcbc293c2c1c3a7ecacbddf472fcf9f1e4a304f5f429831e4c86dcc03a71",
+      "candidate_sha256": "24f8bcbc293c2c1c3a7ecacbddf472fcf9f1e4a304f5f429831e4c86dcc03a71",
+      "original_seal": "results/freeze-amendment-3.json",
+      "original_seal_applies_to_candidate": false
+    }
+  ],
+  "original_records_unchanged": true
+}

@@ -1,0 +1,14 @@
+{
+  "source": "website/src/charts.ts",
+  "original_sha256": "1d96f26e35e6518888f49d65afbe48da77e7491d4bee988fa590e9963ac70b31",
+  "current_sha256": "4ec037261b313a381a2d7fdf8b91f5fc00b63d0e04d5ec2e0042988f033e80d0",
+  "change": "Phone ledger names/counts on separate lines with explicit spacing; desktop geometry unchanged",
+  "before_phone_overlaps": 1,
+  "after_phone_tablet_desktop_overlaps": [
+    0,
+    0,
+    0
+  ],
+  "all_existing_labels_and_counts_preserved": true,
+  "original_working_scientific_code_changed": false
+}

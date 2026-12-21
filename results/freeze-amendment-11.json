@@ -1,0 +1,9 @@
+{
+ "label": "amendment-11",
+ "sealed_at": "2026-12-12T05:30:15+0530",
+ "files": {
+  "AMENDMENT-11.md": "02ab33d2cd7539428731da676c72d1d47f93d5173215775f03e4e781b670817f",
+  "scripts/analyze_amendment11.py": "b0846ff5794ae9faaead28e79a7a3d0fe93e789057f72774c795714736b96c2c",
+  "tests/test_amendment11.py": "d441893dadbae57f01830e5c41f234c87368ac9a8ac431b89b591feeb5852239"
+ }
+}

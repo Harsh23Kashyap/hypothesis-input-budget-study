@@ -1,0 +1,312 @@
+{
+ "run": "run-1",
+ "baseline_within_tolerance": true,
+ "fig24_counts": {
+  "1": 185,
+  "20": 257,
+  "100": 291,
+  "350": 322,
+  "500": 337
+ },
+ "primary": {
+  "endpoint": "|error(goel_okumoto)| - |error(sbg)| at c = 100, H = 500, percentage points",
+  "point": 6.8488216003046665,
+  "ci95": [
+   -5.307972460380293,
+   9.829894602321545
+  ],
+  "B": 2000,
+  "seed": 0,
+  "observed_additions": 46,
+  "found_by_100": 291,
+  "found_by_500": 337,
+  "target": "D > 0 with the 95% interval above 0",
+  "met": false,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.489812419172947,
+  "ci95": [
+   -5.333768805438955,
+   18.424196278118277
+  ],
+  "half_width": 11.878982541778615,
+  "target": "|error| <= 3.0",
+  "met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": false,
+  "predicted_additions": 22.44261407783174,
+  "predicted_share": 0.9283996078712546,
+  "observed_share": 0.8635014836795252
+ },
+ "errors_pp": {
+  "sbg": 6.489812419172947,
+  "goel_okumoto": 13.338634019477613,
+  "musa_okumoto": 3.2082140134044757,
+  "none": 13.649851632047483
+ },
+ "errors_ci95": {
+  "sbg": [
+   -5.333768805438955,
+   18.424196278118277
+  ],
+  "goel_okumoto": [
+   -0.0386241159032672,
+   25.43598353235331
+  ],
+  "musa_okumoto": [
+   -10.18788692368176,
+   15.497305942081114
+  ],
+  "none": [
+   0.0,
+   29.377302115987444
+  ]
+ },
+ "musa_okumoto_vs_sbg": {
+  "point": -3.281598405768471,
+  "ci95": [
+   -5.372239300459803,
+   5.619262342376095
+  ],
+  "tie": false,
+  "decision": "inconclusive"
+ },
+ "seed_stability": {
+  "sbg": {
+   "seed0": [
+    -5.333768805438955,
+    18.424196278118277
+   ],
+   "by_seed": [
+    {
+     "seed": 1,
+     "lo": -5.24447762052629,
+     "hi": 18.10192545797894,
+     "max_abs_dev": 0.3222708201393374
+    },
+    {
+     "seed": 2,
+     "lo": -5.140925127342803,
+     "hi": 18.990263767405775,
+     "max_abs_dev": 0.566067489287498
+    },
+    {
+     "seed": 3,
+     "lo": -5.097630422803417,
+     "hi": 18.732387919795972,
+     "max_abs_dev": 0.30819164167769486
+    },
+    {
+     "seed": 4,
+     "lo": -5.006617715389392,
+     "hi": 19.7009448720865,
+     "max_abs_dev": 1.2767485939682217
+    }
+   ],
+   "max_abs_dev": 1.2767485939682217,
+   "within_tolerance": false
+  },
+  "D_goel_okumoto": {
+   "seed0": [
+    -5.307972460380293,
+    9.829894602321545
+   ],
+   "by_seed": [
+    {
+     "seed": 1,
+     "lo": -4.866533766755507,
+     "hi": 9.856628332002103,
+     "max_abs_dev": 0.4414386936247867
+    },
+    {
+     "seed": 2,
+     "lo": -5.077081047396548,
+     "hi": 9.860535266557966,
+     "max_abs_dev": 0.2308914129837456
+    },
+    {
+     "seed": 3,
+     "lo": -5.015907207738595,
+     "hi": 10.055259313440946,
+     "max_abs_dev": 0.2920652526416987
+    },
+    {
+     "seed": 4,
+     "lo": -4.964741490844174,
+     "hi": 10.37054158057765,
+     "max_abs_dev": 0.5406469782561043
+    }
+   ],
+   "max_abs_dev": 0.5406469782561043,
+   "within_tolerance": false
+  },
+  "D_musa_okumoto": {
+   "seed0": [
+    -5.372239300459803,
+    5.619262342376095
+   ],
+   "by_seed": [
+    {
+     "seed": 1,
+     "lo": -5.394010863378852,
+     "hi": 5.614909865431264,
+     "max_abs_dev": 0.02177156291904847
+    },
+    {
+     "seed": 2,
+     "lo": -5.267934275463324,
+     "hi": 5.794188193085974,
+     "max_abs_dev": 0.17492585070987943
+    },
+    {
+     "seed": 3,
+     "lo": -5.446695332586282,
+     "hi": 5.3827132733963605,
+     "max_abs_dev": 0.23654906897973405
+    },
+    {
+     "seed": 4,
+     "lo": -5.493538880417509,
+     "hi": 5.406468946583782,
+     "max_abs_dev": 0.21279339579231227
+    }
+   ],
+   "max_abs_dev": 0.23654906897973405,
+   "within_tolerance": true
+  }
+ },
+ "bootstrap_finite_replicates": {
+  "sbg": 2000,
+  "goel_okumoto": 2000,
+  "musa_okumoto": 2000,
+  "none": 2000,
+  "observed_share": 2000,
+  "abs_err_minus_sbg.goel_okumoto": 2000,
+  "abs_err_minus_sbg.musa_okumoto": 2000,
+  "abs_err_minus_sbg.none": 2000
+ },
+ "heldout": {
+  "n_projects": 29,
+  "observed_additions": 22,
+  "sbg_error_pp": 0.5159007208437094,
+  "sbg_ci95": [
+   -6.25424176473373,
+   6.225727868027723
+  ],
+  "D_goel_okumoto": 7.2186831876961515,
+  "D_ci95": [
+   -6.219172196268094,
+   10.799539426996114
+  ],
+  "decision": "inconclusive"
+ },
+ "cutoffs": {
+  "20": {
+   "observed_additions": 80,
+   "errors_pp": {
+    "sbg": 12.755351572219398,
+    "goel_okumoto": 23.695867937751547,
+    "musa_okumoto": 2.7740789319459003,
+    "none": 23.73887240356083
+   },
+   "sbg_ci95": [
+    -9.639532720118961,
+    34.67287901033779
+   ],
+   "D_goel_okumoto_ci95": [
+    -6.8201210432446,
+    16.08678986970598
+   ]
+  },
+  "50": {
+   "observed_additions": 68,
+   "errors_pp": {
+    "sbg": 11.9358959501508,
+    "goel_okumoto": 20.120621598717747,
+    "musa_okumoto": 6.388319388939124,
+    "none": 20.178041543026705
+   },
+   "sbg_ci95": [
+    -6.126521416949437,
+    28.078836988075903
+   ],
+   "D_goel_okumoto_ci95": [
+    -5.275995428893309,
+    13.118185583105205
+   ]
+  },
+  "100": {
+   "observed_additions": 46,
+   "errors_pp": {
+    "sbg": 6.489812419172947,
+    "goel_okumoto": 13.338634019477613,
+    "musa_okumoto": 3.2082140134044757,
+    "none": 13.649851632047483
+   },
+   "sbg_ci95": [
+    -5.4060514006964935,
+    18.525512729040077
+   ],
+   "D_goel_okumoto_ci95": [
+    -5.335491540103697,
+    9.879650125393654
+   ]
+  },
+  "200": {
+   "observed_additions": 36,
+   "errors_pp": {
+    "sbg": 7.174715547951827,
+    "goel_okumoto": 10.622156581086218,
+    "musa_okumoto": 4.944016332158108,
+    "none": 10.682492581602377
+   },
+   "sbg_ci95": [
+    -2.178426802779523,
+    19.52515192573083
+   ],
+   "D_goel_okumoto_ci95": [
+    -2.1784268027792355,
+    6.704670406153663
+   ]
+  }
+ },
+ "lopo_sbg_error_pp": {
+  "min": 0.22713580589063254,
+  "max": 7.576102375909488,
+  "argmin": "hyperlink"
+ },
+ "loto_sbg_error_pp": {
+  "min": 1.113952074918767,
+  "max": 7.483519920304538,
+  "n_tests": 136
+ },
+ "pair_level_errors_pp": {
+  "sbg": 1.4814049528930173,
+  "goel_okumoto": 4.269537832128378,
+  "musa_okumoto": -0.08464060822436226,
+  "none": 4.286892003297604
+ },
+ "ablation_no_first_input_split_error_pp": 3.498935621481958,
+ "decision_rule": {
+  "rule": "raise the budget when the project's predicted additions are at least 0.5 mutations",
+  "n_projects": 26,
+  "flagged": 10,
+  "with_late_find": 2,
+  "agree": 18,
+  "true_pos": 2,
+  "false_pos": 8,
+  "false_neg": 0,
+  "true_neg": 16,
+  "late_find_projects": {
+   "hpack": {
+    "observed": 22,
+    "predicted": 51.065451679952204
+   },
+   "hyperlink": {
+    "observed": 24,
+    "predicted": 10.660879206238086
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "run": "run-3",
+ "command": [
+  "<workspace>/projects/study-297/environment/.venv/bin/python",
+  "<workspace>/projects/study-297/scripts/run_amendment1.py",
+  "--package",
+  "<workspace>/projects/study-297",
+  "--run",
+  "run-3",
+  "--sweep",
+  "<workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv",
+  "--detections",
+  "<workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/tested_detections.csv"
+ ],
+ "started": "2026-12-09T07:59:55+0530",
+ "finished": "2026-12-09T08:15:19+0530",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 923.639,
+ "receipt": "results/receipts/run-3.json.gz"
+}

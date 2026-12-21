@@ -1,0 +1,347 @@
+{
+  "scope": "Exact original and distribution file hash pairs; does not re-seal historical execution",
+  "entries": [
+    {
+      "path": "results/amendment-4-rerun.json",
+      "original_sha256": "5e5a9d1d754d7c32031c5d7f9e6cea44531b8ccbbfd991e2611d728a7fd1973e",
+      "release_sha256": "51377b3c9057cf5af9704ef4b6906f57fef95313815be07db85ac19efd40f335",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/rerun.json",
+      "original_sha256": "c0b66c52781033fecb8784e48e4165ed507b06dc4e927f4592aeae293ac1ad7a",
+      "release_sha256": "9e4edd15a48770defe48f51e289389ab443b0bc5d9d750455dd09424c9d6ebe5",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-4-run.json",
+      "original_sha256": "907f8e163c583372e479a33a3f27e8daafb2aee6324dfac48eb39b7e4ed98787",
+      "release_sha256": "f67f7c2a66e2cacabe9870a37ac183a4f310477c838f7ed2034998cb48b93f48",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-5-run.json",
+      "original_sha256": "15a4771f4978d5cb70986bc4ff3a0689512963722df28f8be14844986b8d23ac",
+      "release_sha256": "2c220c6d0e9b8eac82b9d8616a00421aec4fe3c4983f85039df89edad894e188",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-1-rerun.json",
+      "original_sha256": "7739da6b6671c95a323439c569ef706c930296f70632f26b473d085b7a8cca01",
+      "release_sha256": "572eba2510bf37051f3bdc6f761b3aee7086836220dc507f7c43b7b46f04f4d0",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-6-rerun.json",
+      "original_sha256": "c18577973277ecde5665abd3adaba57cf0326a48ccee8b5e31bdd104d9caff56",
+      "release_sha256": "e6a604fa881f3b041fa17eda91fdd322b7ea70d52c2fc91eb1ad87651b778fec",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-3-run.json",
+      "original_sha256": "84f43dfdb58b303f190a59de2b5a4b4b77a32ec5c04ffba47c14243d7776a432",
+      "release_sha256": "a727f11767c828f5ca980355c012ede174a853834be8da1c444d215cd4a233a0",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-2-run.json",
+      "original_sha256": "be627ed5aebf19e997f1d94c6893533a2310301a8ebfa822b94fb8ab0426d567",
+      "release_sha256": "4dd7ef5b2726660feab2bf55f7623ce5a9b6ac04888610d40b13a0e2a27f8a51",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-8-run.json",
+      "original_sha256": "1eadc169a3e1a446d70a57a4e079ae9a0f3fe55612a726a4f03b8c43be0a51ba",
+      "release_sha256": "22c0f2a25854710a21e57bbefe94660285ea62889bae75f53c44688de8d3fbf1",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/extension-run.json",
+      "original_sha256": "ff9897c733a4090ffd8fd361cad4b5d5aeb97cc0bc9a236ac18bef7bee6c403c",
+      "release_sha256": "fdf6f2f1d05b64744987e2b5d841a178b9c72cad35ed433dd2b2f3f12454657e",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-3-rerun.json",
+      "original_sha256": "47498c3287d4054bbac083d1ae0ef9d07458e1fa045e457beb1d404c6f740c00",
+      "release_sha256": "01181ea7a23cb6ddaa7a320e08291eb570dde220c5b1eef8d3bc83ee9b353d31",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-7-run.json",
+      "original_sha256": "66f574a1124e36493b57f1fa665d19a06b2c2352b64c6f60b97f46dabbfb184e",
+      "release_sha256": "a1e2b2b90cbc036e68960948a52d25691d6faaf641936239558012747fa75643",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-6-run.json",
+      "original_sha256": "77f357cc6700ccbdf5e8fccab70de6ee292e10f2e5a9211f74fc25445b4cd95c",
+      "release_sha256": "15740f55e9b9563a926939211c821e3a885887c52110e26b8e304eee38aa4082",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-5-rerun.json",
+      "original_sha256": "4c44c37f510cd63d6bcecb67add47b817901069ba1b4ae68e255a7c0bfea149b",
+      "release_sha256": "1c5a738d2df15c527c1dd1b7a085856eacfcbba1225841f0c2d035836db96d03",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-8-rerun.json",
+      "original_sha256": "826d73b8968f35f6b6fc47e9a006f0a82916871759d391e25182dedd486f4654",
+      "release_sha256": "b4f6538a5f8353dc05f01d39514cc0b52704457eba604b93b3e2029c468122b7",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-10-rerun.json",
+      "original_sha256": "27eca269e9324e62aede381e9694a271b0fc3b3cf5672d69c0ad0e66079c1c0d",
+      "release_sha256": "58ee9ac90c7a8b0a6629f68d236b12e680aaccde207bc4d697e018e4fefc9a0f",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-2-rerun.json",
+      "original_sha256": "8b6b79d58e7784b3ffd45f9c0db013ee8ed6a2cd9423da14056cc15b0aa7a8a1",
+      "release_sha256": "dbbf5ac3b5272926fa74fc88db011771273fa026a69e0d0aab65e9ed02a24c50",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-7-rerun.json",
+      "original_sha256": "8c20273a4a8c7ae10bbd604a4e19db841e1fe9022ee8494da0091b94663474aa",
+      "release_sha256": "1cc7d76011a464369b4f7175fec7f12ca8ee3a895a45d051eb8ecd1ea4c8a097",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-10-run.json",
+      "original_sha256": "aafc49a6b04895609e16867aa2a74a1acf1638765b184128f6111cc593416493",
+      "release_sha256": "b39f32d46d9f4a42c7f123484ca2f0923a31380944846d8dbb89a246649efcce",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/amendment-1-run.json",
+      "original_sha256": "9b48c39295ad6ff48c2cb6fcea54b3197a2d91da1e934498d469b3d468cb2fe4",
+      "release_sha256": "32bc674e5f5036a23a28d14e056ad0f9393762233afc1708aa478e0758a10e38",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-8-analysis.call.json",
+      "original_sha256": "7e210335f1179bca6413ad8e46e670ee21d681b9265129df16ad492d1caa619e",
+      "release_sha256": "94516d7e119b32043b09d43de8f2606b0bf2d49a2f62f92bd7dac387cd236a7c",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-13-analysis.call.json",
+      "original_sha256": "f80c2ed5f6e7bb79793618c32a58cd0b048104c21a6ec90eca75ac379268cdf4",
+      "release_sha256": "2ece60da3487a62be4834cd40b975405b9fb30c5c5a70d05cfd97115e4000670",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-10-analysis.call.json",
+      "original_sha256": "079c3be75ea1cec422d190f856c6b219fb5d7c5165383adb103c34ea491c78d6",
+      "release_sha256": "d0f86cabbfdbc6a3276fda679572328b9f70b9f24948cb8ebbdf1b0c55f34706",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-7.launch.json",
+      "original_sha256": "097b916f452c29b1fcf617b20b67ae30262ae340841b13d9292c009c6b312fbc",
+      "release_sha256": "1283889f734a4a18acb8e13b18cf022a270db701d6ba1351d671494c45af2206",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-12.launch.json",
+      "original_sha256": "5d7fd81793c30399756ba072d113c6e76e5d6620691733815ceaf339908d12c8",
+      "release_sha256": "82a5744661eed93bb359b9e7132f23809a8f0b8d08895ccd88c8f60931f527f0",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-11.launch.json",
+      "original_sha256": "550b3fa7a5a0e68416535351c04fbe304f67c57910a96e6de1a3377ac3161adf",
+      "release_sha256": "962b5ce9b0d533add81b7fa1d48290098eee1e438ce5a8ea3fea40482ffd7fc1",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-12-a9-analysis.call.json",
+      "original_sha256": "b63df6772e068d6f665e5804d92545b6bb98f998b236c4013fcd3c39bb237b55",
+      "release_sha256": "ae362a1afef2dc5ad5ee74bf0e70198128edfda61b9d5a1a806e92e351e8064a",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-8.launch.json",
+      "original_sha256": "036af7fce1c0a154537af02b9dfe275962229d83af1c9f69fdeb4d457a04f79e",
+      "release_sha256": "b8711d849a8071c6387f0a9be726f52bcbccdb9d328bc011d333ab1107f7d202",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-1.call.json",
+      "original_sha256": "ea04f5b35a6fccbfe3f3e3a516cdb274c4c14c6b0dc47d593216f8950e813ea6",
+      "release_sha256": "0d89d42f5780a82d583a80a14d959bda68fbdebe2ff2a6a05eaf4a144648d6b3",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-13.launch.json",
+      "original_sha256": "48b25944a73e7f985d2abddfa68161585f9e8f571dd14ab2b9e6ecebbd563955",
+      "release_sha256": "867a7f43aa8a3e172998387203bd7f69d89d6c9bd69cd31bb0145ac5dd495d63",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-13-a11-analysis.call.json",
+      "original_sha256": "89ff5b0d40aaeec648e5d6020b3f56d64b4f9a49b60c48d2186e9b4e100a4033",
+      "release_sha256": "c3c785de11fcc833e5930913d323bb5feccd628b840989812c1f2ef7d3ff1a68",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-11-analysis.call.json",
+      "original_sha256": "214e308b72310f543ca8829c8bf4d8412b7f81f992ff3b3e7d367d39e3d66602",
+      "release_sha256": "fe441b4918ce39c86209cf1d5ee4df19d5617fab451e95948ce6bb711e296e61",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-5.call.json",
+      "original_sha256": "9a901947c3091e9e4c7e68065ecf59fc46e15d2b0fe1e733168cd5b4b8e1d74a",
+      "release_sha256": "ca3a47defb0f6620232b2c07d67e043b0577320f67b63def29a652aa56e0e41b",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-7-analysis.call.json",
+      "original_sha256": "0dc1a9a81a8c7a5d9b96c9f44a1632a2ff6816f9f48e6fb10179cdd5657f0232",
+      "release_sha256": "68ce8f80864429352b4777dcb27101ba2b52fae4e718f7d3f1cef14d00464fc3",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-9.launch.json",
+      "original_sha256": "b93a2c81d9a790a845a6d0f8e8ee801510a2fbe55e693754578d2ce8c7a6925b",
+      "release_sha256": "6ca4148fa6f3cc480c7eaafcdbc5742ddc01081472282107d69fcc6a4285dd61",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-3.call.json",
+      "original_sha256": "4e69d552a07f1783f30ac08ee74f9a3499f5af028c9f60b1b602a53b7545c71c",
+      "release_sha256": "a418dd2017e8813aa457325fd796836e0d81b19d0c45c63605eebf6f62390578",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-9-analysis.call.json",
+      "original_sha256": "6b71c13d35df269135f061a3f783cd86284a24f33d49a04121b6341a67a29f03",
+      "release_sha256": "1d76d72b041a91d27e4bc1a50956cae3ca00452bd840a2af626a799ddd49cc2c",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-12-analysis.call.json",
+      "original_sha256": "920043ff76b120ccd4e268a4dbd2dfef4b728b9dc366439192400b0e37f0e0ec",
+      "release_sha256": "2da4ad188949002e834482429f427bbe04231d8cc2815aeadec0ed11e1a48bc7",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/receipts/run-10.launch.json",
+      "original_sha256": "5d2be2da28cd83c77c4095872192f7fc1e51809889d96f1c3b6f40e57a05b01f",
+      "release_sha256": "fa3556157d39419a59a16529408cc03dc7638a17f1916efd91ac61fb6ed029eb",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-11/run-meta.json",
+      "original_sha256": "0c70c46d9565c5f6a841756a0cd9d5e6ca0ccad1818f6696b7859dc87a1bf443",
+      "release_sha256": "6d9d348960d8378cc98432080645a14197c99a15faa9d9d254fbdd2a04cd5503",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-11/sessions.jsonl",
+      "original_sha256": "6574946179c8dff54c48dd4102288b1d992800f791d677bef8f55aa9e11352b7",
+      "release_sha256": "58dc24c66f043b722aaeff7fbb06b18fa341de9790dc1e200d33bf480b7a2067",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-10/run-meta.json",
+      "original_sha256": "eeaf1e2500996474d601f52cc4b53c5a3d2d40e40110a5b518aff597d5d2e46b",
+      "release_sha256": "c988fe40c1b3e7802c00216763a03dfab524c3bd43f67367f3b645b1a3083548",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-10/sessions.jsonl",
+      "original_sha256": "b230aca8e8ffcfaf4702c1373fe783de79c8f3919bddcd9ec3c00652b6f0be81",
+      "release_sha256": "049348a2d8c45002f42effa8f7dc7a9d6bcb78f8fe67c45a9d07e11df4b5328c",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-10-analysis-rerun/run-meta.json",
+      "original_sha256": "eeaf1e2500996474d601f52cc4b53c5a3d2d40e40110a5b518aff597d5d2e46b",
+      "release_sha256": "c988fe40c1b3e7802c00216763a03dfab524c3bd43f67367f3b645b1a3083548",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-10-analysis-rerun/sessions.jsonl",
+      "original_sha256": "b230aca8e8ffcfaf4702c1373fe783de79c8f3919bddcd9ec3c00652b6f0be81",
+      "release_sha256": "049348a2d8c45002f42effa8f7dc7a9d6bcb78f8fe67c45a9d07e11df4b5328c",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-12/run-meta.json",
+      "original_sha256": "121a7cadd950d79867480114eb010aff13608fa1cbbe037feafdef14e4710189",
+      "release_sha256": "29697d859dda43d3f925983504d5ba4c5b6da9a25af6f9994851a3274a55d9ae",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-13/run-meta.json",
+      "original_sha256": "a59be6c297c37572722f19e8314b7386b36cb50d183291d155477172f8610602",
+      "release_sha256": "9b77fb5f997c60b21671561cfae7b393ab743fbb8db9dd83b58673817eb0699f",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/dev/baseline-dev.log",
+      "original_sha256": "5ade27fe0c64b59a7f8160eeeca7b31afa815a8f981cd68037aa6ac645b9588e",
+      "release_sha256": "5cf7c61b0b463cf8223aa2935ca2e55c7c2b26b288bb5aaa88db5e62adcc109b",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-11-analysis-rerun/run-meta.json",
+      "original_sha256": "0c70c46d9565c5f6a841756a0cd9d5e6ca0ccad1818f6696b7859dc87a1bf443",
+      "release_sha256": "6d9d348960d8378cc98432080645a14197c99a15faa9d9d254fbdd2a04cd5503",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-11-analysis-rerun/sessions.jsonl",
+      "original_sha256": "6574946179c8dff54c48dd4102288b1d992800f791d677bef8f55aa9e11352b7",
+      "release_sha256": "58dc24c66f043b722aaeff7fbb06b18fa341de9790dc1e200d33bf480b7a2067",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-9/run-meta.json",
+      "original_sha256": "db4dcea2d37542f7c0f7795190df9b513ef3d3b8f1c580c5e77924306bb0f9ac",
+      "release_sha256": "53f57baf84d5cc57fc5f00160141f48c626808d86af8811ffc3b1fce5d8e8332",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-7/run-meta.json",
+      "original_sha256": "2236b19dc3d6e608bd874341232b3db86519864afa07a16ab03da112efdb6336",
+      "release_sha256": "95bf6e551981aa50fc1c5b5a94f221149552e7706ad2f274d1bc6b7d3ed69e35",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-13-analysis-rerun/run-meta.json",
+      "original_sha256": "a59be6c297c37572722f19e8314b7386b36cb50d183291d155477172f8610602",
+      "release_sha256": "9b77fb5f997c60b21671561cfae7b393ab743fbb8db9dd83b58673817eb0699f",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-8/run-meta.json",
+      "original_sha256": "62ceba3a31cafc5c5bc103b2b6f288831de1073f6edd0139b515af7a9a56c98c",
+      "release_sha256": "cd32bb8bde234c6cb89040cc024c60f88dc755b98e5862d0941b6db043bf9bcd",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "results/run-12-analysis-rerun/run-meta.json",
+      "original_sha256": "121a7cadd950d79867480114eb010aff13608fa1cbbe037feafdef14e4710189",
+      "release_sha256": "29697d859dda43d3f925983504d5ba4c5b6da9a25af6f9994851a3274a55d9ae",
+      "transformation": "Literal workstation root replacement only"
+    },
+    {
+      "path": "environment/a3/build_env.sh",
+      "original_sha256": "3b08e97c627fb855c2b7174a0a22f180dadd8da14808dd1aca4ed3d32335e710",
+      "release_sha256": "f00ce1d492546b6ae46113c035bc0e9eea88184ac007d78d047f34c2e374cc54",
+      "transformation": "Environment distribution adapter; see ENVIRONMENT_RELEASE_NOTES.md"
+    },
+    {
+      "path": "environment/a3/freeze.txt",
+      "original_sha256": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+      "release_sha256": "24f8bcbc293c2c1c3a7ecacbddf472fcf9f1e4a304f5f429831e4c86dcc03a71",
+      "transformation": "Environment distribution adapter; see ENVIRONMENT_RELEASE_NOTES.md"
+    }
+  ]
+}

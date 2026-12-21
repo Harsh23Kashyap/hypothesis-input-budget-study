@@ -1,0 +1,45 @@
+{
+ "rc": 0,
+ "receipt": "results/receipts/run-11/repro-direct.json.gz",
+ "result": {
+  "encode": {
+   "error": [
+    "IDNAError",
+    "Domain too long"
+   ],
+   "is_unicode_error": true,
+   "ok": false
+  },
+  "hostname_chars": 100,
+  "idna_error_is_unicode_error": true,
+  "idna_version": "2.10",
+  "labels": [
+   {
+    "alabel_bytes": 49,
+    "chars": 16,
+    "check_label": "ok"
+   },
+   {
+    "alabel_bytes": 57,
+    "chars": 21,
+    "check_label": "ok"
+   },
+   {
+    "alabel_bytes": 57,
+    "chars": 21,
+    "check_label": "ok"
+   },
+   {
+    "alabel_bytes": 54,
+    "chars": 19,
+    "check_label": "ok"
+   },
+   {
+    "alabel_bytes": 54,
+    "chars": 19,
+    "check_label": "ok"
+   }
+  ]
+ },
+ "stderr_tail": ""
+}

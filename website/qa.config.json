@@ -1,0 +1,373 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "loadingSelector": "#status[aria-busy='true']",
+ "storageKeys": [
+  "pbt-budget-prefs"
+ ],
+ "colorSchemes": [
+  "light",
+  "dark"
+ ],
+ "minTabStops": 8,
+ "tabStops": 30,
+ "steps": [
+  {
+   "name": "select hpack",
+   "actions": [
+    {
+     "select": [
+      "#project-a",
+      "hpack"
+     ]
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#readout h3",
+      "hpack"
+     ]
+    },
+    {
+     "text": [
+      "#readout",
+      "flagged, late finds seen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare view shows the second select",
+   "actions": [
+    {
+     "click": "#tab-two"
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#project-b"
+    },
+    {
+     "visible": "#compare-empty"
+    }
+   ]
+  },
+  {
+   "name": "compare hpack with dpath",
+   "actions": [
+    {
+     "select": [
+      "#project-b",
+      "dpath"
+     ]
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "count": [
+      "#readout h3",
+      2
+     ]
+    },
+    {
+     "hidden": "#compare-empty"
+    },
+    {
+     "text": [
+      "#readout",
+      "flagged, no late find"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "keyboard moves the view back",
+   "actions": [
+    {
+     "focus": "#tab-two"
+    },
+    {
+     "press": "ArrowLeft"
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "hidden": "#project-b"
+    },
+    {
+     "count": [
+      "#readout h3",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "table row picks a project",
+   "actions": [
+    {
+     "click": "#project-table button[aria-label='Show chalice in the readout']"
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#readout h3",
+      "chalice"
+     ]
+    },
+    {
+     "text": [
+      "#readout",
+      "not flagged, no late find"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hyperlink readout shows the unmutated baseline",
+   "actions": [
+    {
+     "select": [
+      "#project-a",
+      "hyperlink"
+     ]
+    },
+    {
+     "wait": 200
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#readout h3",
+      "hyperlink"
+     ]
+    },
+    {
+     "text": [
+      "#readout",
+      "fails in 97 of 400 sessions"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pair matrix draws all 420 same-seed pairs",
+   "actions": [
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#pairs-chart svg"
+    },
+    {
+     "count": [
+      "#pairs-chart rect",
+      420
+     ]
+    },
+    {
+     "count": [
+      "#pairs-chart rect.cell-both",
+      95
+     ]
+    }
+   ]
+  },
+  {
+   "name": "audit chart draws every PBT and the 3 PBTs with late finds",
+   "actions": [
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#audit-chart svg"
+    },
+    {
+     "count": [
+      "#audit-chart circle",
+      23
+     ]
+    },
+    {
+     "count": [
+      "#audit-chart rect.late-bar",
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "reach chart draws the 46 late finds and the 22 hpack pairs",
+   "actions": [
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#reach-chart svg"
+    },
+    {
+     "count": [
+      "#reach-chart rect",
+      46
+     ]
+    },
+    {
+     "count": [
+      "#reach-chart rect.late-bar",
+      32
+     ]
+    },
+    {
+     "count": [
+      "#reach-chart circle",
+      22
+     ]
+    },
+    {
+     "count": [
+      "#reach-chart circle.dot-ink",
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "name": "database chart draws 31 rows of 75 sessions or released outcomes",
+   "actions": [
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#database-chart svg"
+    },
+    {
+     "count": [
+      "#database-chart rect",
+      2325
+     ]
+    },
+    {
+     "count": [
+      "#database-chart rect.late-bar",
+      717
+     ]
+    }
+   ]
+  },
+  {
+   "name": "defaults chart draws the released row, 40 seeds over 76 targets and the model",
+   "actions": [
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#defaults-chart svg"
+    },
+    {
+     "count": [
+      "#defaults-chart rect.cell-both",
+      26
+     ]
+    },
+    {
+     "count": [
+      "#defaults-chart rect.late-bar",
+      4
+     ]
+    },
+    {
+     "count": [
+      "#defaults-chart path.cell-both",
+      20
+     ]
+    },
+    {
+     "count": [
+      "#defaults-chart path.cell-faint",
+      36
+     ]
+    },
+    {
+     "count": [
+      "#defaults-chart circle.ring-accent",
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "theme toggle switches to light",
+   "actions": [
+    {
+     "click": "#theme-toggle"
+    },
+    {
+     "wait": 100
+    }
+   ],
+   "expect": [
+    {
+     "visible": "html[data-theme='light'] body"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "play": "#play",
+  "reducedExpect": [
+   {
+    "text": [
+     "#play-readout",
+     "500 inputs: 337 of 337"
+    ]
+   }
+  ],
+  "pausedExpect": [
+   {
+    "visible": "#play[data-state='paused']"
+   }
+  ]
+ },
+ "export": {
+  "before": [
+   {
+    "select": [
+     "#project-a",
+     "hyperlink"
+    ]
+   }
+  ],
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "primary": {
+  "endpoint": "|error(goel_okumoto)| - |error(sbg)| at c = 100, H = 500, percentage points",
+  "point": 6.848821586761944,
+  "ci95": [
+   -5.307972460387068,
+   9.829894417355098
+  ],
+  "B": 2000,
+  "seed": 0,
+  "observed_additions": 46,
+  "found_by_100": 291,
+  "found_by_500": 337,
+  "target": "D > 0 with the 95% interval above 0",
+  "met": false,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.489812419172947,
+  "ci95": [
+   -5.333768805438955,
+   18.424196278118277
+  ],
+  "half_width": 11.878982541778615,
+  "target": "|error| <= 3.0",
+  "met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": false,
+  "predicted_additions": 22.44261407783174,
+  "predicted_share": 0.9283996078712546,
+  "observed_share": 0.8635014836795252
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-5.md",
+ "run": "run-9",
+ "command": "cd <workspace>/toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment5.py --run run-9 --seeds 20 --workers 6",
+ "analysis_command": "<workspace>/projects/study-297/environment/.venv/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment5.py --run run-9",
+ "started": "2026-12-11T01:20:33+0530",
+ "finished": "2026-12-11T01:43:02+0530",
+ "exit_code": 0,
+ "exit_code_note": "exit status of the prt heavy call, written by the launching shell to private/scratch/a5/run-9.exit",
+ "analysis_started": "2026-12-11T01:43:39+0530",
+ "analysis_finished": "2026-12-11T01:43:39+0530",
+ "analysis_exit_code": 0,
+ "outputs": [
+  "results/run-9/run-meta.json",
+  "results/run-9/sessions.jsonl",
+  "results/run-9/progress.jsonl",
+  "results/run-9/run-end.json",
+  "results/run-9/analysis.json",
+  "results/amendment-5-released-check.json",
+  "results/amendment-5-mutant-locations.json"
+ ],
+ "receipts": 3001,
+ "receipt_files": [
+  "results/receipts/run-9/ (3000 session receipts)",
+  "results/receipts/run-9-analysis.json.gz"
+ ],
+ "run_end": {
+  "finished": "2026-12-11T01:43:02+0530",
+  "sessions": 3000,
+  "errors": 0,
+  "timed_out": 0,
+  "missing_stats": 0,
+  "rc_counts": {
+   "0": 2265,
+   "1": 735
+  },
+  "failures": {
+   "wt": 368,
+   "mutant": 367
+  }
+ },
+ "versions": {
+  "idna": "2.10",
+  "hypothesis": "6.123.4",
+  "python": "3.12.13"
+ },
+ "primary_result": {
+  "P1_late21": {
+   "k": 0,
+   "n": 21,
+   "label": "mostly not mutant-attributable",
+   "attributable": [],
+   "pooled_excess": {
+    "ids": 21,
+    "mean_excess_pp": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "B": 10000,
+    "resampling_stream": 0
+   }
+  },
+  "P2_all75": {
+   "k": 0,
+   "n": 75,
+   "pooled_excess": {
+    "ids": 75,
+    "mean_excess_pp": -0.07,
+    "ci95": [
+     -0.2,
+     0.0
+    ],
+    "B": 10000,
+    "resampling_stream": 0
+   },
+   "reached": 1,
+   "identical_pairs": 1480,
+   "valid_pairs": 1500
+  },
+  "S1_wt_rate": {
+   "failed": 368,
+   "n": 1500,
+   "rate_pct": 24.53,
+   "wilson95": [
+    22.42,
+    26.77
+   ],
+   "run8": {
+    "failed": 97,
+    "n": 400
+   },
+   "minus_run8_pp": 0.28,
+   "minus_run8_ci95": [
+    -4.63,
+    4.82
+   ]
+  },
+  "failure_handling": {
+   "sessions": 3000,
+   "not_ok_sessions": 0,
+   "not_ok_share_pct": 0.0,
+   "over_5pct": false
+  }
+ },
+ "evidence_label": "actual local execution: same-seed pairs of unmutated and mutated hyperlink for one released PBT, amendment 5",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json",
+  "results/freeze-amendment-2.json",
+  "results/freeze-amendment-3.json",
+  "results/freeze-amendment-3-analysis.json",
+  "results/freeze-amendment-4.json",
+  "results/freeze-amendment-5.json"
+ ]
+}

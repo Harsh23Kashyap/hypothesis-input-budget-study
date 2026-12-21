@@ -1,0 +1,21 @@
+main checks: 72 of 72 ok (1728 s)
+corruption 'reorder: swap the Fig. 24 counts at 20 and 100 inputs': rejected=True (2 checks failed)
+corruption 'reorder: reverse the row order of the released sweep CSV': rejected=True (1 checks failed)
+corruption 'score change: sBG error +0.05 points in primary.json': rejected=True (5 checks failed)
+corruption 'score change: primary interval lower end moved to +0.1': rejected=True (4 checks failed)
+corruption 'score change: one foundidx in the sweep set to 150': rejected=True (21 checks failed)
+corruption 'membership change: drop one project from the held-out list': rejected=True (1 checks failed)
+corruption 'membership change: move a development project into the held-out list': rejected=True (1 checks failed)
+corruption 'membership change: delete every hpack row from the sweep': rejected=True (47 checks failed)
+corruption 'label flip: one Killed row relabelled Survived': rejected=True (17 checks failed)
+corruption 'label flip: primary decision inconclusive -> supported': rejected=True (1 checks failed)
+corruption 'label flip: co-primary reliable_for_action false -> true': rejected=True (1 checks failed)
+{
+ "passed": true,
+ "failed": [],
+ "not_rejected": []
+}
+real 1888.28
+user 2691.96
+sys 51.62
+exit 0

@@ -1,0 +1,18 @@
+{
+ "amendment": 9,
+ "run": "run-12",
+ "compared": [
+  "rc",
+  "totalcalls",
+  "validcount",
+  "foundidx"
+ ],
+ "A3_identical_rc_and_statistics": 400,
+ "A3_pairs": 400,
+ "B1": {
+  "pairs": 750,
+  "both_valid": 750,
+  "identical": 750,
+  "label": "database inert under the fork's default phases"
+ }
+}

@@ -1,0 +1,1101 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-7.md",
+ "compared_against": "results/run-11",
+ "environment": "fresh venvs, uv cache off (UV_NO_CACHE=1, --no-cache): environment/a3/.venv-rerun-a7 from environment/a3/freeze.txt (uv pip install --no-deps), environment/.venv-rerun-a7 from environment/uv.lock (uv sync --frozen); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; pytest cache provider off; example database off through scripts/a3_profile.py; a fresh project copy per session",
+ "versions_in_fresh_venv": [
+  "2.10",
+  "6.123.4",
+  "3.12.13"
+ ],
+ "pinned_versions_match": true,
+ "started": "2026-12-11T13:08:02+0530",
+ "finished": "2026-12-11T13:08:31+0530",
+ "commands": [
+  "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+  "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a7",
+  "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a7/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+  "uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- python3 validate/rerun_clean_a7.py",
+  "hpack mutant arm: <fresh a3 venv>/bin/python -B validate/a3_mutant_driver.py <copy> <file> <local>",
+  "per session: <fresh a3 venv>/bin/python -B -m pytest -p a3_profile [-p a6_trace | -p a7_cover] -p no:cacheprovider -q -o addopts= --hypothesis-show-statistics --hypothesis-seed=<row seed> <row's PBT node ids>",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a7/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment7.py --run run-11-analysis-rerun"
+ ],
+ "build": {
+  "ok": true,
+  "fresh_freeze_equals_freeze_txt": true,
+  "steps": [
+   {
+    "cmd": "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+    "rc": 0,
+    "head": "67bd0b83fb79dfd3bbf0a7958d8d966deced819c"
+   },
+   {
+    "cmd": "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a7",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a7\nActivate with: source <workspace>/projects/study-297/environment/a3/.venv-rerun-a7/bin/activate\n"
+   },
+   {
+    "cmd": "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a7/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using Python 3.12.13 environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a7\nResolved 16 packages in 1.81s\n   Building hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n   Building mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n   Building glob2==0.7\n      Built mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n      Built hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n      Built glob2==0.7\nPrepared 16 packages in 793ms\nInstalled 16 packages in 1.79s\n + attrs==25.1.0\n + click==8.1.7\n + glob2==0.7\n + hypothesis==6.123.4 (from file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python)\n + idna==2.10\n + iniconfig==2.0.0\n + junit-xml==1.9\n + mutmut==2.5.1 (from file://<workspace>/cache/src/saviravi__mutmut)\n + packaging==24.1\n + parso==0.8.4\n + pluggy==1.5.0\n + pony==0.7.19\n + pytest==8.3.3\n + six==1.17.0\n + sortedcontainers==2.4.0\n + toml==0.10.2\n"
+   },
+   {
+    "cmd": "uv sync --frozen --no-cache --python 3.12",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: .venv-rerun-a7\nDownloading pygments (1.2MiB)\nDownloading scipy (21.4MiB)\nDownloading numpy (4.8MiB)\nDownloading pandas (10.8MiB)\n Downloaded pygments\n Downloaded numpy\n Downloaded pandas\n Downloaded scipy\nPrepared 11 packages in 2.62s\nInstalled 11 packages in 1.24s\n + iniconfig==2.3.1\n + numpy==2.2.6\n + packaging==26.4\n + pandas==2.2.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==8.4.2\n + python-dateutil==4.0.0\n + pytz==2026.6\n + scipy==1.15.3\n + tzdata==2026.6\n"
+   }
+  ]
+ },
+ "sessions": {
+  "drawn_with": "random.Random(7).sample(sorted names of the valid run-11 sessions, 30)",
+  "population": 1203,
+  "drawn": [
+   "paired-wt-m04351-j04",
+   "paired-mutant-m07210-j09",
+   "paired-wt-m08052-j09",
+   "paired-mutant-m02382-j19",
+   "paired-mutant-m03413-j09",
+   "reach-test_hostnames_idn-k098",
+   "paired-mutant-m03646-j13",
+   "paired-wt-m07210-j09",
+   "reach-test_ordering_applies_to_encoding-k094",
+   "paired-mutant-m03265-j19",
+   "reach-test_hostnames_idn-k040",
+   "paired-mutant-m09657-j20",
+   "paired-mutant-m02231-j17",
+   "paired-mutant-m03431-j17",
+   "paired-wt-m10145-j09",
+   "paired-wt-m09622-j17",
+   "paired-mutant-m03413-j04",
+   "paired-wt-m02052-j13",
+   "paired-mutant-m03646-j06",
+   "reach-test_ordering_applies_to_encoding-k029",
+   "paired-wt-m09657-j10",
+   "paired-mutant-m03277-j02",
+   "reach-test_ordering_applies_to_encoding-k059",
+   "paired-mutant-m05573-j14",
+   "paired-mutant-m10145-j18",
+   "paired-mutant-m03277-j07",
+   "reach-test_ordering_applies_to_encoding-k082",
+   "reach-test_ordering_applies_to_encoding-k100",
+   "paired-wt-m08052-j13",
+   "paired-mutant-m03265-j02"
+  ],
+  "by_phase": {
+   "paired": 23,
+   "reach": 7
+  },
+  "workers": 6,
+  "pbt_results_compared": 30,
+  "traced_sessions": 15,
+  "traced_with_test_time_hits": 0,
+  "reach_sessions": 7,
+  "reach_import_sets_matched": 7,
+  "hostnames_compared": 2,
+  "matched_count": 30,
+  "matched": true,
+  "results": [
+   {
+    "name": "paired-wt-m04351-j04",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 4351,
+    "pair": 4,
+    "seed": 47275366850443,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.404,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m07210-j09",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 7210,
+    "pair": 9,
+    "seed": 20695785468309,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.151,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "bfd574f9836fc862575cf2f30f25c8f490cda15f2b57482580291e0a3f827c7d",
+     "file_mutants": 9495,
+     "sha256_on_disk": "bfd574f9836fc862575cf2f30f25c8f490cda15f2b57482580291e0a3f827c7d"
+    },
+    "trace_run11": {
+     "line": 3269,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "bfd574f9836fc862575cf2f30f25c8f490cda15f2b57482580291e0a3f827c7d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 3269,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "bfd574f9836fc862575cf2f30f25c8f490cda15f2b57482580291e0a3f827c7d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m08052-j09",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 8052,
+    "pair": 9,
+    "seed": 9671714458606,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.534,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m02382-j19",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 2382,
+    "pair": 19,
+    "seed": 81573239490574,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.198,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "e483067ee03c2282c1c341bb2df9fe1ad5a24a72c1645d8e9bce6312df6622ae",
+     "file_mutants": 9495,
+     "sha256_on_disk": "e483067ee03c2282c1c341bb2df9fe1ad5a24a72c1645d8e9bce6312df6622ae"
+    },
+    "trace_run11": {
+     "line": 913,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e483067ee03c2282c1c341bb2df9fe1ad5a24a72c1645d8e9bce6312df6622ae",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 913,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e483067ee03c2282c1c341bb2df9fe1ad5a24a72c1645d8e9bce6312df6622ae",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03413-j09",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3413,
+    "pair": 9,
+    "seed": 126380167036464,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.087,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "file_mutants": 9495,
+     "sha256_on_disk": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7"
+    },
+    "trace_run11": {
+     "line": 1426,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1426,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_hostnames_idn-k098",
+    "phase": "reach",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 98,
+    "seed": 115280507406073,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.014,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched_hostname": true,
+    "cover_test_lines": 64,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03646-j13",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3646,
+    "pair": 13,
+    "seed": 136841646411256,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 1.989,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "file_mutants": 9495,
+     "sha256_on_disk": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d"
+    },
+    "trace_run11": {
+     "line": 1541,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1541,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m07210-j09",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 7210,
+    "pair": 9,
+    "seed": 20695785468309,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.457,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "reach-test_ordering_applies_to_encoding-k094",
+    "phase": "reach",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 94,
+    "seed": 1790396821324,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.156,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "cover_test_lines": 199,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03265-j19",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3265,
+    "pair": 19,
+    "seed": 268096324904901,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.988,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "file_mutants": 9495,
+     "sha256_on_disk": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8"
+    },
+    "trace_run11": {
+     "line": 1354,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1354,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_hostnames_idn-k040",
+    "phase": "reach",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 40,
+    "seed": 186459207839348,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 1.958,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched_hostname": true,
+    "cover_test_lines": 64,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m09657-j20",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 9657,
+    "pair": 20,
+    "seed": 59666813346567,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.503,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "91b81a10918355c8fcd8c0ed2cb90bea7aa3da838febe92565118e1c28db9367",
+     "file_mutants": 9495,
+     "sha256_on_disk": "91b81a10918355c8fcd8c0ed2cb90bea7aa3da838febe92565118e1c28db9367"
+    },
+    "trace_run11": {
+     "line": 4458,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "91b81a10918355c8fcd8c0ed2cb90bea7aa3da838febe92565118e1c28db9367",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 4458,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "91b81a10918355c8fcd8c0ed2cb90bea7aa3da838febe92565118e1c28db9367",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m02231-j17",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 2231,
+    "pair": 17,
+    "seed": 206490891343791,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.034,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "064559ff13d223a865ef8c0222bf3c4e55c4909a931276a25283a9ad6b659637",
+     "file_mutants": 9495,
+     "sha256_on_disk": "064559ff13d223a865ef8c0222bf3c4e55c4909a931276a25283a9ad6b659637"
+    },
+    "trace_run11": {
+     "line": 850,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "064559ff13d223a865ef8c0222bf3c4e55c4909a931276a25283a9ad6b659637",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 850,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "064559ff13d223a865ef8c0222bf3c4e55c4909a931276a25283a9ad6b659637",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03431-j17",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3431,
+    "pair": 17,
+    "seed": 43509522927577,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.302,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "cb1a99bc973b994429ca7c24c3623c642db25c4d7b378203cbc76832dc8dd86f",
+     "file_mutants": 9495,
+     "sha256_on_disk": "cb1a99bc973b994429ca7c24c3623c642db25c4d7b378203cbc76832dc8dd86f"
+    },
+    "trace_run11": {
+     "line": 1436,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cb1a99bc973b994429ca7c24c3623c642db25c4d7b378203cbc76832dc8dd86f",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1436,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cb1a99bc973b994429ca7c24c3623c642db25c4d7b378203cbc76832dc8dd86f",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m10145-j09",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 10145,
+    "pair": 9,
+    "seed": 225287885235112,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.021,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m09622-j17",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 9622,
+    "pair": 17,
+    "seed": 51718367991941,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.941,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03413-j04",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3413,
+    "pair": 4,
+    "seed": 77212484547222,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.455,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "file_mutants": 9495,
+     "sha256_on_disk": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7"
+    },
+    "trace_run11": {
+     "line": 1426,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1426,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m02052-j13",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 2052,
+    "pair": 13,
+    "seed": 200206909881783,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.819,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03646-j06",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3646,
+    "pair": 6,
+    "seed": 9399664499401,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 3.304,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "file_mutants": 9495,
+     "sha256_on_disk": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d"
+    },
+    "trace_run11": {
+     "line": 1541,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1541,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_ordering_applies_to_encoding-k029",
+    "phase": "reach",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 29,
+    "seed": 237398073151914,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.466,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "cover_test_lines": 221,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m09657-j10",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 9657,
+    "pair": 10,
+    "seed": 71691643897052,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.628,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03277-j02",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3277,
+    "pair": 2,
+    "seed": 260338212155842,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.087,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "file_mutants": 9495,
+     "sha256_on_disk": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8"
+    },
+    "trace_run11": {
+     "line": 1360,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1360,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_ordering_applies_to_encoding-k059",
+    "phase": "reach",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 59,
+    "seed": 142344191376572,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.456,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "cover_test_lines": 221,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m05573-j14",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 5573,
+    "pair": 14,
+    "seed": 147988127896746,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.724,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "b69ad334a8a244360e2fbdb256a58b93ded65cb0ceccec7fd29c57c7df510190",
+     "file_mutants": 9495,
+     "sha256_on_disk": "b69ad334a8a244360e2fbdb256a58b93ded65cb0ceccec7fd29c57c7df510190"
+    },
+    "trace_run11": {
+     "line": 2475,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "b69ad334a8a244360e2fbdb256a58b93ded65cb0ceccec7fd29c57c7df510190",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 2475,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "b69ad334a8a244360e2fbdb256a58b93ded65cb0ceccec7fd29c57c7df510190",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m10145-j18",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 10145,
+    "pair": 18,
+    "seed": 164281389506853,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.273,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8efc24ef58e3d2050e366e0a54941a1a6f514baafa1e9cad2e5bcb76351fa086",
+     "file_mutants": 9495,
+     "sha256_on_disk": "8efc24ef58e3d2050e366e0a54941a1a6f514baafa1e9cad2e5bcb76351fa086"
+    },
+    "trace_run11": {
+     "line": 4706,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8efc24ef58e3d2050e366e0a54941a1a6f514baafa1e9cad2e5bcb76351fa086",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 4706,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8efc24ef58e3d2050e366e0a54941a1a6f514baafa1e9cad2e5bcb76351fa086",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03277-j07",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3277,
+    "pair": 7,
+    "seed": 89813762888464,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.098,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "file_mutants": 9495,
+     "sha256_on_disk": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8"
+    },
+    "trace_run11": {
+     "line": 1360,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1360,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_ordering_applies_to_encoding-k082",
+    "phase": "reach",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 82,
+    "seed": 162006337839501,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.42,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "cover_test_lines": 199,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "reach-test_ordering_applies_to_encoding-k100",
+    "phase": "reach",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 100,
+    "seed": 10392576958544,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 3.384,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "cover_test_lines": 199,
+    "matched_cover_test": true,
+    "matched_cover_import": true,
+    "matched": true
+   },
+   {
+    "name": "paired-wt-m08052-j13",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": 8052,
+    "pair": 13,
+    "seed": 117814553934205,
+    "rc": 0,
+    "rc_run11": 0,
+    "timed_out": false,
+    "seconds": 2.61,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-mutant-m03265-j02",
+    "phase": "paired",
+    "project": "hpack",
+    "arm": "mutant",
+    "mutation": 3265,
+    "pair": 2,
+    "seed": 70487879546105,
+    "rc": 1,
+    "rc_run11": 1,
+    "timed_out": false,
+    "seconds": 2.176,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "file_mutants": 9495,
+     "sha256_on_disk": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8"
+    },
+    "trace_run11": {
+     "line": 1354,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1354,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8",
+     "modules_from_path": [
+      "hpack.huffman_table"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   }
+  ]
+ },
+ "analysis": {
+  "exit_code": 0,
+  "seconds": 1.531,
+  "out": "results/run-11-analysis-rerun/analysis.json",
+  "inputs_copied_byte_equal": {
+   "sessions.jsonl": true,
+   "run-meta.json": true,
+   "repro-direct.json": true
+  },
+  "values_compared": 1580,
+  "matched": true,
+  "differences": []
+ },
+ "compared": [
+  "sessions: totalcalls, validcount, foundidx of every PBT in 30 drawn run-11 sessions; the falsifying host name of test_hostnames_idn sessions; for traced sessions line, hits_import, hits_test, tests_called, file_sha256 and modules_from_path; for reach sessions the test-time line set and tests_called (the import-time set is recorded as matched or not); test file sha256; mutated file sha256",
+  "analysis: every value of results/run-11/analysis.json"
+ ],
+ "excluded_fields": [
+  "per-test time and session seconds (times are not compared)",
+  "the traced file's absolute path and the coverage root (a different copy per session)",
+  "pytest exit code recorded, not compared"
+ ],
+ "tolerances": {
+  "sessions": "exact",
+  "trace hit counts": "exact",
+  "analysis": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

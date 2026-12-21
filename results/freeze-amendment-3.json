@@ -1,0 +1,14 @@
+{
+ "label": "amendment-3",
+ "sealed_at": "2026-12-10T04:29:06+0530",
+ "files": {
+  "AMENDMENT-3.md": "54c6d65c448540bf3331fbcf4fa01ee551e4b938808133f2ca820ef15961a612",
+  "environment/a3/build_env.sh": "3b08e97c627fb855c2b7174a0a22f180dadd8da14808dd1aca4ed3d32335e710",
+  "environment/a3/freeze.txt": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+  "environment/a3/requirements.txt": "b0183da17caf5f1dc069774939bf5bc30b968cae41fbcbd24b36afa3e33f6f0a",
+  "scripts/a3_profile.py": "744aa6df9b1d35e608854fdf6aaa5ee34ab36415b2db52efdf42b47d3d24cdeb",
+  "scripts/run_amendment3.py": "d7e1f33a748f9b73afe59404fe400344e253f8cd837ccfb063a770aac4453fa6",
+  "src/pbt_a3.py": "3180fd01513c8e81e58ea2909a83e9eb476d081c53a238539cff315f37bb08d9",
+  "tests/test_pbt_a3.py": "1daebdc022e4a9c4157647f8e3a02c39b0bf038403833c8b753071aea20858f7"
+ }
+}

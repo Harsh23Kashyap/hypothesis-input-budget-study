@@ -1,0 +1,22 @@
+{
+ "passed": true,
+ "checks": "58/58",
+ "corruptions": "27/27",
+ "seconds": 25.6,
+ "failed": [],
+ "not_rejected": [],
+ "E2": {
+  "exact_K_default": [
+   13.125,
+   33.6
+  ],
+  "exact_delta": [
+   0.0,
+   0.0
+  ],
+  "mc_K_default": [
+   13.1,
+   33.6
+  ]
+ }
+}

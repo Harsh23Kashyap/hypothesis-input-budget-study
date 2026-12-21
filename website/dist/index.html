@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>PBT input budgets: a reproduction study of Python PBT</title>
+  <meta name="description" content="We reproduced Fig. 24 of the OOPSLA 2025 Python PBT paper from its released sweep and asked whether the first 100 Hypothesis inputs predict what 500 find.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PBT input budgets: a reproduction study">
+  <meta property="og:description" content="Fig. 24 reproduced from the released sweep, and a test of whether 100 inputs predict what 500 find.">
+  <meta property="og:image" content="share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#EEF3EC">
+  <meta name="site-kind" content="tech">
+  <meta name="page-type" content="software">
+  <script>try{var p=JSON.parse(localStorage.getItem("pbt-budget-prefs")||"{}");if(p&&(p.theme==="light"||p.theme==="dark"))document.documentElement.dataset.theme=p.theme}catch(e){}document.documentElement.classList.add("m-enter");setTimeout(function(){document.documentElement.classList.add("m-enter-done")},700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <script type="module" crossorigin src="./assets/main-CimxlXyH.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/style-DjDF6vqh.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-BeMBgnbM.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a class="nav__link" href="#paper">Paper</a>
+        <a class="nav__link" href="#reproduction">Reproduction</a>
+        <a class="nav__link" href="#extension">Extension</a>
+        <a class="nav__link" href="#baseline">Baseline</a>
+        <a class="nav__link" href="#pairs">Pairs</a>
+        <a class="nav__link" href="#audit">Audit</a>
+      </nav>
+      <a class="nav__logo" href="#top" aria-label="PBT input budgets, back to the top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="13" height="4" rx="1"/><rect x="3" y="16" width="8" height="4" rx="1"/></svg></span><span>PBT input budgets</span></a>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Colour theme: follows the system. Change it">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2"/><path d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"/><path d="M16 12a4 4 0 0 0-4-4"/><path d="m19 5-1.256 1.256"/><path d="M20 12h2"/></svg>
+        </button>
+        <a class="btn btn--primary nav__cta" href="#check">Check a project budget</a>
+        <button class="icon-btn nav__toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="menu-sheet" id="menu-sheet" role="navigation" aria-label="Mobile sections" hidden>
+      <div class="wrap">
+        <a href="#paper">Paper</a>
+        <a href="#reproduction">Reproduction</a>
+        <a href="#extension">Extension</a>
+        <a href="#reruns">Reruns</a>
+        <a href="#baseline">Baseline</a>
+        <a href="#pairs">Pairs</a>
+        <a href="#audit">Audit</a>
+        <a href="#reach">Reach</a>
+        <a href="#database">Database</a>
+        <a href="#defaults">Defaults</a>
+        <a href="#refit">Refit</a>
+        <a href="#check">Check a project budget</a>
+        <a href="#limits">Limits</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--centred" id="top" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <div class="hero-text">
+        <div class="hero__c">
+          <a class="pill" href="#reproduction">Released sweep, 37 projects: Fig. 24 reproduced</a>
+          <h1 id="hero-h">A study of Python PBT input budgets</h1>
+          <p class="hero__lead">After Hypothesis's default 100 inputs, can a model fit on those 100 inputs alone predict how many more mutations a 500-input budget finds?</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#check">Check a project budget</a>
+          </div>
+        </div>
+        <div class="window" role="group" aria-label="The input ruler: what 100 inputs found and what came later">
+          <div class="window__chart">
+            <p class="window__label">Mutations found, of 337, by input</p>
+            <div class="scroll-region chart-scroll" role="region" aria-label="Input ruler chart" tabindex="0"><div class="ruler" id="hero-ruler" role="img" aria-label="Mutations found against inputs on a log scale from 1 to 500. 185 of 337 at input 1, 257 by 20, 291 by 100, 322 by 350, all 337 by 500. A line marks input 100; sBG predicts 22.4 more after it, Goel-Okumoto 0.9, and 46 were observed."></div></div>
+            <div class="window__play">
+              <p class="window__readout" id="play-readout" aria-live="polite">Within 500 inputs: 337 of 337 mutations.</p>
+              <button class="btn btn--secondary btn--sm" id="play" type="button" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg><span id="play-label">Play the 500 inputs</span></button>
+            </div>
+            <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+            <div id="error" class="error" hidden>
+              <p>The saved results could not be loaded. Check the connection and press Retry; the numbers in the text stay correct without them.</p>
+              <button id="retry" class="btn btn--secondary btn--sm" type="button">Retry</button>
+            </div>
+          </div>
+          <dl class="readouts">
+            <div><dt>The paper's Fig. 24, reproduced</dt><dd>291 of 337 mutations (86.4%) found within 100 inputs; the paper prints 86%. Another 46 were first found between input 101 and 500.</dd></div>
+            <div><dt>Control model</dt><dd>Goel-Okumoto (G-O), one shared hazard, predicts 0.9 more against the 46 observed.</dd></div>
+            <div><dt>Sealed primary, the 37 projects resampled</dt><dd>sBG against the control: D = 6.85 points, 95% interval -5.31 to 9.83, so the result is inconclusive.</dd></div>
+            <div><dt>20 database-free reruns of hpack and hyperlink</dt><dd>Late finds ran from 28 to 52 per run; the released 46 is near the upper end: 17 of 20 runs fall below it.</dd></div>
+          </dl>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="paper" aria-labelledby="paper-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="paper-h">The paper's Hypothesis mutation sweep</h2>
+          <p class="lead">Savitha Ravi and Michael Coblenz tested how well property-based tests find bugs in real Python projects, which kinds of property do the work, and how many generated inputs a bug takes.</p>
+          <p>Their method is mutation testing: plant a small fault in the code and see whether any property-based test fails. In the released input sweep, each test ran with a budget of 500 Hypothesis inputs per mutation, and the index of the first failing input was kept.</p>
+          <p>The paper's Fig. 24 counts, for each mutation, the earliest input any test needed. It reports that 55% were found with a single input, 76% within 20, 86% within 100 and 96% within 350.</p>
+          <details class="disclosure">
+            <summary>The counting rule, as the authors' notebook writes it</summary>
+            <p>Keep rows with status Killed; the first failing input is foundidx + 1; take the minimum over a mutation's tests; the share at k is the count found by input k over the count found by input 500.</p>
+          </details>
+        </div>
+        <figure class="split__figure frame" aria-label="The sweep in four steps">
+          <svg class="chart method-chart method-chart--wide" viewBox="0 0 560 232" role="img" aria-label="One mutation and three property-based tests. Each test runs Hypothesis inputs along a log axis up to 500; the first test fails at an early input, the second later, the third never. The mutation counts as found at the earliest failing input over its tests.">
+            <text class="t-ink" x="0" y="16">One planted mutation, three PBTs</text>
+            <line class="rule" x1="292" x2="292" y1="32" y2="168"/>
+            <rect class="late" x="292" y="32" width="268" height="136"/>
+            <text class="t-accent" x="300" y="48">after the default budget</text>
+            <text class="t-ink" x="0" y="76">test a</text><line class="grid" x1="72" x2="560" y1="72" y2="72"/><circle class="dot-accent" cx="168" cy="72" r="6"/>
+            <text class="t-ink" x="0" y="116">test b</text><line class="grid" x1="72" x2="560" y1="112" y2="112"/><circle class="dot-ink" cx="388" cy="112" r="6"/>
+            <text class="t-ink" x="0" y="156">test c</text><line class="grid" x1="72" x2="560" y1="152" y2="152"/><text x="560" y="148" text-anchor="end">no failure</text>
+            <line class="axis" x1="72" x2="560" y1="184" y2="184"/>
+            <line class="axis" x1="72" x2="72" y1="184" y2="190"/><text x="72" y="206" text-anchor="middle">1</text>
+            <line class="axis" x1="292" x2="292" y1="184" y2="190"/><text x="292" y="206" text-anchor="middle">100</text>
+            <line class="axis" x1="560" x2="560" y1="184" y2="190"/><text x="552" y="206" text-anchor="end">500</text>
+            <text x="0" y="228">Hypothesis inputs, log scale; found at the earliest failing input</text>
+          </svg>
+          <svg class="chart method-chart method-chart--phone" viewBox="0 0 360 400" role="img" aria-label="One mutation and three property-based tests. Each test runs Hypothesis inputs along a log axis up to 500; the first test fails at an early input, the second later, the third never. The mutation counts as found at the earliest failing input over its tests.">
+            <text class="t-ink" x="0" y="16">One planted mutation, three PBTs</text>
+            <rect class="late" x="200" y="36" width="160" height="280"/>
+            <line class="rule" x1="200" x2="200" y1="36" y2="316"/>
+            <text class="t-accent" x="206" y="56">after the default budget</text>
+            <text class="t-ink" x="0" y="108">test a</text><line class="grid" x1="56" x2="360" y1="104" y2="104"/><circle class="dot-accent" cx="112" cy="104" r="6"/>
+            <text class="t-ink" x="0" y="196">test b</text><line class="grid" x1="56" x2="360" y1="192" y2="192"/><circle class="dot-ink" cx="276" cy="192" r="6"/>
+            <text class="t-ink" x="0" y="284">test c</text><line class="grid" x1="56" x2="360" y1="280" y2="280"/><text x="356" y="272" text-anchor="end">no failure</text>
+            <line class="axis" x1="56" x2="360" y1="332" y2="332"/>
+            <line class="axis" x1="56" x2="56" y1="332" y2="338"/><text x="56" y="352" text-anchor="middle">1</text>
+            <line class="axis" x1="200" x2="200" y1="332" y2="338"/><text x="200" y="352" text-anchor="middle">100</text>
+            <line class="axis" x1="359" x2="359" y1="332" y2="338"/><text x="356" y="352" text-anchor="end">500</text>
+            <text x="0" y="374">Hypothesis inputs, log scale;</text>
+            <text x="0" y="394">found at the earliest failing input</text>
+          </svg>
+          <ol class="steps">
+            <li><span class="steps__n" aria-hidden="true">1</span><div><h3>Mutation planted in Python code</h3><p>mutmut changes one operator or constant in the project's code.</p></div></li>
+            <li><span class="steps__n" aria-hidden="true">2</span><div><h3>Hypothesis runs each PBT</h3><p>It generates inputs for each test, up to 500 per mutation.</p></div></li>
+            <li><span class="steps__n" aria-hidden="true">3</span><div><h3>First failing Hypothesis input</h3><p>The sweep stores its index, foundidx, for every test that kills the mutation.</p></div></li>
+            <li><span class="steps__n" aria-hidden="true">4</span><div><h3>Earliest PBT per mutation</h3><p>A mutation counts as found at the smallest index over its tests.</p></div></li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="reproduction" aria-labelledby="repro-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="repro-h">Fig. 24 reproduced from the released sweep</h2>
+          <p class="lead">We applied the notebook's counting rule to the released file. No test was rerun.</p>
+          <p>All four shares match the paper after rounding. All 12 Table 5 means are within 0.0005 of the printed values.</p>
+          <p>By the same counts, 46 of 337 mutations (13.6%) were first found between input 101 and input 500, after Hypothesis's default budget of 100 runs out.</p>
+          <details class="disclosure">
+            <summary>Data and version</summary>
+            <p>Released parameter sweep from the authors' repository, the same files as the Zenodo record (CC BY 4.0). The table counts mutations found by input 500 in 37 projects.</p>
+          </details>
+        </div>
+        <div class="split__figure frame">
+          <div class="fig24-chart" id="fig24-chart" role="img" aria-label="Share of the 337 mutations found by input k, on a log scale from 1 to 500. Our curve from the released sweep passes 54.9% at 1 input, 76.3% at 20, 86.4% at 100 and 95.5% at 350; the paper's printed 55%, 76%, 86% and 96% sit on it."></div>
+          <div class="scroll-region" role="region" aria-label="Fig. 24 shares, paper against ours" tabindex="0">
+            <table class="data-table">
+              <caption class="sr-only">Mutations found within k inputs, out of 337 found by input 500</caption>
+              <thead><tr><th scope="col">Within</th><th scope="col">Paper</th><th scope="col">Ours, count</th><th scope="col">Ours, share</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1 input</th><td>55%</td><td>185 of 337</td><td>54.9%</td></tr>
+                <tr><th scope="row">20 inputs</th><td>76%</td><td>257 of 337</td><td>76.3%</td></tr>
+                <tr><th scope="row">100 inputs</th><td>86%</td><td>291 of 337</td><td>86.4%</td></tr>
+                <tr><th scope="row">350 inputs</th><td>96%</td><td>322 of 337</td><td>95.5%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="extension" aria-labelledby="ext-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="ext-h">Extension: inputs 101 to 500 from the first 100</h2>
+          <p class="lead">Each model sees inputs 2 to 100 only and predicts how many more mutations inputs 101 to 500 add. Error is its predicted share found by 100 minus the observed 86.4%, in points; D is the control's absolute error minus sBG's.</p>
+          <h3 class="result-h">Sealed result, the 37 projects resampled</h3>
+          <p>Resampling whole projects, as sealed, D = 6.85 points, 95% interval -5.31 to 9.83 (B = 2,000). The interval crosses 0, so the sealed decision is inconclusive; it covers these 37 projects, not a new one. Both errors are positive, so D reduces to p<sub>GO</sub> - p<sub>sBG</sub> and carries no observed data.</p>
+          <h3 class="result-h">Sealed hypothesis, the 37 projects resampled</h3>
+          <p>The sealed hypothesis is not confirmed: sBG missed its 3-point target as a point estimate (+6.49), and the D interval crosses 0, so the test is inconclusive. Every model misses by more than 3 points in the same direction: Goel-Okumoto +13.34, sBG +6.49, Musa-Okumoto +3.21.</p>
+          <details class="disclosure">
+            <summary>Every model, the 37 projects resampled</summary>
+            <ul>
+              <li>sBG gives every mutation its own chance per input; Goel-Okumoto, the control, one shared hazard. The sealed endpoint D is the control's absolute error minus sBG's.</li>
+              <li>sBG predicts 22.4 more against 46 observed: a share of 92.8% against 86.4%, error +6.49, interval -5.33 to 18.42. Its half-width of 11.88 is over the 6-point limit, so by the sealed rule the estimate is not reliable enough to act on; the interval is a bootstrap over these 37 projects and does not predict a new project.</li>
+              <li>Goel-Okumoto predicts 0.9 more; its error of +13.34 is almost the +13.65 of predicting none.</li>
+              <li>Musa-Okumoto, the second control in the sealed protocol, has a tie rule but no decision rule of its own, so ranking it against sBG is post hoc. Its error is +3.21; its absolute error was smaller than sBG's by 3.28 points as a point estimate (-3.28, interval -5.37 to 5.62), neither a win nor a tie under the 2-point margin, so inconclusive.</li>
+              <li>Fitting sBG from input 1, with no first-input split, gives error +3.50 points, smaller than the sealed two-phase sBG's +6.49.</li>
+              <li>That is the Failure outcome GAP.md listed before the analysis; GAP.md is not in a seal list, so this is not a pre-registered outcome.</li>
+              <li>The 6-point reliability limit and the 2-point tie margin are in the sealed protocol; the 2-point tolerance for the fixed-cohort validator was set later, in AMENDMENT-2, so it is post-seal.</li>
+              <li>The separately written validator's own bootstrap (B = 10,000, resampling stream 20261209) gives -5.19 to 9.97 for D, the same decision.</li>
+            </ul>
+          </details>
+          <details class="disclosure">
+            <summary>Post hoc, within these 37 projects only</summary>
+            <ul>
+              <li>With the 37 projects held fixed and the 3,219 mutations resampled within each project, D = 6.85 points has a 95% interval of 5.46 to 8.20 (B = 10,000, resampling stream 0). AMENDMENT-2 set this out after the sealed result was known to be inconclusive; the cohort still includes test_hostnames_idn, and it does not carry to a new project.</li>
+              <li>D is a difference in absolute errors, so this is a fixed-cohort accuracy difference. When both errors are positive it also equals p<sub>GO</sub> - p<sub>sBG</sub>, the two models' predicted shares found by 100 inputs (99.69% minus 92.84% = 6.85), and the observed late finds cancel.</li>
+              <li>sBG's error of +6.49 has interval 2.78 to 10.33 here (half-width 3.78, inside the 6-point limit). The point estimate misses the 3-point target, but the interval's lower end is below 3, so the interval itself does not show a miss. Musa-Okumoto's absolute error minus sBG's is -3.28 points, interval -4.03 to -2.23, on a cohort that includes test_hostnames_idn.</li>
+              <li>Descriptive: at pair level (37,247 (project, mutation, test) units, 52 late finds) D = 2.79 points, interval 2.26 to 3.31 (B = 1,000). It resamples the rows as if independent, though pairs of one mutation share it, so the interval is likely too narrow and carries no inferential label; it includes test_hostnames_idn.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <div class="scroll-region chart-scroll" role="region" aria-label="Interval chart" tabindex="0"><div class="interval-chart" id="interval-chart" role="img" aria-label="Errors in points. sBG: +6.49, interval -5.33 to 18.42 with projects resampled (sealed) and 2.78 to 10.33 with the 37 projects held fixed (post hoc); over 20 reruns its error ran from 1.04 to 8.88. Musa-Okumoto +3.21, Goel-Okumoto +13.34, none +13.65. D = 6.85: interval -5.31 to 9.83 resampled, crossing zero; 5.46 to 8.20 held fixed; 6.49 to 7.30 over 20 reruns. Each validator's interval sits under its run."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="reruns" aria-labelledby="reruns-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="reruns-h">20 database-free reruns of hpack and hyperlink</h2>
+          <p class="lead">All 46 late finds sit in hpack and hyperlink, so we reran both 20 times, 500 inputs a test, database off: 3,879 sessions, 0 errors.</p>
+          <p>Late finds per run averaged 39.6 (SD 5.94, range 28 to 52). The released 46 lies within that range, near its upper end: 17 runs fall below it, 1 equals it and 2 are above. Refit per run, D has median 6.86 (6.49 to 7.30) and is above 0 in 20 of 20 runs, an empirical result. Both errors stayed positive in every run, so D = p<sub>GO</sub> - p<sub>sBG</sub> there, and its stability says nothing about which model is accurate. The sBG error has median 4.87 points (1.04 to 8.88), within 3 points in 2 of 20.</p>
+          <h3 class="result-h">One hyperlink PBT in the released sweep and the reruns</h3>
+          <p>In the released sweep, test_hostnames_idn is the only PBT that finds 21 of hyperlink's 24 late finds. In the 20 reruns, 323 of the 345 hyperlink late finds come from that test alone; without it, hyperlink has 0 to 3 late finds per run. The next section runs the test on unmutated code.</p>
+          <details class="disclosure">
+            <summary>Per project, replay at input 0, mutant identity and the checks</summary>
+            <ul>
+              <li>hpack averaged 22.35 late finds per run (15 to 32; released 22) and hyperlink 17.25 (8 to 25; released 24). Musa-Okumoto, a post hoc comparator, is closer than sBG in 18 of 20 runs.</li>
+              <li>All 3 released foundidx-0 pairs of these two projects are found at the first input in 20 of 20 database-free runs, so none of them needs database replay; they are 3 of the sweep's 988 foundidx-0 kill rows.</li>
+              <li>Found within 500 inputs in every run, in none and in some: hpack 35, 10 and 53 of 98 ids; hyperlink 2, 0 and 73 of 75.</li>
+              <li>hpack mutant identity is not confirmed: the best mapping agrees with the released found-test set on 79 of 98 ids and leads the next by 1 id (the sealed rule needs 5); replicate runs agree on 74 to 84 of 98 per run.</li>
+              <li>hyperlink has one possible mutant mapping, so its 35 to 45 of 75 per-run agreement with the released found-test set is not a mapping choice: 73 of 75 hyperlink ids change found status between runs, and 323 of 345 run-7 hyperlink late finds come from test_hostnames_idn. That is the reading offered for the low agreement; it was not tested separately.</li>
+              <li>A second implementation parsed all 3,879 receipts with its own parser and refit with its own likelihoods: 44 of 44 checks passed, 17 of 17 planted corruptions rejected, refits within 0.01 points. A clean re-execution of 30 replicate sessions in fresh venvs matched 340 of 340 tests exactly.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-run"></span>one rerun</li><li><span class="k-released"></span>the released sweep</li><li><span class="k-run-slate"></span>without test_hostnames_idn</li></ul>
+          <div class="runs-chart" id="runs-chart" role="img" aria-label="Late finds per run in 20 database-free reruns, as dot plots on a 0 to 60 axis. Both projects: 28 to 52, the released 46 among them. hpack: 15 to 32, released 22. hyperlink: 8 to 25, released 24. hyperlink without test_hostnames_idn: 0 to 3."></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="baseline" aria-labelledby="baseline-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="baseline-h">One hyperlink PBT in the released sweep and this setup</h2>
+          <p class="lead">What caused the authors' 21 late finds on <span class="ident">test_hostnames_idn</span> is not observed here. Two separate facts: in the released sweep it is the only PBT behind 21 of the 46 late finds, and in this study's pinned, database-off setup it fails on unmutated hyperlink.</p>
+          <p>As a post hoc deletion sensitivity result, not a corrected figure, removing the test moves the notebook's share within 100 inputs from 86.4% to 92.0%. Two released counts, descriptive only, point the other way: the test records a find with an index for 26 of 75 mutants (34.7%) against 24.3% here, +10.4 points (-0.3 to 22.4, Fisher p = 0.063), and its 21 late-only find positions differ from the 87 late unmutated failures (KS D = 0.322, p = 0.046). The 4 further Killed ids with no index on its rows (30 of 75 in all) are kills by other tests.</p>
+          <h3 class="result-h">400 unmutated sessions in one pinned setup</h3>
+          <p>AMENDMENT-4 ran the test alone on unmutated hyperlink: 400 fresh-seed sessions of 500 inputs. It fails in 97 of 400 sessions, 24.3% (95% interval 20.3% to 28.7%). 87 of the 97 failures come after input 100 (89.7%, 82.1% to 94.3%), so 10 of 400 sessions fail within the default 100 inputs.</p>
+          <p>We read this as a difference in setup; the database and defaults sections restore the fork's own defaults.</p>
+          <details class="disclosure">
+            <summary>A reproducer, failure inputs and the mutant sessions</summary>
+            <ul>
+              <li>One failure reproduces on demand: run-8 session idn-baseline-0002, seed 38571920305601, gives (totalcalls, validcount, foundidx) = (577, 465, 465) in 3 of 3 reruns with the same host name. That name has 100 characters in 5 labels, each passing check_label; its A-labels total 275 bytes with the dots, over the 253-byte limit, so idna 2.10 raises "Domain too long".</li>
+              <li>In 97 of 97 failures the first exception is <span class="ident">idna.core.IDNAError</span> "Domain too long".</li>
+              <li>All 400 sessions ended normally. The falsifying hostnames encode to about 254 to 299 bytes, over the 253-byte DNS limit.</li>
+              <li>Failures fall between input 65 and input 492 (median 258); 87 of 400 sessions (21.8%) fail in inputs 101 to 500.</li>
+              <li>On hyperlink mutants that no other PBT finds (73 ids, 1,435 sessions in the 20 reruns), the test fails in 372 sessions (25.9%, 23.7% to 28.3%) against 24.3% on unmutated code: a difference of +1.7 points (-3.2 to 6.5).</li>
+              <li>The two rates are not distinguished. The 73 ids were selected by an outcome, so this is a rate difference over a selected set; it gives no causal bound and says nothing about any single mutant. The next section pairs each mutant with unmutated code on the same seed.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-tick-ink"></span>a failure within 100 inputs</li><li><span class="k-tick-accent"></span>a failure after input 100</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Baseline failures chart" tabindex="0"><div class="baseline-chart" id="baseline-chart" role="img" aria-label="Sessions of test_hostnames_idn on unmutated hyperlink that have failed by each input, on a log scale from 1 to 500. 10 of 400 have failed by input 100 and 97 of 400 by input 500; failures fall between input 65 and input 492, median 258."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="pairs" aria-labelledby="pairs-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="pairs-h">Unmutated and mutant hyperlink on 20 shared seeds each</h2>
+          <h3 class="result-h">1,500 same-seed pairs in one pinned setup</h3>
+          <p>If a late find is the test's own failure, unmutated hyperlink fails on the same seed at the same input. <span class="nb">AMENDMENT-5</span> ran each of the 75 mutants 20 times beside unmutated hyperlink on the same seed. For the 21 late-only finds, 420 of 420 pairs give the identical outcome, failing at the same input in 95 and in neither in 325; none is detected as mutant-attributable under the sealed criterion. 0 of 420 pairs are discordant (Clopper-Pearson upper bound 0.87%); since the pairs come 20 per id, counted per mutant 0 of 21 ids have one (upper bound 16.11%, one-sided 13.29%). Per mutant the excess is 0.0 points with upper bounds of 9.1 to 17.1, so a smaller effect is not excluded.</p>
+          <h3 class="result-h">Released sweep, 21 late finds: not shown either way</h3>
+          <p>This study does not know the authors' example database and phases, their seeds, their deadline and health checks, or whether they ran idna 2.10, the artifact's pin. So these pairs say nothing direct about its 21 late finds.</p>
+          <h3 class="result-h">Mutant line trace and a planted mutant, 474 sessions</h3>
+          <p>In 474 of 474 traced sessions the mutant file loaded and repeated run-9's mutant arm exactly; for the 21 late-only ids the line ran during the test in 0, at import in 10, never in 11. A planted mutant that must fail gives excess +60.0 points (33.26 to 78.12), which shows the harness is not inert.</p>
+          <details class="disclosure">
+            <summary>The setup, the released-sweep comparison, id 117 and the checks</summary>
+            <ul>
+              <li>AMENDMENT-5 was sealed after a post hoc diagnostic and before its sessions. Setup: 3,000 sessions of 500 inputs, the database off, idna 2.10, the Hypothesis fork 6.123.4, Python 3.12.13 and two health checks suppressed.</li>
+              <li>Released sweep, descriptive: the test records a find for 26 of 75 mutants (34.7%, 24.9% to 46.0%) against 97 of 400 unmutated sessions, +10.4 points (-0.3 to 22.4, Fisher p = 0.063). Its find positions give Kolmogorov-Smirnov p = 0.335, a non-rejection that does not show a match (0.046 for the 21 late-only finds).</li>
+              <li>The planted mutant joins hostname labels with two dots. Its arm fails at input 1 in 20 of 20 pairs, while the unmutated arm fails somewhere in its 500 inputs in 8 of 20.</li>
+              <li>By source-level location, 20 of the 21 late-only mutants sit outside src/hyperlink/hypothesis.py, the module that holds the hostname strategy and every function it calls: 8 in import-time code and 12 in function bodies. That is a static classification; the trace above is the execution check.</li>
+              <li>id 117, the one late-only mutant inside the strategy, changes labels[:-1] to labels[:-2] on line 245, in a loop that runs only for a drawn host name over 252 characters. In its 20 seeds the line ran 0 times, so the mutant never executed; that is why its 20 pairs are identical (2 both fail, 18 neither).</li>
+              <li>Over all 75 mutants, 0 are mutant-attributable and 1,480 of 1,500 pairs are identical (0 of 1,480 discordant outside id 109, upper bound 0.25%). Only id 109, which changes the hostname strategy's min_size from 1 to 2, changes any outcome: excess -5.0 points (-30.5 to 21.4).</li>
+              <li>Unmutated hyperlink fails in 368 of 1,500 run-9 sessions (24.5%, 22.4% to 26.8%), 0.28 points from run-8 (-4.63 to 4.82). The mutant arms fail in 367.</li>
+              <li>The suppressed health checks are filter_too_much and too_slow. All 3,000 sessions ended normally, with 0 errors and 0 timeouts.</li>
+              <li>A second implementation passed 51 of 51 checks and rejected 28 of 28 planted corruptions; a plain-phi variant of the paired interval gives the same attribution, 0 of 21 and 0 of 75.</li>
+              <li>A clean rerun of 30 pairs (60 sessions) in a fresh venv with idna 2.10 matched all 60 sessions exactly, and the sealed analysis rerun matched 1,538 of 1,538 values.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-cell-both"></span>both arms fail at the same input</li><li><span class="k-cell-none"></span>neither fails</li><li><span class="k-ci"></span>paired excess, 95% interval</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Pair matrix" tabindex="0"><div class="pairs-chart" id="pairs-chart" role="img" aria-label="The 21 released late-only hyperlink mutants in three source-level groups: 1 in the strategy module, 8 in import-time code and 12 in function bodies elsewhere. Each has 20 same-seed pairs; in all 420 both arms give the identical outcome, both failing at the same input in 95 and neither in 325. The AMENDMENT-6 trace in the mutant files saw the mutated line run at import for 10 ids and never for 11, and during the test for none. Each paired excess is 0.0 points, with upper 95% bounds of 9.1 to 17.1."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="audit" aria-labelledby="audit-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="audit-h">The other 22 PBTs of hpack and hyperlink on unmutated code</h2>
+          <p class="lead">Without <span class="ident">test_hostnames_idn</span>, 25 late finds remain. AMENDMENT-6, sealed before any of its sessions, asks how many of them sit on a PBT that also fails on unmutated code.</p>
+          <h3 class="result-h">300 unmutated sessions per project in one pinned setup</h3>
+          <p>Each of hpack's 9 PBTs fails 0 of 300 times (0.0% to 1.26%). hyperlink's <span class="ident">test_decoded_urls</span> fails 11 of 300 (3.7%, 2.06% to 6.45%), 1 of them within 100 inputs; its other 12 PBTs fail 0 of 300. So 3 of the 25 sit on a failing PBT, ids 146, 605 and 718, and 0 are unrun. Their 60 of 60 same-seed pairs are identical: excess 0.0 points, bounds -17.05 to 17.05 for 146 and 605, -16.11 to 16.11 for 718.</p>
+          <h3 class="result-h">The 46 released late finds by the PBT that records them</h3>
+          <p>In this setup, 21 of the 46 sit on <span class="ident">test_hostnames_idn</span> (24.3% unmutated) and 3 on <span class="ident">test_decoded_urls</span> (3.7%), kept as separate counts. The other 22 sit on hpack's <span class="ident">test_ordering_applies_to_encoding</span>, with no unmutated failure in 300 sessions; in run-7 it finds those 22 mutants in 301 of 440 unpaired sessions (68.4%, descriptive, under the unconfirmed hpack mapping). The next section pairs them.</p>
+          <details class="disclosure">
+            <summary>Earlier baselines, the sessions and the checks</summary>
+            <ul>
+              <li>run-7's 40 unmutated baseline sessions (20 per project) already showed each of the 22 other PBTs failing 0 of 20 times (0.0% to 16.1%), against 5 of 20 for <span class="ident">test_hostnames_idn</span>.</li>
+              <li>run-10 ran 1,234 sessions (474 trace, 40 control, 600 audit, 120 paired) with 0 errors, 0 timeouts and 0 missing statistics, in 37 minutes on 6 workers.</li>
+              <li>A second implementation passed 34 of 34 checks and rejected 30 of 30 planted corruptions. A clean rerun of 30 run-10 sessions in a fresh venv matched every PBT statistic and trace record exactly, and the sealed analysis rerun matched 941 of 941 values.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-ci"></span>failure rate, 95% interval</li><li><span class="k-late"></span>late finds the PBT records</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Audit chart" tabindex="0"><div class="audit-chart" id="audit-chart" role="img" aria-label="Each hpack and hyperlink PBT with its failure rate on unmutated code in this setup, on a 0 to 30% axis, beside the released late finds it records. hyperlink test_hostnames_idn: 97 of 400 unmutated sessions, 21 late finds. hyperlink test_decoded_urls: 11 of 300, 3 late finds. hyperlink's 12 other PBTs: 0 of 300 each, no late finds. hpack test_ordering_applies_to_encoding: 0 of 300, 22 late finds. hpack's 8 other PBTs: 0 of 300 each, no late finds."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="reach" aria-labelledby="reach-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="reach-h">The 46 late-find mutants: line reach and hpack pairs</h2>
+          <p class="lead">AMENDMENT-7, hash-sealed before its sessions, traces the 46 mutated lines and pairs hpack's 22 mutants on shared seeds.</p>
+          <h3 class="result-h">Line coverage over 100 unmutated sessions per PBT, this setup</h3>
+          <p>The sealed primary R is 0 of 21 and misses its target: in 100 unmutated sessions of <span class="ident">test_hostnames_idn</span>, none of the 21 mutated lines executed during the test (9 only at import, 12 never). They did not execute in 100 sessions; that does not show they cannot. The static name graph calls all 21 reachable, so it is uninformative. Import-time lines can still change an outcome. hpack's 22 changed lines ran only at import, yet 20 are attributable, so for the 9 import-time ids the no-effect reading rests on the 420 identical pairs alone.</p>
+          <h3 class="result-h">22 hpack mutants on 20 shared seeds each, this setup</h3>
+          <p>20 of hpack's 22 late finds are mutant-attributable, each judged pointwise by its own interval and under the unconfirmed hpack mapping, which leads the next by 1 id where the rule needs 5; the unmutated arm fails 0 of 440 (0.0% to 0.87%). Over the 46, pairs attribute 20 to the mutant, all in hpack, and none of hyperlink's 24 (0 of 21 and 0 of 3).</p>
+          <details class="disclosure">
+            <summary>Import-time lines, the traced control, the run and the checks</summary>
+            <ul>
+              <li>Each hpack mutated line is in the module-level HUFFMAN_TABLE data and ran only at import during the 100 sessions, 0 of 22 during the test; 20 are still attributable, because the test reads the table built at import.</li>
+              <li>The mutant-file trace in the pairs section counts 10 import-time ids and 11 never; id 1083 deletes an @overload line, so the line numbers in its mutant file shift and the two traces read different lines.</li>
+              <li>Ids 9657 and 10145 fail in 4 of 20 mutant sessions (excess 20.0, -0.05 to 41.6) and are not detected under the criterion, which is not a zero effect.</li>
+              <li>For <span class="ident">test_decoded_urls</span>'s 3 late finds, the line of id 605 ran during the test in 100 of 100 sessions, id 146 only at import and id 718 never.</li>
+              <li>Over 100 sessions each, the three PBTs cover 67, 211 and 227 hyperlink and hpack lines during the test, and coverage had settled: 0 test-time lines were first seen in sessions 51 to 100. 10 hpack ids fail in 20 of 20 mutant sessions (excess 100.0 points, 77.21 to 100.0).</li>
+              <li>Traced positive control: the planted two-dot mutant's line has a test-time count of 2 in 20 of 20 sessions, and all 20 fail at input 1 and repeat run-10's control mutant arm on the same seed, so the line tracer counts a line that must run.</li>
+              <li>run-11 ran 1,203 sessions plus one direct reproducer call (reach 300, control 20, repro 3, paired 880) with 0 errors, 0 timeouts and 0 not valid, in 14 minutes on 6 workers.</li>
+              <li>A second implementation passed 39 of 39 checks and rejected 31 of 31 planted corruptions. A clean rerun of 30 run-11 sessions plus all 23 control and reproducer sessions in a fresh venv matched exactly, and the sealed analysis rerun matched 1,580 of 1,580 values.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-cell-both"></span>line ran in the test</li><li><span class="k-late"></span>only at import</li><li><span class="k-cell-none"></span>never</li><li><span class="k-ci"></span>paired excess, 95% interval</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Reach and pairs chart" tabindex="0"><div class="reach-chart" id="reach-chart" role="img" aria-label="One square per released late find, by where its mutated line ran in 100 unmutated sessions of the PBT that records it. test_hostnames_idn, 21: 9 only at import, 12 never, none in the test. test_decoded_urls, 3: 1 in the test, 1 at import, 1 never. hpack test_ordering_applies_to_encoding, 22: all only at import. Then hpack's 22 ids on 20 shared seeds each, on a 0 to 100 point axis: 20 attributable, 10 of them at excess 100.0; ids 9657 and 10145 at 20.0, interval -0.05 to 41.6, not attributable. The unmutated arm fails 0 of 440 sessions."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="database" aria-labelledby="database-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="database-h">One hyperlink PBT with the fork's defaults and a shared database</h2>
+          <p class="lead">AMENDMENT-8, hash-sealed before any session, restores the fork's defaults and shares one example database along chains of mutants.</p>
+          <h3 class="result-h">The fork's defaults on 400 unmutated sessions, this setup</h3>
+          <p>With the fork's 200 ms deadline and every health check on (database off, run-8's 400 seeds), <span class="ident">test_hostnames_idn</span> fails with "Domain too long" in 97 of 400 sessions, 24.3% (Wilson 20.3% to 28.7%), label "survives the study's overrides". 303 pass; 0 fail on a health check, a deadline or another error. Paired by seed, 400 of 400 repeat run-8 exactly (difference 0.0 points, -0.69 to 0.69).</p>
+          <h3 class="result-h">Chains over the 75 hyperlink mutants in released id order, this setup</h3>
+          <p>Under the fork's default phases, which never replay, a database shared along a chain changes no session: 750 of 750 match their fresh-database pair, both at 18.1 kills a chain (95% confidence interval of the mean 15.7 to 20.4), none without an index. With replay on, chains kill 72.3 a chain (70.8 to 73.6) and 713 of 723 kills (98.6%) have no index, against the released 30 kills, 4 without an index. Neither tested regime reproduced the released pattern; other database lifetimes, orders and settings are untested.</p>
+          <details class="disclosure">
+            <summary>The AMENDMENT-9 correction, two facts about the fork and the checks</summary>
+            <ul>
+              <li>The sealed AMENDMENT-8 comparison also required wall-clock time to match, so its first output reads 0 of 400 and 138 of 750 identical, label "database changes outcomes", wrong by construction. AMENDMENT-9, sealed before it ran, compares exit code, totalcalls, validcount and foundidx: 400 of 400 and 750 of 750, in a new file. AMENDMENT-8's output stays on record.</li>
+              <li>The pinned fork's source, read before the seal, shows that with --hypothesis-seed it never uses the database, so the chain sessions were seeded through a session plugin, and that its default phases leave out reuse, so a stored failure replays only when Phase.reuse is added.</li>
+              <li>With replay on, every session after a chain's first stored failure, at chain positions 1 to 9, failed on replay: 713 of 713. No arm and no released kill finds the mutant at input 1.</li>
+              <li>The sealed B2 label is "persistent database reproduces the released pattern: no".</li>
+              <li>Superseded by AMENDMENT-10: the 4 released rows without an index carry full statistics (validcount 500), so they do not show the replay signature, and those kills belong to other tests (next section). The chains show what this fork does; the authors' settings are not released.</li>
+              <li>A second implementation passed 39 of 39 checks and rejected 33 of 33 planted corruptions. A clean rerun in fresh venvs matched 30 of 30 default sessions, two whole chains (75 of 75 sessions each) and every count, interval and label of both sealed analyses; its record reads matched false because 2 of 560 compared values are the run-name field.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-cell-both"></span>killed, with a find index</li><li><span class="k-late"></span>killed, no index</li><li><span class="k-cell-none"></span>not killed</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Chain strip" tabindex="0"><div class="database-chart" id="database-chart" role="img" aria-label="One row per chain over the 75 hyperlink mutants in released id order, one cell per session of test_hostnames_idn. 10 chains with a fresh database per session kill 18.1 a chain, 15.7 to 20.4, all with a find index. 10 chains sharing one database under the fork's default phases match them in 750 of 750 sessions. 10 chains sharing one database with replay on kill 72.3 a chain; after the first stored failure every later cell is a kill with no index, 713 of 723 kills in all. The released sweep's row: 30 kills of 75, scattered across the ids, 4 with no index."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="defaults" aria-labelledby="defaults-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="defaults-h">The fork's defaults on 75 hyperlink mutants</h2>
+          <p class="lead">Database-off chains kill 18.1 of 75 mutants a chain (95% confidence interval of the mean 15.7 to 20.4) against 30 released kills, an open gap. AMENDMENT-10, hash-sealed before any session, splits it.</p>
+          <h3 class="result-h">Killed status of 3,219 released mutants</h3>
+          <p>Killed is the mutant's mutmut status for the whole hyperlink suite, the same on every test row. Of the 30 kills, 26 have a <span class="ident">test_hostnames_idn</span> find; <span class="ident">test_decoded_urls</span> finds ids 146, 508 and 605, and the test that killed id 109 is not in the records.</p>
+          <h3 class="result-h">40 seeds per target with the fork's defaults, this setup</h3>
+          <p>Ids 109, 146, 508 and 605 each show 0 of 40 deadline or health-check failures (one-sided 95% upper bound 7.2%). Default and override sessions are identical in 3,040 of 3,040 same-seed pairs, and 74 of 75 mutants repeat unmutated hyperlink on all 40 seeds.</p>
+          <h3 class="result-h">A model of one pass over 75 mutants</h3>
+          <p>At this setup's flake rate, 97 of 400, one pass expects 18.19 kills (15.23 to 21.51), central 95% range 11 to 26. The released 26 finds sit at its upper edge, P(X &ge; 26) = 0.028, about 7.8 above the expectation; the defaults, the two database regimes and the same-seed pairs leave them unexplained in this setup.</p>
+          <details class="disclosure">
+            <summary>Sealed labels, the whole suite and the checks</summary>
+            <ul>
+              <li>On the 4 ids <span class="ident">test_hostnames_idn</span> passed 500 valid inputs in the released records. The sealed E1 label is "none of the 4 carries one".</li>
+              <li>The sealed rule labelled the result "defaults close the gap", wrong by construction: with one seed shared by all 75 mutants, both arms expect 22.5 kills per pass with the same wide interval. AMENDMENT-11, sealed before its own analysis ran, gives "defaults do not close the gap"; the difference is 0.0 (0.0 to 0.0). The sealed output stays on record.</li>
+              <li>0 of 3,219 mutants have mixed status across their test rows, and the 86 timed-out mutants of the raw logs are absent from the CSV, so timeouts do not count as kills. These rules were read from the mutmut fork's source; they were not executed.</li>
+              <li>Id 109 differs from unmutated hyperlink in all 40 sessions but has 12 kills against 12.</li>
+              <li>Descriptive, 5 sessions: under pure defaults the whole hyperlink suite fails on unmutated hyperlink in 5 of 5 sessions with FailedHealthCheck in the ASCII hostname tests, so in this setup's reading the authors' runs did not use this fork's default health checks for those tests.</li>
+              <li>The released 30 kills, against the same model, lie outside its central range: P(X &ge; 30) = 0.0018.</li>
+              <li>A second implementation passed 58 of 58 checks and rejected 27 of 27 planted corruptions. The clean rerun re-executed a sample, 30 of 6,080 pair sessions and 5 suite sessions, which matched 30 of 30 and 5 of 5 in fresh venvs; both sealed analyses matched 3,627 of 3,627 values.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <ul class="legend" aria-hidden="true"><li><span class="k-cell-both"></span>this test finds or fails</li><li><span class="k-late"></span>another test</li><li><span class="k-cell-faint"></span>passes</li><li><span class="k-released"></span>released</li></ul>
+          <div class="scroll-region chart-scroll" role="region" aria-label="Released row, seed matrix and model" tabindex="0"><div class="defaults-chart" id="defaults-chart" role="img" aria-label="Three parts on one width. The released sweep's 75 hyperlink mutants in released id order: 30 kills, 26 with a test_hostnames_idn find and 4 by other tests. Then 40 shared seeds under the fork's defaults, one row per seed: unmutated hyperlink fails on 12 of 40, and on each seed the 75 mutants fail with it or pass with it, 74 of 75 repeating it on every seed. Then a model of one pass with a seed per mutant, Binomial(75, 97 of 400): expected 18.19 kills, central 95% range 11 to 26; the released 26 finds sit at its upper edge and the released 30 kills outside it."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="refit" aria-labelledby="refit-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="refit-h">The models refit with one hyperlink PBT removed</h2>
+          <p class="lead">AMENDMENT-4 was hash-sealed before its 400 sessions but written after the sealed hypothesis failed and a post hoc diagnostic named the test. Its refit without <span class="ident">test_hostnames_idn</span> is a post hoc sensitivity analysis; it does not correct 21 kills, and the sealed result stands.</p>
+          <h3 class="result-h">Released sweep of 37 projects, test removed</h3>
+          <p>25 of the 46 late finds remain late finds (54.3%, a count over the whole sweep): hpack 22 of 22, hyperlink 3 of 24. sBG's error falls from +6.49 to +1.11 points (-5.46 to 6.08), a sensitivity figure only: no protocol label is claimed for it, because the test was removed after the fact. The interval crosses the 3-point target, 22 of the 25 are in hpack, and +1.11 is the smallest of 147 single-test refits, so it is optimistic for sBG. D = 6.69 (-5.33 to 10.00) is still inconclusive.</p>
+          <h3 class="result-h">20 reruns of hpack and hyperlink, test removed, post hoc</h3>
+          <p>sBG is within 3 points in 19 of 20 runs (2 of 20 with the test), median error +0.42 (-2.38 to 3.95). Musa-Okumoto is closer than sBG in 3 of 20 (18 of 20 with it).</p>
+          <details class="disclosure">
+            <summary>Fig. 24 with the test removed, the other models and the identity</summary>
+            <ul>
+              <li>With the test removed, 313 of the 337 mutations found by input 500 are still found. The other 24 are the 21 late-only finds and 3 that only this test finds within 100 inputs (ids 307, 1078 and 422, at inputs 67, 85 and 89), which is why 291 becomes 288 within 100; all 3 are identical in 20 of 20 run-9 pairs.</li>
+              <li>With the test removed, the notebook's rule finds 185, 257, 288 and 308 of 313 mutations within 1, 20, 100 and 350 inputs (59.1%, 82.1%, 92.0%, 98.4%); the share that inputs 101 to 500 add falls from 13.6% to 8.0%.</li>
+              <li>Goel-Okumoto's error falls from +13.34 to +7.81 and Musa-Okumoto's moves from +3.21 to -2.18; Musa-Okumoto minus sBG in absolute error is +1.07 (-4.26 to 6.35), neither a win nor a tie, so inconclusive.</li>
+              <li>The sealed leave-one-test-out had already pointed at this test: of 147 single-test removals, dropping <span class="ident">test_hostnames_idn</span> gives the smallest sBG error, +1.11. The test was chosen after the fact, so that figure is optimistic for sBG.</li>
+              <li>In the 20 reruns the share of late finds that remain once the test is removed ranges from 40.0% to 75.0% per run, mean 59.8% (95% interval of the mean 56.0% to 63.6%, 2 projects only).</li>
+              <li>With the test removed, both errors are positive in only 13 of 20 runs, so D = p<sub>GO</sub> - p<sub>sBG</sub> holds in those 13; D = |error(Goel-Okumoto)| - |error(sBG)| holds in all 20 by definition.</li>
+            </ul>
+          </details>
+        </div>
+        <figure class="split__figure frame">
+          <div class="scroll-region chart-scroll" role="region" aria-label="Refit chart" tabindex="0"><div class="without-chart" id="without-chart" role="img" aria-label="Errors at 100 inputs on the released sweep, with test_hostnames_idn and without it. sBG +6.49 to +1.11, interval without the test -5.46 to 6.08. Musa-Okumoto +3.21 to -2.18. Goel-Okumoto +13.34 to +7.81. Then sBG's error in each of the 20 reruns: within 3 points in 2 of 20 with the test and in 19 of 20 without it."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt statement" id="concentration" data-moment="word-highlight" aria-labelledby="conc-h">
+      <div class="wrap">
+        <h2 id="conc-h">Late finds in 2 of 26 projects</h2>
+        <div class="mo-wh__text" role="group">All 46 late finds came from <strong>2 of the 26 projects</strong> with any find: hyperlink with 24 and hpack with 22. A bootstrap over projects has two clusters that decide the sign of D; holding the projects fixed takes that variation out.</div>
+        <p class="statement__note">Leave one project out and the sBG error ranges from 0.23 to 7.58 points over 37 refits; leave one test out, over 147 full pytest ids, from 1.11 to 7.48, the low end with test_hostnames_idn removed.</p>
+      </div>
+    </section>
+
+    <section class="section band" id="check" aria-labelledby="check-h">
+      <div class="wrap">
+        <div class="band__head">
+          <h2 id="check-h">Budget check for one of 26 projects</h2>
+          <p class="lead">Pick a project with any find. The readout puts its first 100 inputs beside what inputs 101 to 500 found and what sBG predicted. The rule raises the budget when the predicted additions are at least 0.5.</p>
+        </div>
+        <div id="app" class="app" data-ui="budget-check" hidden>
+          <div class="app__controls">
+            <div class="kit-segmented-control t-tabs" data-kit="segmented-control" role="tablist" aria-label="View">
+              <span class="t-tabs-pill" aria-hidden="true"></span>
+              <button class="t-tab" role="tab" type="button" id="tab-one" data-value="one" aria-selected="true" aria-controls="readout-panel">One project</button>
+              <button class="t-tab" role="tab" type="button" id="tab-two" data-value="two" aria-selected="false" aria-controls="readout-panel" tabindex="-1">Compare two</button>
+            </div>
+            <div class="field">
+              <label for="project-a">Project</label>
+              <select id="project-a"></select>
+            </div>
+            <div class="field" id="field-b" hidden>
+              <label for="project-b">Compare with</label>
+              <select id="project-b"></select>
+            </div>
+          </div>
+          <div class="readout-panel" id="readout-panel" role="tabpanel" aria-labelledby="tab-one">
+            <div id="readout"></div>
+            <p class="empty" id="compare-empty" hidden>Pick a second project to compare it with the first.</p>
+          </div>
+          <div class="app__export">
+            <button class="btn btn--primary" id="export" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download the budget record</button>
+            <p class="export-status" id="export-status" role="status" aria-live="polite">The file carries the data hash and claim ids; website/tools/check_export.py checks it.</p>
+          </div>
+          <div class="app__table">
+            <h3 id="table-h">All 26 projects with any find</h3>
+            <p class="muted">The rule flags 10 of 26: both projects with late finds and 8 without. sBG predicts 10.7 late finds for hyperlink (24 observed) and 51.1 for hpack (22 observed).</p>
+            <div class="table-pair">
+              <div class="scroll-region" role="region" aria-labelledby="table-h" tabindex="0">
+                <table class="data-table data-table--band" id="project-table">
+                  <caption class="sr-only">Projects in name order, first half</caption>
+                  <thead><tr><th scope="col">Project</th><th scope="col">Found by input 100</th><th scope="col">Found 101 to 500</th><th scope="col">sBG predicted</th><th scope="col">Rule</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+              <div class="scroll-region" role="region" aria-label="All projects with any find, second half" tabindex="0">
+                <table class="data-table data-table--band" id="project-table-2">
+                  <caption class="sr-only">Projects in name order, second half</caption>
+                  <thead><tr><th scope="col">Project</th><th scope="col">Found by input 100</th><th scope="col">Found 101 to 500</th><th scope="col">sBG predicted</th><th scope="col">Rule</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--fit" id="limits" aria-labelledby="limits-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="limits-h">Limits, failures and the unrun steps</h2>
+          <p class="lead">37 projects, 26 with any find, 2 with a late find. The sealed interval covers only these 37 projects and is inconclusive.</p>
+          <ul class="limit-list">
+            <li><h3>Reruns for 2 of the 37 projects</h3><p>The released sweep has one Hypothesis run per test and mutation; the reruns cover hpack and hyperlink.</p></li>
+            <li><h3>Input index 0 in the released sweep</h3><p>foundidx 0 covers 988 of 1,213 PBT-kill rows; whether any came from database replay is unresolved, since under the fork's default phases a stored example is never replayed and a replayed failure prints no statistics.</p></li>
+            <li><h3>300 sessions with 0 failures, one hpack mapping</h3><p>0 of 300 still allows a per-session rate up to 1.26%. The 22 hpack pairs rest on the unconfirmed hpack mapping (79 of 98 ids agree), and the static reach check is uninformative.</p></li>
+          </ul>
+          <details class="disclosure">
+            <summary>The held-out check, the first validation failure and the resampling streams</summary>
+            <ul>
+              <li>The held-out check on 29 projects, hpack only: 22 late finds, sBG error +0.52 (-6.25 to 6.23), D 7.22 (-6.22 to 10.80), inconclusive.</li>
+              <li>The first validation had 68 passing checks and 3 failures out of 71. The Goel-Okumoto fit stopped at a bound at cutoff 50 (error 20.121 against 20.144 at the optimum), and leave-one-test-out merged 19 same-named tests into 8 keys. A sealed amendment fixed both; the amended validation passed 72 of 72 checks and rejected 11 of 11 planted corruptions. The primary result did not change.</li>
+              <li>With projects resampled, resampling-stream stability missed its 0.5-point expectation: the sBG interval moved up to 1.28 points from resampling stream 0, and 1.60 pairwise over resampling streams 0 to 4. With the 37 projects held fixed it met it: over resampling streams 1 to 9 (B = 2,000 each), the largest deviation from resampling stream 0 is 0.21 points for sBG, 0.11 for D(Goel-Okumoto) and 0.18 for D(Musa-Okumoto).</li>
+            </ul>
+          </details>
+        </div>
+        <div class="split__figure">
+        <figure class="frame cohort-figure">
+          <ul class="legend" aria-hidden="true"><li><span class="k-tile-late"></span>late finds after input 100: hyperlink, hpack</li><li><span class="k-tile-found"></span>a find, none late</li><li><span class="k-tile-none"></span>no find</li></ul>
+          <div class="cohort-chart" id="cohort-chart" role="img" aria-label="The 37 projects of the released sweep as tiles: 2 with late finds, hyperlink and hpack; the rest of the 26 with any find; then the projects with no find."></div>
+        </figure>
+        <ul class="limit-list limit-list--side">
+          <li><h3>Every fresh session ran in 1 pinned setup</h3><p>idna 2.10 and the database off, with too_slow suppressed except in the default arms. Whether the two failing PBTs failed on unmutated code in the authors' sweep is a question for them. 4 of the 30 released kills are other tests' kills, and about 7.8 released finds above this setup's expectation stay unexplained.</p></li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--fit" id="sources" aria-labelledby="sources-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <h2 id="sources-h">Sources, checks and licences for the reproduction</h2>
+          <p>Clean reruns of the released-data analysis in fresh environments matched 1,050, 1,087 and 588 fields exactly. Those of AMENDMENT-3 to AMENDMENT-7 and AMENDMENT-10 re-executed a sample of sessions, which matched, and reran the sealed analysis with every value equal: 1,536, 2,266, 1,538, 941, 1,580 and 3,627 values.</p>
+          <p>Every number in the text comes from the study's claims file; the application's values come from validated results, through a script that refuses to run if a validation failed or an input changed.</p>
+          <details class="disclosure">
+            <summary>The AMENDMENT-8 rerun record, the fixed-cohort check and what sealed means</summary>
+            <p>For AMENDMENT-8 the clean rerun matched 30 of 30 default sessions, two whole chains and every count, interval and label, but its record reads matched false: 2 of 560 compared values are the run-name field.</p>
+            <p>"Sealed" here means locally hash-sealed by this study before the sessions it names and self-attested; nothing was preregistered publicly.</p>
+            <p>A second implementation of the fixed-cohort analysis ran its own stratified bootstrap (B = 10,000, resampling stream 20261210). It gives 5.46 to 8.19 for D; the largest endpoint gap over 8 intervals is 0.10 points. It passed 72 of 72 checks and rejected 17 of 17 planted corruptions.</p>
+          </details>
+          <p class="provenance" id="provenance">Data hash appears here once the saved results load.</p>
+        </div>
+        <div class="split__figure">
+          <ul class="source-list">
+            <li><svg class="src-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14m-9-3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4a4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3a3 3 0 0 0-3-3z"/></svg><a class="link" href="https://doi.org/10.1145/3764068">The paper: Ravi and Coblenz, An Empirical Evaluation of Property-Based Testing in Python, PACMPL (OOPSLA2)</a></li>
+            <li><svg class="src-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg><a class="link" href="https://doi.org/10.5281/zenodo.16921991">The released data and notebook on Zenodo, CC BY 4.0</a></li>
+            <li><svg class="src-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg><a class="link" href="https://github.com/ucsd-salad/python-pbt-eval">The authors' repository, python-pbt-eval</a></li>
+            <li><svg class="src-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m7-13l3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2a17 17 0 0 0 8 2h1M5 8l3 8a5 5 0 0 1-6 0zV7m2 14h10"/></svg><span>Fonts: Petrona and Hanken Grotesk, SIL Open Font License 1.1. Icons: Lucide, ISC. Statement moment: tasteskill, MIT.</span></li>
+          </ul>
+          <div class="ledger-chart" id="ledger-chart" role="img" aria-label="Every validation record: the first passed 68 of 71 checks and was superseded; after AMENDMENT-1, 72 of 72 checks and 11 of 11 planted corruptions rejected; for AMENDMENT-2, 72 of 72 and 17 of 17; for AMENDMENT-3, 44 of 44 and 17 of 17; for AMENDMENT-4, 69 of 69 and 23 of 23; for AMENDMENT-5, 51 of 51 and 28 of 28; for AMENDMENT-6, 34 of 34 and 30 of 30; for AMENDMENT-7, 39 of 39 and 31 of 31; for AMENDMENT-8, 39 of 39 and 33 of 33; for AMENDMENT-10, 58 of 58 and 27 of 27."></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing" id="contact">
+    <div class="wrap">
+      <div class="closing__close">
+        <div class="closing__row">
+          <div>
+            <h2>Check a project budget</h2>
+            <p class="muted">Pick a project and download its record.</p>
+          </div>
+          <a class="btn btn--primary" href="#check">Check a project budget</a>
+        </div>
+        <p class="closing__name" aria-hidden="true">PBT input budgets</p>
+      </div>
+      <div class="closing__links">
+        <nav aria-label="Footer">
+          <h3>Study</h3>
+          <a class="link" href="#paper">Paper</a>
+          <a class="link" href="#reproduction">Reproduction</a>
+          <a class="link" href="#extension">Extension</a>
+          <a class="link" href="#baseline">Baseline</a>
+          <a class="link" href="#pairs">Pairs</a>
+          <a class="link" href="#audit">Audit</a>
+          <a class="link" href="#reach">Reach</a>
+          <a class="link" href="#database">Database</a>
+          <a class="link" href="#limits">Limits</a>
+        </nav>
+        <div class="closing__legal">
+          <p>Built by Harsh Kashyap. <a href="licenses/NOTICE.txt">Third-party notices</a></p>
+          <p>An independent study of An Empirical Evaluation of Property-Based Testing in Python (Ravi and Coblenz, OOPSLA 2025); not affiliated with or endorsed by its authors.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

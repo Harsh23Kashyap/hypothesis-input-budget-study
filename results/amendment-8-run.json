@@ -1,0 +1,144 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-8.md",
+ "run": "run-12",
+ "command": "cd <workspace>/toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment8.py --run run-12 --workers 6",
+ "analysis_command": "<workspace>/projects/study-297/environment/.venv/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment8.py run-12",
+ "started": "2026-12-12T01:39:56+0530",
+ "finished": "2026-12-12T01:48:04+0530",
+ "exit_code": 0,
+ "exit_code_note": "exit status of the prt heavy call, written by the launching shell to private/scratch/a8/run-12.exit",
+ "analysis_started": "2026-12-12T01:49:23+0530",
+ "analysis_finished": "2026-12-12T01:49:23+0530",
+ "analysis_exit_code": 0,
+ "outputs": [
+  "results/run-12/run-meta.json",
+  "results/run-12/sessions.jsonl",
+  "results/run-12/progress.jsonl",
+  "results/run-12/run-end.json",
+  "results/run-12/analysis.json",
+  "results/run-12-a9/analysis.json"
+ ],
+ "receipts": 2652,
+ "receipt_files": [
+  "results/receipts/run-12/ (2650 session receipts)",
+  "results/receipts/run-12-analysis.json.gz",
+  "results/receipts/run-12-a9-analysis.json.gz"
+ ],
+ "run_end": {
+  "finished": "2026-12-12T01:48:04+0530",
+  "sessions": 2650,
+  "errors": 0,
+  "timed_out": 0,
+  "missing_stats": {
+   "default": 0,
+   "seeded_nodb": 0,
+   "shareddb": 0,
+   "shareddb_reuse": 713
+  },
+  "rc_counts": {
+   "default:0": 303,
+   "default:1": 97,
+   "seeded_nodb:0": 569,
+   "seeded_nodb:1": 181,
+   "shareddb:0": 569,
+   "shareddb:1": 181,
+   "shareddb_reuse:0": 27,
+   "shareddb_reuse:1": 723
+  }
+ },
+ "versions": {
+  "idna": "2.10",
+  "hypothesis": "6.123.4",
+  "python": "3.12.13"
+ },
+ "primary_result": {
+  "A1": {
+   "flake_failures": 97,
+   "valid": 400,
+   "rate": 0.2425,
+   "wilson": [
+    0.2030764095091307,
+    0.286822422073032
+   ],
+   "label": "survives the study's overrides"
+  },
+  "A2": {
+   "pass": 303,
+   "domain_too_long": 97,
+   "health_check_no_domain": 0,
+   "deadline_or_flaky_no_domain": 0,
+   "other_failure": 0
+  },
+  "A3": {
+   "pairs": 400,
+   "both": 97,
+   "default_only": 0,
+   "run8_only": 0,
+   "neither": 303,
+   "identical_rc_and_statistics": 0,
+   "run8_failures": 97,
+   "difference_newcombe": [
+    0.0,
+    -0.006912256267394606,
+    0.006912256267394606
+   ]
+  },
+  "B1_as_sealed": {
+   "pairs": 750,
+   "both_valid": 750,
+   "identical": 138,
+   "label": "database changes outcomes"
+  },
+  "B2": {
+   "released_kills": 30,
+   "released_without_index_share": 0.13333333333333333,
+   "reuse_mean_kills": 72.3,
+   "reuse_mean_kills_interval": [
+    70.8,
+    73.6
+   ],
+   "reuse_without_index_share": 0.9861687413554634,
+   "reuse_without_index_share_interval": [
+    0.9858757062146892,
+    0.9864130434782609
+   ],
+   "released_kills_inside": false,
+   "released_share_inside": false,
+   "label": "no"
+  },
+  "AMENDMENT-9_correction": {
+   "amendment": 9,
+   "run": "run-12",
+   "compared": [
+    "rc",
+    "totalcalls",
+    "validcount",
+    "foundidx"
+   ],
+   "A3_identical_rc_and_statistics": 400,
+   "A3_pairs": 400,
+   "B1": {
+    "pairs": 750,
+    "both_valid": 750,
+    "identical": 750,
+    "label": "database inert under the fork's default phases"
+   }
+  }
+ },
+ "evidence_label": "actual local execution: test_hostnames_idn with the fork's default deadline and health checks, and chains of the 75 hyperlink mutants sharing an example database, amendment 8",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json",
+  "results/freeze-amendment-2.json",
+  "results/freeze-amendment-3.json",
+  "results/freeze-amendment-3-analysis.json",
+  "results/freeze-amendment-4.json",
+  "results/freeze-amendment-5.json",
+  "results/freeze-amendment-6.json",
+  "results/freeze-amendment-7.json",
+  "results/freeze-amendment-8.json",
+  "results/freeze-amendment-9.json"
+ ]
+}

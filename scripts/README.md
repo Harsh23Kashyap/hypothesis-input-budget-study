@@ -1,0 +1,47 @@
+# scripts
+
+- `run_study.py`: the sealed study (PROTOCOL.md). Writes results/<run>/ and refuses an existing run directory.
+- `run_amendment1.py`, `run_amendment2.py`: the amended studies (AMENDMENT-1.md, AMENDMENT-2.md). Each checks its seals before it starts.
+- `receipt_run.py`, `receipt_run_a1.py`, `receipt_run_a2.py`: run one study once with a gzip receipt in results/receipts/. Usage: `environment/.venv/bin/python scripts/receipt_run_a2.py <new-run-name>`. They read the released sweep from `../../cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/`.
+- `summarize_run.py`: applies PROTOCOL.md's decision rules to a finished run (results/<run>-decision.json).
+- `write_run_record_a1.py`, `write_run_record_a2.py`: write results/amendment-1-run.json and results/amendment-2-run.json.
+- `run_amendment3.py`: the AMENDMENT-3 replicate sweep of hpack and hyperlink (20 runs, 500 inputs, `settings(database=None)`), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment3.py --run <new-run-name> --runs 20 --workers 6`. run-7 took about 7 hours on 6 workers.
+- `analyze_amendment3.py`, `receipt_analyze_a3.py`: the sealed AMENDMENT-3 analysis (A1 to A4) and its receipt wrapper: `python3 -B scripts/receipt_analyze_a3.py <run>`.
+- `write_run_record_a3.py`: writes results/amendment-3-run.json.
+- `check_identity_a3.py`, `check_idn_a3.py`: post hoc diagnostics (mutant identity mappings; the test_hostnames_idn baseline failures).
+- `run_amendment4.py`: the AMENDMENT-4 baseline, hyperlink's test_hostnames_idn alone on unmutated hyperlink copies (500 inputs, `settings(database=None)`, one fresh seed per session), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment4.py --run <new-run-name> --sessions 400 --workers 6`; run-8 took about 9 minutes on 6 workers.
+- `analyze_amendment4.py`, `receipt_analyze_a4.py`: the sealed AMENDMENT-4 analysis (E1 to E4, S1) and its receipt wrapper: `python3 -B scripts/receipt_analyze_a4.py <run>` (392.5 s for run-8).
+- `write_run_record_a4.py`: writes results/amendment-4-run.json.
+- `check_fig24_without_idn_a4.py`: post hoc diagnostic, Fig. 24 by the notebook's rule with and without test_hostnames_idn (results/amendment-4-fig24-check.json).
+- `dump_hyperlink_mutants_a5.py`: writes results/amendment-5-mutant-locations.json (file, changed line and enclosing function for hyperlink's 75 mutant ids), run with environment/a3/.venv (4 s).
+- `check_released_idn_a5.py`: the released-sweep check of test_hostnames_idn (kill rate, KS test of find positions against run-8 failures, location groups) into results/amendment-5-released-check.json; post hoc, written before the AMENDMENT-5 seal.
+- `run_amendment5.py`: the AMENDMENT-5 paired run, unmutated and mutant hyperlink with the same seed for each of 75 ids x 20 pair seeds, run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment5.py --run <new-run-name> --seeds 20 --workers 6`; run-9 (3,000 sessions) took about 22 minutes on 6 workers.
+- `analyze_amendment5.py`, `receipt_analyze_a5.py`: the sealed AMENDMENT-5 analysis (P1, P2, S1, S2) and its receipt wrapper: `environment/.venv/bin/python -B scripts/receipt_analyze_a5.py <run>` (0.3 s for run-9).
+- `write_run_record_a5.py`: writes results/amendment-5-run.json.
+- `reconcile_idn_only_a5.py`: authored diagnostic for the 337 to 313 reconciliation (results/amendment-5-idn-only-reconcile.json; stdlib, 0.1 s).
+- `cheap_adds_a6.py`: post hoc evidence from files on disk before the AMENDMENT-6 seal (run-7 per-PBT baseline counts, id 117, the 0 of 420 zero-event bound) into results/amendment-6-prior-evidence.json (stdlib, 0.2 s).
+- `run_amendment6.py`: the AMENDMENT-6 run (line trace, planted control, unmutated audit of the other 22 PBTs, hpack first, and same-seed pairs for any PBT that fails unmutated), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment6.py --run <new-run-name> --audit-sessions 300 --workers 6`; run-10 (1,234 sessions) took 37 minutes on 6 workers.
+- `a6_trace.py`: the line tracer loaded in AMENDMENT-6 trace sessions (sys.monitoring; counts hits of the mutated line at import and during the test).
+- `analyze_amendment6.py`, `receipt_analyze_a6.py`: the sealed AMENDMENT-6 analysis (A, E, C, T1, T2) and its receipt wrapper: `python3 -B scripts/receipt_analyze_a6.py <run>` (0.2 s for run-10).
+- `write_run_record_a6.py`: writes results/amendment-6-run.json.
+- `run_amendment7.py`: the AMENDMENT-7 run (reachability sessions on unmutated hyperlink and hpack, the traced planted control, the seed reproducer and same-seed pairs on hpack's 22 late finds), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment7.py --run <new-run-name> --reach-sessions 100 --workers 6`; run-11 (1,203 sessions plus one direct reproducer call) took 14 minutes on 6 workers.
+- `a7_cover.py`: pytest plugin for AMENDMENT-7 reach sessions: line coverage of the project's source files through sys.monitoring, split into import-time and test-time lines.
+- `a7_static.py`: the sealed name-based call graph from one PBT (standard library ast). Its roots include the test module's module-level names, which is why it called all 46 lines reachable; read FINDINGS.md before reusing it.
+- `a7_repro_check.py`: runs test_hostnames_idn's two idna calls on one exact host name outside Hypothesis and prints label lengths, A-label lengths, check_label and idna.encode results.
+- `analyze_amendment7.py`, `receipt_analyze_a7.py`: the sealed AMENDMENT-7 analysis (R, coverage, control, reproducer, hpack pairs) and its receipt wrapper, outside the seal: `python3 -B scripts/receipt_analyze_a7.py <run>` (0.5 s for run-11).
+- `write_run_record_a7.py`: writes results/amendment-7-run.json (outside the seal).
+- `zero_event_bounds_a7.py`: authored diagnostic after run-11: id-level zero-event bounds and the 46 late finds by paired attribution into results/amendment-7-writer-bounds.json (stdlib, under 1 s).
+- `run_amendment8.py`: the AMENDMENT-8 run (400 sessions of test_hostnames_idn on unmutated hyperlink with the fork's default deadline and health checks, and 30 chains over the 75 hyperlink mutants in released id order: seeded_nodb, shareddb, shareddb_reuse), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment8.py --run <new-run-name> --workers 6`; run-12 (2,650 sessions) took 8 minutes on 6 workers.
+- `a8_profile.py`: pytest plugin for AMENDMENT-8 sessions, chosen by the A8_ARM environment variable (default arm: database off, the fork's own deadline and health checks; chain arms: a seeded session and a fresh or shared example database, with Phase.reuse for shareddb_reuse). The fork ignores the database under `--hypothesis-seed`, so the plugin seeds the session instead.
+- `analyze_amendment8.py`, `receipt_analyze_a8.py`: the sealed AMENDMENT-8 analysis and its receipt wrapper (outside the seal): `python3 -B scripts/receipt_analyze_a8.py <run>`. Its identity count compares wall-clock time and is wrong by construction; use AMENDMENT-9's.
+- `analyze_amendment9.py`: the sealed AMENDMENT-9 correction: compares exit code, totalcalls, validcount and foundidx and writes results/<run>-a9/analysis.json. Usage: `environment/.venv/bin/python -B scripts/analyze_amendment9.py <run>`.
+- `write_run_record_a8.py`: writes results/amendment-8-run.json (outside the seal).
+- `run_amendment10.py`: the AMENDMENT-10 run (test_hostnames_idn alone on unmutated hyperlink and each of the 75 mutants, 40 same-seed sessions per target in a default arm, the fork's 200 ms deadline and every health check on, and an override arm with the study's settings; plus the whole hyperlink suite under pure defaults on unmutated hyperlink and ids 109, 146, 508 and 605, 5 sessions each), run with environment/a3/.venv. Usage: `environment/a3/.venv/bin/python -B scripts/run_amendment10.py --run <new-run-name> --workers 6` (run-13, 6,105 sessions, 67 minutes on 6 workers).
+- `a10_profile.py`: pytest plugin for AMENDMENT-10 sessions, chosen by the A10_ARM environment variable (database off in every arm).
+- `analyze_amendment10.py`, `receipt_analyze_a10.py`: the sealed AMENDMENT-10 analysis (E0 from the released files and the fork's source, E1 to E4) and its receipt wrapper (outside the seal): `python3 -B scripts/receipt_analyze_a10.py <run>` (4.0 s for run-13). Its E2 label fires by construction; AMENDMENT-11 corrects it.
+- `analyze_amendment11.py`: the sealed AMENDMENT-11 correction (corrected E2 label, per-mutant identity, the one-seed-per-mutant binomial reference); writes results/<run>-a11/analysis.json. Usage: `environment/.venv/bin/python -B scripts/analyze_amendment11.py <run>`.
+- `write_run_record_a10.py`: writes results/amendment-10-run.json (outside the seal).
+- `a3_profile.py`: pytest plugin loaded in every AMENDMENT-3 to AMENDMENT-7 session (500 inputs, no example database, no deadline; two health checks suppressed).
+- `dev_check.py`: the pre-seal development-slice run (results/dev, results/dev2).
+
+Runtimes on an Apple M4 Pro: run-3 923.6 s under heavy load, run-5 559.6 s.

@@ -1,0 +1,15 @@
+{
+ "finished": "2026-12-11T01:43:02+0530",
+ "sessions": 3000,
+ "errors": 0,
+ "timed_out": 0,
+ "missing_stats": 0,
+ "rc_counts": {
+  "0": 2265,
+  "1": 735
+ },
+ "failures": {
+  "wt": 368,
+  "mutant": 367
+ }
+}

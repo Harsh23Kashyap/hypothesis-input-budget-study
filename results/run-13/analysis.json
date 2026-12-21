@@ -1,0 +1,5874 @@
+{
+ "amendment": 10,
+ "run": "run-13",
+ "pairs_per_target": 40,
+ "z_bonferroni": 3.402932835385334,
+ "E0": {
+  "csv_mutants": 3219,
+  "csv_mutants_with_mixed_status": 0,
+  "raw_records": 3491,
+  "raw_status_counts": {
+   "bad_survived": 2609,
+   "ok_killed": 746,
+   "bad_timeout": 86,
+   "ok_suspicious": 50
+  },
+  "crosswalk_raw_to_csv_per_mutant": {
+   "bad_survived -> Survived": 2433,
+   "ok_killed -> Killed": 736,
+   "ok_suspicious -> Killed": 50
+  },
+  "raw_mutants_absent_from_csv": {
+   "bad_survived": 176,
+   "bad_timeout": 86,
+   "ok_killed": 10
+  },
+  "timeouts_in_csv": 0,
+  "timeout_label": "timed-out mutants are absent from the released CSV",
+  "hyperlink": {
+   "mutants": 75,
+   "killed": 30,
+   "idn_finds": 26,
+   "killed_without_idn_find": [
+    109,
+    146,
+    508,
+    605
+   ],
+   "raw_status_counts": {
+    "bad_survived": 45,
+    "ok_suspicious": 26,
+    "ok_killed": 4
+   }
+  },
+  "indexless_four": {
+   "109": {
+    "raw_status": "ok_killed",
+    "csv_status": "Killed",
+    "pbt_records": 12,
+    "idn_record": {
+     "test": "test_hostnames_idn",
+     "totalcalls": 605,
+     "validcount": 500,
+     "foundidx": null,
+     "time": 4.28
+    },
+    "other_tests_with_index": [],
+    "pbts_without_record": [
+     "test_hostnames_ascii",
+     "test_hostnames_ascii_nolead"
+    ]
+   },
+   "146": {
+    "raw_status": "ok_suspicious",
+    "csv_status": "Killed",
+    "pbt_records": 14,
+    "idn_record": {
+     "test": "test_hostnames_idn",
+     "totalcalls": 633,
+     "validcount": 500,
+     "foundidx": null,
+     "time": 4.46
+    },
+    "other_tests_with_index": [
+     {
+      "test": "test_decoded_urls",
+      "found_at": 209
+     }
+    ],
+    "pbts_without_record": []
+   },
+   "508": {
+    "raw_status": "ok_killed",
+    "csv_status": "Killed",
+    "pbt_records": 14,
+    "idn_record": {
+     "test": "test_hostnames_idn",
+     "totalcalls": 598,
+     "validcount": 500,
+     "foundidx": null,
+     "time": 3.76
+    },
+    "other_tests_with_index": [
+     {
+      "test": "test_decoded_urls",
+      "found_at": 1
+     }
+    ],
+    "pbts_without_record": []
+   },
+   "605": {
+    "raw_status": "ok_suspicious",
+    "csv_status": "Killed",
+    "pbt_records": 14,
+    "idn_record": {
+     "test": "test_hostnames_idn",
+     "totalcalls": 596,
+     "validcount": 500,
+     "foundidx": null,
+     "time": 3.78
+    },
+    "other_tests_with_index": [
+     {
+      "test": "test_decoded_urls",
+      "found_at": 218
+     }
+    ],
+    "pbts_without_record": []
+   }
+  },
+  "mutmut_fork": {
+   "file": "cache/src/saviravi__mutmut/mutmut/__init__.py",
+   "sha256": "f401810c362630f34d32ea8aca4f45288004032b751b6f2095fb48e43fd7e924",
+   "timeout_returns_bad_timeout": true,
+   "slow_kill_returns_ok_suspicious": true,
+   "timeout_is_ten_times_baseline": true
+  }
+ },
+ "per_mutant": {
+  "10": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "18": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "22": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "109": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     4,
+     8,
+     8,
+     20
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.31993194506765676,
+     0.31993194506765676
+    ],
+    "excess_95": [
+     0.0,
+     -0.1950114860778221,
+     0.1950114860778221
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     4,
+     8,
+     8,
+     20
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.31993194506765676,
+     0.31993194506765676
+    ],
+    "excess_95": [
+     0.0,
+     -0.1950114860778221,
+     0.1950114860778221
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "117": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "146": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "151": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "234": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "258": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "272": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "299": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "305": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "307": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "308": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "324": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "330": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "332": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "335": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "368": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "375": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "388": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "400": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "401": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "415": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "422": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "425": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "435": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "448": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "459": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "460": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "471": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "496": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "504": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "507": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "508": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "526": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "544": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "548": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "597": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "605": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "612": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "618": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "625": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "639": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "700": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "718": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "722": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "780": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "799": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "818": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "834": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "839": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "845": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "872": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "889": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "897": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "898": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "926": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "934": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "947": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "948": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "950": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "999": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1000": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1008": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1013": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1031": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1034": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1046": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1052": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1061": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1074": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1078": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1080": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  },
+  "1083": {
+   "default": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "override": {
+    "valid": 40,
+    "kills": 12,
+    "rate": 0.3,
+    "pairs_vs_unmutated": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "excess_95": [
+     0.0,
+     -0.05847176437693991,
+     0.05847176437693991
+    ],
+    "detected_beyond_unmutated": false
+   },
+   "default_minus_override": {
+    "pairs": [
+     12,
+     0,
+     0,
+     28
+    ],
+    "bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "discordant": 0
+   },
+   "default_causes": {
+    "Domain too long": 12
+   },
+   "default_signature_sessions": 0
+  }
+ },
+ "unmutated": {
+  "default": {
+   "valid": 40,
+   "failures": 12,
+   "wilson": [
+    0.18074845229746528,
+    0.45430018818144935
+   ]
+  },
+  "override": {
+   "valid": 40,
+   "failures": 12,
+   "wilson": [
+    0.18074845229746528,
+    0.45430018818144935
+   ]
+  }
+ },
+ "E1": {
+  "per_id": {
+   "109": {
+    "valid": 40,
+    "kills": 12,
+    "kill_wilson": [
+     0.18074845229746528,
+     0.45430018818144935
+    ],
+    "signature_sessions": 0,
+    "signature_upper_one_sided_95": 0.0721575245055146,
+    "excess_bonferroni": [
+     0.0,
+     -0.31993194506765676,
+     0.31993194506765676
+    ],
+    "label": "no signature in 40 sessions",
+    "suite": [
+     {
+      "j": 1,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 606,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.95
+      }
+     },
+     {
+      "j": 2,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 613,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.8
+      }
+     },
+     {
+      "j": 3,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 548,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.73
+      }
+     },
+     {
+      "j": 4,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 262,
+       "validcount": 238,
+       "foundidx": 238,
+       "time": 1.54
+      }
+     },
+     {
+      "j": 5,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 610,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 3.51
+      }
+     }
+    ]
+   },
+   "146": {
+    "valid": 40,
+    "kills": 12,
+    "kill_wilson": [
+     0.18074845229746528,
+     0.45430018818144935
+    ],
+    "signature_sessions": 0,
+    "signature_upper_one_sided_95": 0.0721575245055146,
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "label": "no signature in 40 sessions",
+    "suite": [
+     {
+      "j": 1,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_str"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 618,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.77
+      }
+     },
+     {
+      "j": 2,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_str"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 577,
+       "validcount": 465,
+       "foundidx": 465,
+       "time": 2.57
+      }
+     },
+     {
+      "j": 3,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_str"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 597,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.72
+      }
+     },
+     {
+      "j": 4,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_str"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 262,
+       "validcount": 219,
+       "foundidx": 219,
+       "time": 1.07
+      }
+     },
+     {
+      "j": 5,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_str"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 630,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 3.56
+      }
+     }
+    ]
+   },
+   "508": {
+    "valid": 40,
+    "kills": 12,
+    "kill_wilson": [
+     0.18074845229746528,
+     0.45430018818144935
+    ],
+    "signature_sessions": 0,
+    "signature_upper_one_sided_95": 0.0721575245055146,
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "label": "no signature in 40 sessions",
+    "suite": [
+     {
+      "j": 1,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_click_decoded_url",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_nonplussed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_plus",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_equality_and_hashability",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_percent_decode_mixed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_query_manipulation",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_roundtrip",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_userinfo",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_iri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_uri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_parse.py::TestURL::test_parse",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_no_quote_plus_scheme",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_emoji_domain",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna_corners",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip_double_iri",
+       "src/hyperlink/test/test_url.py::TestURL::test_schemeless_path"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 618,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.56
+      }
+     },
+     {
+      "j": 2,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_click_decoded_url",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_nonplussed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_plus",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_equality_and_hashability",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_percent_decode_mixed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_query_manipulation",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_roundtrip",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_userinfo",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_iri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_uri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_parse.py::TestURL::test_parse",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_no_quote_plus_scheme",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_emoji_domain",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna_corners",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip_double_iri",
+       "src/hyperlink/test/test_url.py::TestURL::test_schemeless_path"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 577,
+       "validcount": 465,
+       "foundidx": 465,
+       "time": 2.47
+      }
+     },
+     {
+      "j": 3,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_click_decoded_url",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_nonplussed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_plus",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_equality_and_hashability",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_percent_decode_mixed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_query_manipulation",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_roundtrip",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_userinfo",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_iri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_uri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_parse.py::TestURL::test_parse",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_no_quote_plus_scheme",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_emoji_domain",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna_corners",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip_double_iri",
+       "src/hyperlink/test/test_url.py::TestURL::test_schemeless_path"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 597,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.67
+      }
+     },
+     {
+      "j": 4,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_click_decoded_url",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_nonplussed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_plus",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_equality_and_hashability",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_percent_decode_mixed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_query_manipulation",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_roundtrip",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_userinfo",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_iri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_uri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_parse.py::TestURL::test_parse",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_no_quote_plus_scheme",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_emoji_domain",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna_corners",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip_double_iri",
+       "src/hyperlink/test/test_url.py::TestURL::test_schemeless_path"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 262,
+       "validcount": 219,
+       "foundidx": 219,
+       "time": 0.88
+      }
+     },
+     {
+      "j": 5,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_click_decoded_url",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_nonplussed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_decode_plus",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_equality_and_hashability",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_percent_decode_mixed",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_query_manipulation",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_roundtrip",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_replace_userinfo",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_iri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_roundtrip_uri_parameter_values",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_parse.py::TestURL::test_parse",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_no_quote_plus_scheme",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_emoji_domain",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna_corners",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip_double_iri",
+       "src/hyperlink/test/test_url.py::TestURL::test_schemeless_path"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 630,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 3.0
+      }
+     }
+    ]
+   },
+   "605": {
+    "valid": 40,
+    "kills": 12,
+    "kill_wilson": [
+     0.18074845229746528,
+     0.45430018818144935
+    ],
+    "signature_sessions": 0,
+    "signature_upper_one_sided_95": 0.0721575245055146,
+    "excess_bonferroni": [
+     0.0,
+     -0.11694876832408309,
+     0.11694876832408309
+    ],
+    "label": "no signature in 40 sessions",
+    "suite": [
+     {
+      "j": 1,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_scheme_basic",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyURIAsURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_child",
+       "src/hyperlink/test/test_url.py::TestURL::test_childInitRoot",
+       "src/hyperlink/test/test_url.py::TestURL::test_click",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickCollapse",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickRFC3986",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_from_text",
+       "src/hyperlink/test/test_url.py::TestURL::test_httpWithoutHost",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_init",
+       "src/hyperlink/test/test_url.py::TestURL::test_initDefaults",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_ipv6_with_port",
+       "src/hyperlink/test/test_url.py::TestURL::test_multiChild",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc_slashes",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_portText",
+       "src/hyperlink/test/test_url.py::TestURL::test_queryAdd",
+       "src/hyperlink/test/test_url.py::TestURL::test_querySet",
+       "src/hyperlink/test/test_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip",
+       "src/hyperlink/test/test_url.py::TestURL::test_set_ordering",
+       "src/hyperlink/test/test_url.py::TestURL::test_sibling",
+       "src/hyperlink/test/test_url.py::TestURL::test_str",
+       "src/hyperlink/test/test_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_url.py::TestURL::test_userinfo"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 618,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.71
+      }
+     },
+     {
+      "j": 2,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_scheme_basic",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyURIAsURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_child",
+       "src/hyperlink/test/test_url.py::TestURL::test_childInitRoot",
+       "src/hyperlink/test/test_url.py::TestURL::test_click",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickCollapse",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickRFC3986",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_from_text",
+       "src/hyperlink/test/test_url.py::TestURL::test_httpWithoutHost",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_init",
+       "src/hyperlink/test/test_url.py::TestURL::test_initDefaults",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_ipv6_with_port",
+       "src/hyperlink/test/test_url.py::TestURL::test_multiChild",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc_slashes",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_portText",
+       "src/hyperlink/test/test_url.py::TestURL::test_queryAdd",
+       "src/hyperlink/test/test_url.py::TestURL::test_querySet",
+       "src/hyperlink/test/test_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip",
+       "src/hyperlink/test/test_url.py::TestURL::test_set_ordering",
+       "src/hyperlink/test/test_url.py::TestURL::test_sibling",
+       "src/hyperlink/test/test_url.py::TestURL::test_str",
+       "src/hyperlink/test/test_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_url.py::TestURL::test_userinfo"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 577,
+       "validcount": 465,
+       "foundidx": 465,
+       "time": 2.5
+      }
+     },
+     {
+      "j": 3,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_scheme_basic",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyURIAsURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_child",
+       "src/hyperlink/test/test_url.py::TestURL::test_childInitRoot",
+       "src/hyperlink/test/test_url.py::TestURL::test_click",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickCollapse",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickRFC3986",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_from_text",
+       "src/hyperlink/test/test_url.py::TestURL::test_httpWithoutHost",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_init",
+       "src/hyperlink/test/test_url.py::TestURL::test_initDefaults",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_ipv6_with_port",
+       "src/hyperlink/test/test_url.py::TestURL::test_multiChild",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc_slashes",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_portText",
+       "src/hyperlink/test/test_url.py::TestURL::test_queryAdd",
+       "src/hyperlink/test/test_url.py::TestURL::test_querySet",
+       "src/hyperlink/test/test_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip",
+       "src/hyperlink/test/test_url.py::TestURL::test_set_ordering",
+       "src/hyperlink/test/test_url.py::TestURL::test_sibling",
+       "src/hyperlink/test/test_url.py::TestURL::test_str",
+       "src/hyperlink/test/test_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_url.py::TestURL::test_userinfo"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 597,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 2.6
+      }
+     },
+     {
+      "j": 4,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_scheme_basic",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyURIAsURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_child",
+       "src/hyperlink/test/test_url.py::TestURL::test_childInitRoot",
+       "src/hyperlink/test/test_url.py::TestURL::test_click",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickCollapse",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickRFC3986",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_from_text",
+       "src/hyperlink/test/test_url.py::TestURL::test_httpWithoutHost",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_init",
+       "src/hyperlink/test/test_url.py::TestURL::test_initDefaults",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_ipv6_with_port",
+       "src/hyperlink/test/test_url.py::TestURL::test_multiChild",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc_slashes",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_portText",
+       "src/hyperlink/test/test_url.py::TestURL::test_queryAdd",
+       "src/hyperlink/test/test_url.py::TestURL::test_querySet",
+       "src/hyperlink/test/test_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip",
+       "src/hyperlink/test/test_url.py::TestURL::test_set_ordering",
+       "src/hyperlink/test/test_url.py::TestURL::test_sibling",
+       "src/hyperlink/test/test_url.py::TestURL::test_str",
+       "src/hyperlink/test/test_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_url.py::TestURL::test_userinfo"
+      ],
+      "causes": [
+       "Domain too long",
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 262,
+       "validcount": 219,
+       "foundidx": 219,
+       "time": 1.21
+      }
+     },
+     {
+      "j": 5,
+      "rc": 1,
+      "failed": [
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_durl_basic",
+       "src/hyperlink/test/test_decoded_url.py::TestURL::test_passthroughs",
+       "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+       "src/hyperlink/test/test_scheme_registration.py::TestSchemeRegistration::test_register_scheme_basic",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyIRIAsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_alreadyURIAsURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_asURI",
+       "src/hyperlink/test/test_url.py::TestURL::test_badUTF8AsIRI",
+       "src/hyperlink/test/test_url.py::TestURL::test_child",
+       "src/hyperlink/test/test_url.py::TestURL::test_childInitRoot",
+       "src/hyperlink/test/test_url.py::TestURL::test_click",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickCollapse",
+       "src/hyperlink/test/test_url.py::TestURL::test_clickRFC3986",
+       "src/hyperlink/test/test_url.py::TestURL::test_encoded_userinfo",
+       "src/hyperlink/test/test_url.py::TestURL::test_from_text",
+       "src/hyperlink/test/test_url.py::TestURL::test_httpWithoutHost",
+       "src/hyperlink/test/test_url.py::TestURL::test_idna",
+       "src/hyperlink/test/test_url.py::TestURL::test_init",
+       "src/hyperlink/test/test_url.py::TestURL::test_initDefaults",
+       "src/hyperlink/test/test_url.py::TestURL::test_invalidArguments",
+       "src/hyperlink/test/test_url.py::TestURL::test_ipv6_with_port",
+       "src/hyperlink/test/test_url.py::TestURL::test_multiChild",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc",
+       "src/hyperlink/test/test_url.py::TestURL::test_netloc_slashes",
+       "src/hyperlink/test/test_url.py::TestURL::test_normalize",
+       "src/hyperlink/test/test_url.py::TestURL::test_parseEqualSignInParamValue",
+       "src/hyperlink/test/test_url.py::TestURL::test_portText",
+       "src/hyperlink/test/test_url.py::TestURL::test_queryAdd",
+       "src/hyperlink/test/test_url.py::TestURL::test_querySet",
+       "src/hyperlink/test/test_url.py::TestURL::test_repr",
+       "src/hyperlink/test/test_url.py::TestURL::test_rooted_with_port_but_no_host",
+       "src/hyperlink/test/test_url.py::TestURL::test_roundtrip",
+       "src/hyperlink/test/test_url.py::TestURL::test_set_ordering",
+       "src/hyperlink/test/test_url.py::TestURL::test_sibling",
+       "src/hyperlink/test/test_url.py::TestURL::test_str",
+       "src/hyperlink/test/test_url.py::TestURL::test_twisted_compat",
+       "src/hyperlink/test/test_url.py::TestURL::test_userinfo"
+      ],
+      "causes": [
+       "FailedHealthCheck"
+      ],
+      "idn_stats": {
+       "totalcalls": 630,
+       "validcount": 500,
+       "foundidx": null,
+       "time": 3.55
+      }
+     }
+    ]
+   }
+  },
+  "ids_with_signature": 0,
+  "label": "none of the 4 carries one",
+  "suite_unmutated": [
+   {
+    "j": 1,
+    "rc": 1,
+    "failed": [
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+    ],
+    "causes": [
+     "FailedHealthCheck"
+    ]
+   },
+   {
+    "j": 2,
+    "rc": 1,
+    "failed": [
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn"
+    ],
+    "causes": [
+     "Domain too long",
+     "FailedHealthCheck"
+    ]
+   },
+   {
+    "j": 3,
+    "rc": 1,
+    "failed": [
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+    ],
+    "causes": [
+     "FailedHealthCheck"
+    ]
+   },
+   {
+    "j": 4,
+    "rc": 1,
+    "failed": [
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead",
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn"
+    ],
+    "causes": [
+     "Domain too long",
+     "FailedHealthCheck"
+    ]
+   },
+   {
+    "j": 5,
+    "rc": 1,
+    "failed": [
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+    ],
+    "causes": [
+     "FailedHealthCheck"
+    ]
+   }
+  ]
+ },
+ "E2": {
+  "expected_kills_default": 22.500000000000032,
+  "expected_kills_default_interval": [
+   13.150000000000015,
+   33.59999999999997
+  ],
+  "expected_kills_override": 22.500000000000032,
+  "expected_kills_override_interval": [
+   13.150000000000015,
+   33.59999999999997
+  ],
+  "delta": 0.0,
+  "delta_interval": [
+   0.0,
+   0.0
+  ],
+  "gap_fraction_closed": 0.0,
+  "gap_fraction_interval": [
+   0.0,
+   0.0
+  ],
+  "released_kills": 30,
+  "released_idn_finds": 26,
+  "released_kills_inside_default": true,
+  "released_idn_finds_inside_default": true,
+  "released_idn_finds_inside_override": true,
+  "run12_seeded_nodb_mean_kills": 18.1,
+  "run12_seeded_nodb_interval": [
+   15.7,
+   20.4
+  ],
+  "bootstrap": "resample the 40 seed indices j with replacement, the same draw for both arms and all 75 mutants; B = 10,000, resampling stream 0, percentile interval",
+  "label": "defaults close the gap"
+ },
+ "E3": {
+  "default": {
+   "detected_beyond_unmutated_bonferroni": 0,
+   "mutants_with_any_kill": 75
+  },
+  "override": {
+   "detected_beyond_unmutated_bonferroni": 0,
+   "mutants_with_any_kill": 75
+  },
+  "default_vs_override": {
+   "mutants_with_discordant_pairs": 0,
+   "discordant_session_pairs": 0,
+   "mutants_interval_excludes_zero": 0
+  }
+ },
+ "E4": {
+  "unmutated_default_equal_run12": 40,
+  "unmutated_override_equal_run8": 40,
+  "causes_by_arm": {
+   "default": {
+    "Domain too long": 912
+   },
+   "override": {
+    "Domain too long": 912
+   },
+   "suite": {
+    "FailedHealthCheck": 25,
+    "Domain too long": 9
+   }
+  },
+  "sessions": 6105,
+  "valid": 6105,
+  "timed_out": 0,
+  "errors": 0,
+  "seconds_indexless_default": {
+   "109": [
+    1.656,
+    5.775
+   ],
+   "146": [
+    1.223,
+    4.323
+   ],
+   "508": [
+    1.855,
+    5.265
+   ],
+   "605": [
+    2.012,
+    5.257
+   ]
+  }
+ }
+}

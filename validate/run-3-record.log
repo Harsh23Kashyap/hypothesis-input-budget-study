@@ -1,0 +1,88 @@
+{
+ "primary_result": {
+  "endpoint": "|error(goel_okumoto)| - |error(sbg)| at c = 100, H = 500, percentage points",
+  "point": 6.85,
+  "ci95": [
+   -5.31,
+   9.83
+  ],
+  "B": 2000,
+  "seed": 0,
+  "target_met": false,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.49,
+  "ci95": [
+   -5.33,
+   18.42
+  ],
+  "half_width": 11.88,
+  "target": "|error| <= 3.0",
+  "target_met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": false
+ },
+ "seed_stability_pp": {
+  "max_deviation_from_seed0": {
+   "sbg": 1.28,
+   "d_go": 0.54,
+   "d_mo": 0.24
+  },
+  "max_pairwise_seeds0to4": {
+   "sbg": 1.6,
+   "d_go": 0.54,
+   "d_mo": 0.41
+  }
+ },
+ "versus_run_1": {
+  "primary_point": [
+   6.8488216003046665,
+   6.848821586761944
+  ],
+  "primary_ci95": [
+   [
+    -5.307972460380293,
+    9.829894602321545
+   ],
+   [
+    -5.307972460387068,
+    9.829894417355098
+   ]
+  ],
+  "primary_decision": [
+   "inconclusive",
+   "inconclusive"
+  ],
+  "sbg_error_pp": [
+   6.489812419172947,
+   6.489812419172947
+  ],
+  "sbg_ci95": [
+   [
+    -5.333768805438955,
+    18.424196278118277
+   ],
+   [
+    -5.333768805438955,
+    18.424196278118277
+   ]
+  ],
+  "cutoff_50_goel_okumoto_error_pp": [
+   20.120621598717747,
+   20.143933394317028
+  ],
+  "loto_sbg_error_pp": [
+   {
+    "min": 1.113952074918767,
+    "max": 7.483519920304538,
+    "n_tests": 136
+   },
+   {
+    "min": 1.113952074918767,
+    "max": 7.483519920304538,
+    "n_tests": 147
+   }
+  ]
+ }
+}

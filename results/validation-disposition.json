@@ -1,0 +1,10 @@
+{
+ "superseded": [
+  {
+   "record": "extension-validation.json",
+   "superseded_by": "amendment-1-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "reason": "Goel-Okumoto fit stopped at the a = n bound at cutoff 50 (error 20.121 vs 20.144 at the optimum, tolerance 0.01); leave-one-test-out merged 19 same-named tests into 8 keys"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "reviewer_note": "written by an agent other than the author of AMENDMENT-1.md and validate_amendment1.py",
+ "passed": true,
+ "checks": [
+  {
+   "check": "sweep CSV sha256",
+   "ok": true,
+   "detail": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4"
+  },
+  {
+   "check": "run-3 run-meta.json amendment == 1",
+   "ok": true,
+   "detail": "amendment = 1"
+  },
+  {
+   "check": "full pytest id keys == 147",
+   "ok": true,
+   "detail": "147 keys"
+  },
+  {
+   "check": "last-segment keys == 136",
+   "ok": true,
+   "detail": "136 keys"
+  },
+  {
+   "check": "run-3 key set equals raw full-id key set",
+   "ok": true,
+   "detail": "reported 147, only in reported 0, only in raw 0"
+  }
+ ]
+}

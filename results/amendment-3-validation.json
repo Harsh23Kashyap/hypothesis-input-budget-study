@@ -1,0 +1,493 @@
+{
+ "validator": "validate/validate_amendment3.py",
+ "label": "separately implemented local validation",
+ "amendment": "AMENDMENT-3.md",
+ "independence": "written by the validation stage agent, which did not write src/pbt_a3.py, scripts/run_amendment3.py or scripts/analyze_amendment3.py; own receipt parser, csv reader, mapping derivation and likelihoods",
+ "inputs": {
+  "results/run-7/sessions.jsonl": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71",
+  "results/run-7/analysis.json": "58e6f3432b62a34d68eab272a2f239f680760edc7365ab3ed82ad886f64e7b91",
+  "results/run-7/run-meta.json": "2236b19dc3d6e608bd874341232b3db86519864afa07a16ab03da112efdb6336",
+  "results/run-7/run-end.json": "2ad1d3a3b4e76d2cb72b18fd989664c24a41d166505d5051186323353b42231a",
+  "results/run-7/identity.json": "128242e3e060a77ac9be4a9b5ed592f133b31699428d7aa237766ccaf6b358b3",
+  "cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "results/receipts/run-7/ (count)": 3879
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sweep sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4"
+  },
+  {
+   "name": "analysis input hash equals sessions.jsonl",
+   "ok": true,
+   "detail": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71"
+  },
+  {
+   "name": "freeze.txt sha256 equals run-meta",
+   "ok": true,
+   "detail": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a"
+  },
+  {
+   "name": "seal intact: results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/freeze-amendment-1.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/freeze-amendment-2.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/freeze-amendment-3.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/freeze-amendment-3-analysis.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "session names unique",
+   "ok": true,
+   "detail": "3879 rows"
+  },
+  {
+   "name": "every session has a receipt and every receipt a session",
+   "ok": true,
+   "detail": "3879 receipts"
+  },
+  {
+   "name": "3,460 replicate sessions = 20 runs x (98 + 75) ids",
+   "ok": true,
+   "detail": "3460"
+  },
+  {
+   "name": "40 baselines, 20 per project",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "379 identity sessions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every seed follows the sealed rule and equals the receipt's command",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every receipt runs exactly the project's released PBTs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sessions.jsonl test stats equal the receipts' stdout, parsed independently",
+   "ok": true,
+   "detail": "0 mismatches []"
+  },
+  {
+   "name": "no duplicated statistics block in any receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "found_at = min over the project's PBTs of foundidx + 1",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "run-end counts",
+   "ok": true,
+   "detail": "missing 1, rc {'0': 2196, '1': 1683}"
+  },
+  {
+   "name": "no replicate session is missing a statistics block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hpack replicates use the chosen mapping's mutants",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every mutant receipt records the mutated file's hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity mappings rederived from file mutant counts and the released log order",
+   "ok": true,
+   "detail": "{\"struct_py_mutants\": 6, \"mappings\": 26, \"orders\": 30}"
+  },
+  {
+   "name": "identity scores recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity choice, lead and label recomputed",
+   "ok": true,
+   "detail": "{\"index\": 23, \"agree\": 79, \"n\": 98, \"lead\": 1, \"confirmed\": false}"
+  },
+  {
+   "name": "A1 released late finds (22, 24, 46)",
+   "ok": true,
+   "detail": "{\"hpack\": 22, \"hyperlink\": 24, \"total\": 46}"
+  },
+  {
+   "name": "A1 per-run counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A1 hpack summary exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A1 hyperlink summary exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A1 total summary exact",
+   "ok": true,
+   "detail": "{\"n\": 20, \"mean\": 39.6, \"sd\": 5.941823218330779, \"min\": 28, \"max\": 52, \"median\": 39.5}"
+  },
+  {
+   "name": "A1 released position and label",
+   "ok": true,
+   "detail": "{\"runs_below\": 17, \"runs_equal\": 1, \"runs_above\": 2, \"label\": \"typical\"}"
+  },
+  {
+   "name": "A2 per-id counts exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A2 always, never, some",
+   "ok": true,
+   "detail": "{\"hpack\": {\"always\": 35, \"never\": 10, \"some\": 53}, \"hyperlink\": {\"always\": 2, \"never\": 0, \"some\": 73}}"
+  },
+  {
+   "name": "A3 released foundidx-0 pairs and classes",
+   "ok": true,
+   "detail": "[[\"hpack\", 10384, \"test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding\", 20, \"all\"], [\"hyperlink\", 508, \"src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls\", 20, \"all\"], [\"hyperlink\", 1000, \"src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls\", 20, \"all\"]]"
+  },
+  {
+   "name": "A3 class counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A3 baseline per-test failure counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 released refit within 0.01 points (D 6.85, sBG 6.49)",
+   "ok": true,
+   "detail": "max abs diff 4.29e-06; D 6.8488, sBG 6.4898"
+  },
+  {
+   "name": "A4 per-run refits within 0.01 points",
+   "ok": true,
+   "detail": "max abs diff 5.73e-04 over 120 values"
+  },
+  {
+   "name": "A4 run counts (D > 0, sBG within 3, MO closer)",
+   "ok": true,
+   "detail": "20, 2, 18 of 20"
+  },
+  {
+   "name": "A4 D median, min, max within 0.01",
+   "ok": true,
+   "detail": "median 6.8597, min 6.4880, max 7.3034"
+  },
+  {
+   "name": "A4 sbg_error_pp median, min, max within 0.01",
+   "ok": true,
+   "detail": "median 4.8665, min 1.0446, max 8.8758"
+  },
+  {
+   "name": "A4 D_musa_okumoto median, min, max within 0.01",
+   "ok": true,
+   "detail": "median -3.2599, min -3.3516, max 1.1676"
+  },
+  {
+   "name": "A4 labels",
+   "ok": true,
+   "detail": "{\"sign_of_D\": \"stable across runs\", \"sbg_3_point_target\": \"not met across runs\"}"
+  },
+  {
+   "name": "identity D = share_GO - share_sBG holds in every run (both errors positive)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the test stats of a found and a surviving replicate session",
+   "rejected": true,
+   "failed_checks": [
+    "sessions.jsonl test stats equal the receipts' stdout, parsed independently"
+   ]
+  },
+  {
+   "name": "reorder: swap the per-run late-find counts of runs 1 and 4",
+   "rejected": true,
+   "failed_checks": [
+    "A1 per-run counts exact"
+   ]
+  },
+  {
+   "name": "score change: one foundidx moved by 150 inputs in sessions.jsonl",
+   "rejected": true,
+   "failed_checks": [
+    "sessions.jsonl test stats equal the receipts' stdout, parsed independently"
+   ]
+  },
+  {
+   "name": "score change: one find removed from a parsed receipt",
+   "rejected": true,
+   "failed_checks": [
+    "sessions.jsonl test stats equal the receipts' stdout, parsed independently",
+    "found_at = min over the project's PBTs of foundidx + 1"
+   ]
+  },
+  {
+   "name": "score change: one run's D moved by 0.05 points",
+   "rejected": true,
+   "failed_checks": [
+    "A4 per-run refits within 0.01 points"
+   ]
+  },
+  {
+   "name": "score change: total late-find SD moved by 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "A1 total summary exact"
+   ]
+  },
+  {
+   "name": "membership: one replicate session dropped",
+   "rejected": true,
+   "failed_checks": [
+    "every session has a receipt and every receipt a session",
+    "3,460 replicate sessions = 20 runs x (98 + 75) ids",
+    "run-end counts"
+   ]
+  },
+  {
+   "name": "membership: one replicate session duplicated",
+   "rejected": true,
+   "failed_checks": [
+    "session names unique",
+    "3,460 replicate sessions = 20 runs x (98 + 75) ids",
+    "run-end counts"
+   ]
+  },
+  {
+   "name": "membership: an hpack replicate pointed at another candidate mutant",
+   "rejected": true,
+   "failed_checks": [
+    "hpack replicates use the chosen mapping's mutants"
+   ]
+  },
+  {
+   "name": "membership: one identity score raised by one id",
+   "rejected": true,
+   "failed_checks": [
+    "identity scores recomputed exactly"
+   ]
+  },
+  {
+   "name": "label flip: released 46 called atypical",
+   "rejected": true,
+   "failed_checks": [
+    "A1 released position and label"
+   ]
+  },
+  {
+   "name": "label flip: hpack identity called confirmed",
+   "rejected": true,
+   "failed_checks": [
+    "identity choice, lead and label recomputed"
+   ]
+  },
+  {
+   "name": "label flip: sBG 3-point target called met",
+   "rejected": true,
+   "failed_checks": [
+    "A4 labels"
+   ]
+  },
+  {
+   "name": "label flip: one foundidx-0 pair moved to some",
+   "rejected": true,
+   "failed_checks": [
+    "A3 released foundidx-0 pairs and classes"
+   ]
+  },
+  {
+   "name": "hash: sessions.jsonl hash changed",
+   "rejected": true,
+   "failed_checks": [
+    "analysis input hash equals sessions.jsonl"
+   ]
+  },
+  {
+   "name": "hash: sweep hash changed in the analysis",
+   "rejected": true,
+   "failed_checks": [
+    "sweep sha256 equals PROTOCOL.md"
+   ]
+  },
+  {
+   "name": "seed: one replicate seed changed",
+   "rejected": true,
+   "failed_checks": [
+    "every seed follows the sealed rule and equals the receipt's command"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "released_refit_D": 6.848825879888244,
+   "D_per_run_median": 6.859729955951238,
+   "D_per_run_min": 6.488012114319696,
+   "D_per_run_max": 7.3033595965244835
+  },
+  "A1_total_late": {
+   "n": 20,
+   "mean": 39.6,
+   "sd": 5.941823218330779,
+   "min": 28,
+   "max": 52,
+   "median": 39.5
+  },
+  "A1_late": {
+   "hpack": {
+    "n": 20,
+    "mean": 22.35,
+    "sd": 3.9506828190633203,
+    "min": 15,
+    "max": 32,
+    "median": 21.5
+   },
+   "hyperlink": {
+    "n": 20,
+    "mean": 17.25,
+    "sd": 4.4941482419978795,
+    "min": 8,
+    "max": 25,
+    "median": 18.0
+   }
+  },
+  "A1_released_position": {
+   "runs_below": 17,
+   "runs_equal": 1,
+   "runs_above": 2,
+   "label": "typical"
+  },
+  "A2_counts": {
+   "hpack": {
+    "always": 35,
+    "never": 10,
+    "some": 53
+   },
+   "hyperlink": {
+    "always": 2,
+    "never": 0,
+    "some": 73
+   }
+  },
+  "A3": [
+   {
+    "project": "hpack",
+    "mutation": 10384,
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "found_at_first_input": 20,
+    "class": "all"
+   },
+   {
+    "project": "hyperlink",
+    "mutation": 508,
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "found_at_first_input": 20,
+    "class": "all"
+   },
+   {
+    "project": "hyperlink",
+    "mutation": 1000,
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "found_at_first_input": 20,
+    "class": "all"
+   }
+  ],
+  "identity": {
+   "index": 23,
+   "agree": 79,
+   "n": 98,
+   "lead": 1,
+   "confirmed": false
+  },
+  "identity_derivation": {
+   "struct_py_mutants": 6,
+   "mappings": 26,
+   "orders": 30
+  },
+  "A4_released_refit": {
+   "observed_additions": 46,
+   "observed_share": 0.8635014836795252,
+   "D": 6.848825879888244,
+   "D_musa_okumoto": -3.2815946861477707,
+   "sbg_error_pp": 6.48980814197615,
+   "goel_okumoto_error_pp": 13.338634021864394,
+   "musa_okumoto_error_pp": 3.2082134558283792,
+   "none_error_pp": 13.649851632047483,
+   "sbg_predicted_additions": 22.44262851833555,
+   "goel_okumoto_predicted_additions": 0.9084705660175529,
+   "musa_okumoto_predicted_additions": 33.92778348557203,
+   "none_predicted_additions": 0.0
+  },
+  "A4_runs": {
+   "D_positive": 20,
+   "sbg_within_3": 2,
+   "mo_closer_than_sbg": 18,
+   "sbg_error_median": 4.866499379635197,
+   "musa_okumoto_error_median": 1.5595656071645425,
+   "goel_okumoto_error_median": 11.647904110897983
+  }
+ },
+ "sensitivity": {
+  "hyperlink_pairs_outside_release": [
+   [
+    109,
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii"
+   ],
+   [
+    109,
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead"
+   ]
+  ],
+  "A4_all_1050_hyperlink_pairs": {
+   "max_abs_diff_vs_released_pairs_pp": 0.0,
+   "runs_D_positive": 20,
+   "runs_sbg_within_3": 2,
+   "D_median": 6.859729955951238,
+   "sbg_error_median": 4.866499379635197
+  },
+  "note": "A4 in this validator replaces the released pairs only, as the sealed analysis does; the second block refits with all 1,050 hyperlink pairs per run, which AMENDMENT-3 keeps for mutation-level use."
+ }
+}

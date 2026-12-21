@@ -1,0 +1,293 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-10.md",
+ "run": "run-13",
+ "command": "cd <workspace>/toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment10.py --run run-13 --workers 6",
+ "analysis_command": "<workspace>/projects/study-297/environment/.venv/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment10.py run-13",
+ "started": "2026-12-12T04:20:41+0530",
+ "finished": "2026-12-12T05:28:04+0530",
+ "exit_code": 0,
+ "exit_code_note": "exit status of the prt heavy call, written by the launching shell to private/scratch/a10/run-13.exit",
+ "analysis_started": "2026-12-12T05:28:28+0530",
+ "analysis_finished": "2026-12-12T05:28:32+0530",
+ "analysis_exit_code": 0,
+ "outputs": [
+  "results/run-13/run-meta.json",
+  "results/run-13/sessions.jsonl",
+  "results/run-13/progress.jsonl",
+  "results/run-13/run-end.json",
+  "results/run-13/analysis.json",
+  "results/run-13-a11/analysis.json"
+ ],
+ "receipts": 6107,
+ "receipt_files": [
+  "results/receipts/run-13/ (6105 session receipts)",
+  "results/receipts/run-13-analysis.json.gz",
+  "results/receipts/run-13-a11-analysis.json.gz"
+ ],
+ "run_end": {
+  "finished": "2026-12-12T05:28:04+0530",
+  "sessions": 6105,
+  "errors": 0,
+  "timed_out": 0,
+  "missing_stats": {
+   "default": 0,
+   "override": 0
+  },
+  "rc_counts": {
+   "suite:1": 25,
+   "default:0": 2128,
+   "default:1": 912,
+   "override:0": 2128,
+   "override:1": 912
+  }
+ },
+ "versions": {
+  "idna": "2.10",
+  "hypothesis": "6.123.4",
+  "python": "3.12.13"
+ },
+ "primary_result": {
+  "E0": {
+   "csv_mutants_with_mixed_status": 0,
+   "crosswalk_raw_to_csv_per_mutant": {
+    "bad_survived -> Survived": 2433,
+    "ok_killed -> Killed": 736,
+    "ok_suspicious -> Killed": 50
+   },
+   "raw_mutants_absent_from_csv": {
+    "bad_survived": 176,
+    "bad_timeout": 86,
+    "ok_killed": 10
+   },
+   "timeouts_in_csv": 0,
+   "timeout_label": "timed-out mutants are absent from the released CSV",
+   "hyperlink": {
+    "mutants": 75,
+    "killed": 30,
+    "idn_finds": 26,
+    "killed_without_idn_find": [
+     109,
+     146,
+     508,
+     605
+    ],
+    "raw_status_counts": {
+     "bad_survived": 45,
+     "ok_suspicious": 26,
+     "ok_killed": 4
+    }
+   }
+  },
+  "E1": {
+   "ids_with_signature": 0,
+   "label": "none of the 4 carries one",
+   "per_id": {
+    "109": {
+     "valid": 40,
+     "kills": 12,
+     "kill_wilson": [
+      0.18074845229746528,
+      0.45430018818144935
+     ],
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146,
+     "excess_bonferroni": [
+      0.0,
+      -0.31993194506765676,
+      0.31993194506765676
+     ],
+     "label": "no signature in 40 sessions"
+    },
+    "146": {
+     "valid": 40,
+     "kills": 12,
+     "kill_wilson": [
+      0.18074845229746528,
+      0.45430018818144935
+     ],
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146,
+     "excess_bonferroni": [
+      0.0,
+      -0.11694876832408309,
+      0.11694876832408309
+     ],
+     "label": "no signature in 40 sessions"
+    },
+    "508": {
+     "valid": 40,
+     "kills": 12,
+     "kill_wilson": [
+      0.18074845229746528,
+      0.45430018818144935
+     ],
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146,
+     "excess_bonferroni": [
+      0.0,
+      -0.11694876832408309,
+      0.11694876832408309
+     ],
+     "label": "no signature in 40 sessions"
+    },
+    "605": {
+     "valid": 40,
+     "kills": 12,
+     "kill_wilson": [
+      0.18074845229746528,
+      0.45430018818144935
+     ],
+     "signature_sessions": 0,
+     "signature_upper_one_sided_95": 0.0721575245055146,
+     "excess_bonferroni": [
+      0.0,
+      -0.11694876832408309,
+      0.11694876832408309
+     ],
+     "label": "no signature in 40 sessions"
+    }
+   }
+  },
+  "E2": {
+   "expected_kills_default": 22.500000000000032,
+   "expected_kills_default_interval": [
+    13.150000000000015,
+    33.59999999999997
+   ],
+   "expected_kills_override": 22.500000000000032,
+   "expected_kills_override_interval": [
+    13.150000000000015,
+    33.59999999999997
+   ],
+   "delta": 0.0,
+   "delta_interval": [
+    0.0,
+    0.0
+   ],
+   "gap_fraction_closed": 0.0,
+   "gap_fraction_interval": [
+    0.0,
+    0.0
+   ],
+   "released_kills": 30,
+   "released_idn_finds": 26,
+   "released_kills_inside_default": true,
+   "released_idn_finds_inside_default": true,
+   "released_idn_finds_inside_override": true,
+   "run12_seeded_nodb_mean_kills": 18.1,
+   "run12_seeded_nodb_interval": [
+    15.7,
+    20.4
+   ],
+   "label": "defaults close the gap"
+  },
+  "E3": {
+   "default": {
+    "detected_beyond_unmutated_bonferroni": 0,
+    "mutants_with_any_kill": 75
+   },
+   "override": {
+    "detected_beyond_unmutated_bonferroni": 0,
+    "mutants_with_any_kill": 75
+   },
+   "default_vs_override": {
+    "mutants_with_discordant_pairs": 0,
+    "discordant_session_pairs": 0,
+    "mutants_interval_excludes_zero": 0
+   }
+  },
+  "E4": {
+   "unmutated_default_equal_run12": 40,
+   "unmutated_override_equal_run8": 40,
+   "timed_out": 0,
+   "errors": 0
+  },
+  "AMENDMENT-11_correction": {
+   "amendment": 11,
+   "run": "run-13",
+   "E2_corrected": {
+    "sealed_label": "defaults close the gap",
+    "label": "defaults do not close the gap",
+    "delta": 0.0,
+    "delta_interval": [
+     0.0,
+     0.0
+    ],
+    "released_kills_inside_override_interval": true
+   },
+   "identity": {
+    "default": {
+     "mutants_all_identical": 74,
+     "mutants": 75,
+     "sessions_identical": 2960,
+     "sessions": 3000,
+     "mutants_not_all_identical": {
+      "109": [
+       0,
+       40
+      ]
+     }
+    },
+    "override": {
+     "mutants_all_identical": 74,
+     "mutants": 75,
+     "sessions_identical": 2960,
+     "sessions": 3000,
+     "mutants_not_all_identical": {
+      "109": [
+       0,
+       40
+      ]
+     }
+    },
+    "default_vs_override_identical": [
+     3040,
+     3040
+    ]
+   },
+   "independent_seed_reference": {
+    "source": "run-12 default arm, unmutated hyperlink under the fork's defaults",
+    "failures": 97,
+    "sessions": 400,
+    "p": 0.2425,
+    "p_wilson": [
+     0.2030764095091307,
+     0.286822422073032
+    ],
+    "expected_kills": 18.1875,
+    "expected_kills_wilson": [
+     15.230730713184801,
+     21.5116816554774
+    ],
+    "binomial_central_95_at_p": [
+     11,
+     26
+    ],
+    "tail_at_least_26_at_p": 0.027665250156844796,
+    "tail_at_least_26_at_wilson_upper": 0.15430163907831357,
+    "tail_at_least_30_at_p": 0.0018358522643728307,
+    "tail_at_least_30_at_wilson_upper": 0.0231008656996661,
+    "released_idn_finds_inside_central": true,
+    "released_kills_inside_central": false
+   }
+  }
+ },
+ "evidence_label": "actual local execution: test_hostnames_idn on the 75 hyperlink mutants under the fork's defaults and the study's overrides, same-seed paired with unmutated hyperlink, plus a whole-suite arm, amendment 10 (analysis correction amendment 11)",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json",
+  "results/freeze-amendment-2.json",
+  "results/freeze-amendment-3.json",
+  "results/freeze-amendment-3-analysis.json",
+  "results/freeze-amendment-4.json",
+  "results/freeze-amendment-5.json",
+  "results/freeze-amendment-6.json",
+  "results/freeze-amendment-7.json",
+  "results/freeze-amendment-8.json",
+  "results/freeze-amendment-9.json",
+  "results/freeze-amendment-10.json",
+  "results/freeze-amendment-11.json"
+ ]
+}

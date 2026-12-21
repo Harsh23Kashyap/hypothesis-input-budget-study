@@ -1,0 +1,27 @@
+{
+  "scope": "Mobile navigation presentation only; original working scientific files unchanged",
+  "changes": [
+    "Covered main/footer inert and background scroll locked while menu open",
+    "Escape and section selection restore content",
+    "Desktop resize closes menu and restores visible focus",
+    "Named mobile navigation landmark"
+  ],
+  "files": [
+    {
+      "path": "website/src/main.ts",
+      "previous_candidate_sha256": "7d55bccebd6bd3220205b975c807fb3dd7171d0eae9c7369cdc2544dd6f39cac",
+      "current_candidate_sha256": "e9d6bf5f68e57281767b78189d2749951e02122cb28c9a7c6a41e1d91efb2d1e"
+    },
+    {
+      "path": "website/src/style.css",
+      "previous_candidate_sha256": "1aaedcb068b833c8bb8c3a0703f1085054dc3d8d2d06487198492ded453a893f",
+      "current_candidate_sha256": "fab29e9124c930819f13ed8e27015f4e8dddd93b3967adeb4a77074d4f0dda0b"
+    },
+    {
+      "path": "website/index.html",
+      "previous_candidate_sha256": "bd91524f6ebed105ffabaa47528a7de0c9ee553cd3d7c7f3b475569948405769",
+      "current_candidate_sha256": "ec7b92be5863db7e3ad5ed3388d2c19eabce44b07e72b34460c18415a020fe00"
+    }
+  ],
+  "regression_checks_passed": 9
+}

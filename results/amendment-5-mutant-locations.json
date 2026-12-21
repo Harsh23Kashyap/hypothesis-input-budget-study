@@ -1,0 +1,685 @@
+{
+ "label": "authored diagnostic: mutant locations from the AMENDMENT-3 hyperlink mapping",
+ "tree": {
+  "commit": "ec7d17268809f89f044e04d71225d6a6e4df264d",
+  "sha256": "2025842a04feb3c6e87b55e6a17b84e54dd0ae4ed21c306568eb9dcf5a3630d5"
+ },
+ "n": 75,
+ "mutants": [
+  {
+   "mutation": 10,
+   "file": "src/hyperlink/_socket.py",
+   "local": 9,
+   "line": 15,
+   "function": "SockAddr",
+   "before": "            _fields_ = [\n                (\"sa_family\", ctypes.c_short),\n                (\"__pad1\", ctypes.c_ushort),\n                (\"ipv4_addr\", ctypes.c_byte * 4),\n                (\"ipv6_addr\", cty",
+   "after": "            _fields_ = None"
+  },
+  {
+   "mutation": 18,
+   "file": "src/hyperlink/_socket.py",
+   "local": 17,
+   "line": 35,
+   "function": "inet_pton",
+   "before": "                    socket.AF_INET: (\"ipv4_addr\", 4),",
+   "after": "                    socket.AF_INET: (\"XXipv4_addrXX\", 4),"
+  },
+  {
+   "mutation": 22,
+   "file": "src/hyperlink/_socket.py",
+   "local": 21,
+   "line": 34,
+   "function": "inet_pton",
+   "before": "                attribute, size = {\n                    socket.AF_INET: (\"ipv4_addr\", 4),\n                    socket.AF_INET6: (\"ipv6_addr\", 16),\n                }[address_family]",
+   "after": "                attribute, size = None"
+  },
+  {
+   "mutation": 109,
+   "file": "src/hyperlink/hypothesis.py",
+   "local": 83,
+   "line": 236,
+   "function": "hostnames",
+   "before": "                    min_size=1,",
+   "after": "                    min_size=2,"
+  },
+  {
+   "mutation": 117,
+   "file": "src/hyperlink/hypothesis.py",
+   "local": 91,
+   "line": 245,
+   "function": "hostnames",
+   "before": "            labels = labels[:-1]",
+   "after": "            labels = labels[:-2]"
+  },
+  {
+   "mutation": 146,
+   "file": "src/hyperlink/_url.py",
+   "local": 2,
+   "line": 60,
+   "function": "<module>",
+   "before": "PY2 = sys.version_info[0] == 2",
+   "after": "PY2 = sys.version_info[0] != 2"
+  },
+  {
+   "mutation": 151,
+   "file": "src/hyperlink/_url.py",
+   "local": 7,
+   "line": 66,
+   "function": "<module>",
+   "before": "QueryPairs = Tuple[Tuple[Text, Optional[Text]], ...]  # internal representation",
+   "after": "QueryPairs = None  # internal representation"
+  },
+  {
+   "mutation": 234,
+   "file": "src/hyperlink/_url.py",
+   "local": 90,
+   "line": 200,
+   "function": "_make_decode_map",
+   "before": "    if not allow_percent:",
+   "after": "    if  allow_percent:"
+  },
+  {
+   "mutation": 258,
+   "file": "src/hyperlink/_url.py",
+   "local": 114,
+   "line": 232,
+   "function": "<module>",
+   "before": "_QUERY_VALUE_QUOTE_MAP = _make_quote_map(_QUERY_VALUE_SAFE)",
+   "after": "_QUERY_VALUE_QUOTE_MAP = None"
+  },
+  {
+   "mutation": 272,
+   "file": "src/hyperlink/_url.py",
+   "local": 128,
+   "line": 256,
+   "function": "_encode_reserved",
+   "before": "        bytestr = normalize(\"NFC\", text).encode(\"utf8\")",
+   "after": "        bytestr = normalize(\"XXNFCXX\", text).encode(\"utf8\")"
+  },
+  {
+   "mutation": 299,
+   "file": "src/hyperlink/_url.py",
+   "local": 155,
+   "line": 326,
+   "function": "_encode_path_parts",
+   "before": "        text_parts = (u\"\",) + tuple(text_parts)",
+   "after": "        text_parts = (u\"\",) - tuple(text_parts)"
+  },
+  {
+   "mutation": 305,
+   "file": "src/hyperlink/_url.py",
+   "local": 161,
+   "line": 340,
+   "function": "_encode_path_parts",
+   "before": "                for part in text_parts[1:]",
+   "after": "                for part in text_parts[2:]"
+  },
+  {
+   "mutation": 307,
+   "file": "src/hyperlink/_url.py",
+   "local": 163,
+   "line": 352,
+   "function": "_encode_query_key",
+   "before": "        bytestr = normalize(\"NFC\", text).encode(\"utf8\")",
+   "after": "        bytestr = normalize(\"XXNFCXX\", text).encode(\"utf8\")"
+  },
+  {
+   "mutation": 308,
+   "file": "src/hyperlink/_url.py",
+   "local": 164,
+   "line": 352,
+   "function": "_encode_query_key",
+   "before": "        bytestr = normalize(\"NFC\", text).encode(\"utf8\")",
+   "after": "        bytestr = normalize(\"NFC\", text).encode(\"XXutf8XX\")"
+  },
+  {
+   "mutation": 324,
+   "file": "src/hyperlink/_url.py",
+   "local": 180,
+   "line": 382,
+   "function": "_encode_fragment_part",
+   "before": "        return u\"\".join([_FRAGMENT_QUOTE_MAP[b] for b in bytestr])",
+   "after": "        return u\"XXXX\".join([_FRAGMENT_QUOTE_MAP[b] for b in bytestr])"
+  },
+  {
+   "mutation": 330,
+   "file": "src/hyperlink/_url.py",
+   "local": 186,
+   "line": 394,
+   "function": "_encode_userinfo_part",
+   "before": "        bytestr = normalize(\"NFC\", text).encode(\"utf8\")",
+   "after": "        bytestr = None"
+  },
+  {
+   "mutation": 332,
+   "file": "src/hyperlink/_url.py",
+   "local": 188,
+   "line": 396,
+   "function": "_encode_userinfo_part",
+   "before": "    return u\"\".join(",
+   "after": "    return u\"XXXX\".join("
+  },
+  {
+   "mutation": 335,
+   "file": "src/hyperlink/_url.py",
+   "local": 191,
+   "line": 409,
+   "function": "<module>",
+   "before": "    \"acap\": 674,",
+   "after": "    \"acap\": 675,"
+  },
+  {
+   "mutation": 368,
+   "file": "src/hyperlink/_url.py",
+   "local": 224,
+   "line": 426,
+   "function": "<module>",
+   "before": "    \"mms\": 1755,",
+   "after": "    \"mms\": 1756,"
+  },
+  {
+   "mutation": 375,
+   "file": "src/hyperlink/_url.py",
+   "local": 231,
+   "line": 430,
+   "function": "<module>",
+   "before": "    \"nfs\": 111,",
+   "after": "    \"nfs\": 112,"
+  },
+  {
+   "mutation": 388,
+   "file": "src/hyperlink/_url.py",
+   "local": 244,
+   "line": 437,
+   "function": "<module>",
+   "before": "    \"rtsp\": 554,",
+   "after": "    \"XXrtspXX\": 554,"
+  },
+  {
+   "mutation": 400,
+   "file": "src/hyperlink/_url.py",
+   "local": 256,
+   "line": 443,
+   "function": "<module>",
+   "before": "    \"ssh\": 22,",
+   "after": "    \"XXsshXX\": 22,"
+  },
+  {
+   "mutation": 401,
+   "file": "src/hyperlink/_url.py",
+   "local": 257,
+   "line": 443,
+   "function": "<module>",
+   "before": "    \"ssh\": 22,",
+   "after": "    \"ssh\": 23,"
+  },
+  {
+   "mutation": 415,
+   "file": "src/hyperlink/_url.py",
+   "local": 271,
+   "line": 451,
+   "function": "<module>",
+   "before": "    \"wss\": 443,",
+   "after": "    \"XXwssXX\": 443,"
+  },
+  {
+   "mutation": 422,
+   "file": "src/hyperlink/_url.py",
+   "local": 278,
+   "line": 461,
+   "function": "<module>",
+   "before": "        \"blob\",",
+   "after": "        \"XXblobXX\","
+  },
+  {
+   "mutation": 425,
+   "file": "src/hyperlink/_url.py",
+   "local": 281,
+   "line": 464,
+   "function": "<module>",
+   "before": "        \"magnet\",",
+   "after": "        \"XXmagnetXX\","
+  },
+  {
+   "mutation": 435,
+   "file": "src/hyperlink/_url.py",
+   "local": 291,
+   "line": 479,
+   "function": "register_scheme",
+   "before": "    text, uses_netloc=True, default_port=None, query_plus_is_space=True",
+   "after": "    text, uses_netloc=True, default_port=None, query_plus_is_space=False"
+  },
+  {
+   "mutation": 448,
+   "file": "src/hyperlink/_url.py",
+   "local": 304,
+   "line": 518,
+   "function": "register_scheme",
+   "before": "                \" non-netloc scheme: %r\" % default_port",
+   "after": "                \"XX non-netloc scheme: %rXX\" % default_port"
+  },
+  {
+   "mutation": 459,
+   "file": "src/hyperlink/_url.py",
+   "local": 315,
+   "line": 556,
+   "function": "scheme_uses_netloc",
+   "before": "        return False",
+   "after": "        return True"
+  },
+  {
+   "mutation": 460,
+   "file": "src/hyperlink/_url.py",
+   "local": 316,
+   "line": 557,
+   "function": "scheme_uses_netloc",
+   "before": "    if scheme.split(\"+\")[-1] in SCHEME_PORT_MAP:",
+   "after": "    if scheme.split(\"XX+XX\")[-1] in SCHEME_PORT_MAP:"
+  },
+  {
+   "mutation": 471,
+   "file": "src/hyperlink/_url.py",
+   "local": 327,
+   "line": 589,
+   "function": "_typecheck",
+   "before": "            % (\" or \".join([t.__name__ for t in types]), name, value)",
+   "after": "            % (\"XX or XX\".join([t.__name__ for t in types]), name, value)"
+  },
+  {
+   "mutation": 496,
+   "file": "src/hyperlink/_url.py",
+   "local": 352,
+   "line": 664,
+   "function": "_decode_query_key",
+   "before": "def _decode_query_key(text, normalize_case=False, encode_stray_percents=False):",
+   "after": "def _decode_query_key(text, normalize_case=True, encode_stray_percents=False):"
+  },
+  {
+   "mutation": 504,
+   "file": "src/hyperlink/_url.py",
+   "local": 360,
+   "line": 702,
+   "function": "_percent_decode",
+   "before": "    raise_subencoding_exc=False,  # type: bool",
+   "after": "    raise_subencoding_exc=True,  # type: bool"
+  },
+  {
+   "mutation": 507,
+   "file": "src/hyperlink/_url.py",
+   "local": 363,
+   "line": 740,
+   "function": "_percent_decode",
+   "before": "    bits = quoted_bytes.split(b\"%\")",
+   "after": "    bits = quoted_bytes.split(b\"XX%XX\")"
+  },
+  {
+   "mutation": 508,
+   "file": "src/hyperlink/_url.py",
+   "local": 364,
+   "line": 740,
+   "function": "_percent_decode",
+   "before": "    bits = quoted_bytes.split(b\"%\")",
+   "after": "    bits = None"
+  },
+  {
+   "mutation": 526,
+   "file": "src/hyperlink/_url.py",
+   "local": 382,
+   "line": 764,
+   "function": "_percent_decode",
+   "before": "                append(rest)",
+   "after": "                append(None)"
+  },
+  {
+   "mutation": 544,
+   "file": "src/hyperlink/_url.py",
+   "local": 400,
+   "line": 867,
+   "function": "_resolve_dot_segments",
+   "before": "    if list(path[-1:]) in ([u\".\"], [u\"..\"]):",
+   "after": "    if list(path[-2:]) in ([u\".\"], [u\"..\"]):"
+  },
+  {
+   "mutation": 548,
+   "file": "src/hyperlink/_url.py",
+   "local": 404,
+   "line": 868,
+   "function": "_resolve_dot_segments",
+   "before": "        segs.append(u\"\")",
+   "after": "        segs.append(u\"XXXX\")"
+  },
+  {
+   "mutation": 597,
+   "file": "src/hyperlink/_url.py",
+   "local": 453,
+   "line": 1031,
+   "function": "URL.__init__",
+   "before": "                _textcheck(\"query parameter name\", k, \"&=#\"),",
+   "after": "                _textcheck(\"query parameter name\", k, \"XX&=#XX\"),"
+  },
+  {
+   "mutation": 605,
+   "file": "src/hyperlink/_url.py",
+   "local": 461,
+   "line": 1037,
+   "function": "URL.__init__",
+   "before": "        self._port = _typecheck(\"port\", port, int, NoneType)",
+   "after": "        self._port = None"
+  },
+  {
+   "mutation": 612,
+   "file": "src/hyperlink/_url.py",
+   "local": 468,
+   "line": 1042,
+   "function": "URL.__init__",
+   "before": "            uses_netloc = scheme_uses_netloc(self._scheme, uses_netloc)",
+   "after": "            uses_netloc = None"
+  },
+  {
+   "mutation": 618,
+   "file": "src/hyperlink/_url.py",
+   "local": 474,
+   "line": 1046,
+   "function": "URL.__init__",
+   "before": "        will_have_authority = self._host or (\n            self._port and self._port != SCHEME_PORT_MAP.get(scheme)\n        )",
+   "after": "        will_have_authority = None"
+  },
+  {
+   "mutation": 625,
+   "file": "src/hyperlink/_url.py",
+   "local": 481,
+   "line": 1055,
+   "function": "URL.__init__",
+   "before": "        if (not self._rooted) and self.path[:1] == (u\"\",):",
+   "after": "        if (not self._rooted) and self.path[:1] != (u\"\",):"
+  },
+  {
+   "mutation": 639,
+   "file": "src/hyperlink/_url.py",
+   "local": 495,
+   "line": 1072,
+   "function": "URL",
+   "before": "    @property",
+   "after": ""
+  },
+  {
+   "mutation": 700,
+   "file": "src/hyperlink/_url.py",
+   "local": 556,
+   "line": 1341,
+   "function": "URL.replace",
+   "before": "        if scheme is not _UNSET and scheme != self.scheme:",
+   "after": "        if scheme is  _UNSET and scheme != self.scheme:"
+  },
+  {
+   "mutation": 718,
+   "file": "src/hyperlink/_url.py",
+   "local": 574,
+   "line": 1397,
+   "function": "URL.from_text",
+   "before": "                \"invalid authority %r in url: %r\" % (au_text, text)",
+   "after": "                \"invalid authority %r in url: %r\" / (au_text, text)"
+  },
+  {
+   "mutation": 722,
+   "file": "src/hyperlink/_url.py",
+   "local": 578,
+   "line": 1402,
+   "function": "URL.from_text",
+   "before": "                \"invalid host %r in url: %r\" % (au_gs[\"bad_host\"], text)",
+   "after": "                \"invalid host %r in url: %r\" / (au_gs[\"bad_host\"], text)"
+  },
+  {
+   "mutation": 780,
+   "file": "src/hyperlink/_url.py",
+   "local": 636,
+   "line": 1462,
+   "function": "URL.normalize",
+   "before": "        percents=True,",
+   "after": "        percents=False,"
+  },
+  {
+   "mutation": 799,
+   "file": "src/hyperlink/_url.py",
+   "local": 655,
+   "line": 1529,
+   "function": "URL.normalize",
+   "before": "                [_dec_unres(p) for p in self.userinfo.split(\":\", 1)]",
+   "after": "                [_dec_unres(p) for p in self.userinfo.split(\":\", 2)]"
+  },
+  {
+   "mutation": 818,
+   "file": "src/hyperlink/_url.py",
+   "local": 674,
+   "line": 1581,
+   "function": "URL.sibling",
+   "before": "        new_path = tuple(self.path)[:-1] + (_encode_path_part(segment),)",
+   "after": "        new_path = tuple(self.path)[:-2] + (_encode_path_part(segment),)"
+  },
+  {
+   "mutation": 834,
+   "file": "src/hyperlink/_url.py",
+   "local": 690,
+   "line": 1634,
+   "function": "URL.click",
+   "before": "                path = tuple(self.path)[:-1] + tuple(clicked.path)",
+   "after": "                path = tuple(self.path)[:-1] - tuple(clicked.path)"
+  },
+  {
+   "mutation": 839,
+   "file": "src/hyperlink/_url.py",
+   "local": 695,
+   "line": 1640,
+   "function": "URL.click",
+   "before": "            scheme=clicked.scheme or self.scheme,",
+   "after": "            scheme=clicked.scheme and self.scheme,"
+  },
+  {
+   "mutation": 845,
+   "file": "src/hyperlink/_url.py",
+   "local": 701,
+   "line": 1664,
+   "function": "URL.to_uri",
+   "before": "        new_userinfo = u\":\".join(\n            [_encode_userinfo_part(p) for p in self.userinfo.split(\":\", 1)]\n        )",
+   "after": "        new_userinfo = None"
+  },
+  {
+   "mutation": 872,
+   "file": "src/hyperlink/_url.py",
+   "local": 728,
+   "line": 1779,
+   "function": "URL.to_text",
+   "before": "                    u\"=\".join(",
+   "after": "                    u\"XX=XX\".join("
+  },
+  {
+   "mutation": 889,
+   "file": "src/hyperlink/_url.py",
+   "local": 745,
+   "line": 1801,
+   "function": "URL.to_text",
+   "before": "            if scheme and authority and path[:1] != \"/\":",
+   "after": "            if scheme and authority and path[:2] != \"/\":"
+  },
+  {
+   "mutation": 897,
+   "file": "src/hyperlink/_url.py",
+   "local": 753,
+   "line": 1808,
+   "function": "URL.to_text",
+   "before": "            _add(\"#\")",
+   "after": "            _add(\"XX#XX\")"
+  },
+  {
+   "mutation": 898,
+   "file": "src/hyperlink/_url.py",
+   "local": 754,
+   "line": 1809,
+   "function": "URL.to_text",
+   "before": "            _add(fragment)",
+   "after": "            _add(None)"
+  },
+  {
+   "mutation": 926,
+   "file": "src/hyperlink/_url.py",
+   "local": 782,
+   "line": 1906,
+   "function": "URL.set",
+   "before": "        idx = next(\n            (i for (i, (k, v)) in enumerate(self.query) if k == name), -1\n        )",
+   "after": "        idx = None"
+  },
+  {
+   "mutation": 934,
+   "file": "src/hyperlink/_url.py",
+   "local": 790,
+   "line": 1963,
+   "function": "URL.remove",
+   "before": "                    if not (k == name and v == value)",
+   "after": "                    if not (k != name and v == value)"
+  },
+  {
+   "mutation": 947,
+   "file": "src/hyperlink/_url.py",
+   "local": 803,
+   "line": 1974,
+   "function": "URL.remove",
+   "before": "                    removed_count += 1  # drop it",
+   "after": "                    removed_count -= 1  # drop it"
+  },
+  {
+   "mutation": 948,
+   "file": "src/hyperlink/_url.py",
+   "local": 804,
+   "line": 1974,
+   "function": "URL.remove",
+   "before": "                    removed_count += 1  # drop it",
+   "after": "                    removed_count += 2  # drop it"
+  },
+  {
+   "mutation": 950,
+   "file": "src/hyperlink/_url.py",
+   "local": 806,
+   "line": 1983,
+   "function": "<module>",
+   "before": "_EMPTY_URL = URL()",
+   "after": "_EMPTY_URL = None"
+  },
+  {
+   "mutation": 999,
+   "file": "src/hyperlink/_url.py",
+   "local": 855,
+   "line": 2217,
+   "function": "DecodedURL.fragment",
+   "before": "        if not hasattr(self, \"_fragment\"):",
+   "after": "        if not hasattr(self, \"XX_fragmentXX\"):"
+  },
+  {
+   "mutation": 1000,
+   "file": "src/hyperlink/_url.py",
+   "local": 856,
+   "line": 2218,
+   "function": "DecodedURL.fragment",
+   "before": "            frag = self._url.fragment",
+   "after": "            frag = None"
+  },
+  {
+   "mutation": 1008,
+   "file": "src/hyperlink/_url.py",
+   "local": 864,
+   "line": 2231,
+   "function": "DecodedURL.userinfo",
+   "before": "                        for p in self._url.userinfo.split(\":\", 1)",
+   "after": "                        for p in self._url.userinfo.split(\":\", 2)"
+  },
+  {
+   "mutation": 1013,
+   "file": "src/hyperlink/_url.py",
+   "local": 869,
+   "line": 2267,
+   "function": "DecodedURL.replace",
+   "before": "        if path is not _UNSET:",
+   "after": "        if path is  _UNSET:"
+  },
+  {
+   "mutation": 1031,
+   "file": "src/hyperlink/_url.py",
+   "local": 887,
+   "line": 2315,
+   "function": "DecodedURL.set",
+   "before": "        \"Return a new DecodedURL with query parameter *name* set to *value*\"",
+   "after": "        \"XXReturn a new DecodedURL with query parameter *name* set to *value*XX\""
+  },
+  {
+   "mutation": 1034,
+   "file": "src/hyperlink/_url.py",
+   "local": 890,
+   "line": 2317,
+   "function": "DecodedURL.set",
+   "before": "        q = [(k, v) for (k, v) in query if k != name]",
+   "after": "        q = None"
+  },
+  {
+   "mutation": 1046,
+   "file": "src/hyperlink/_url.py",
+   "local": 902,
+   "line": 2341,
+   "function": "DecodedURL.remove",
+   "before": "                    if not (k == name and v == value)",
+   "after": "                    if not (k == name and v != value)"
+  },
+  {
+   "mutation": 1052,
+   "file": "src/hyperlink/_url.py",
+   "local": 908,
+   "line": 2348,
+   "function": "DecodedURL.remove",
+   "before": "                    and (value is _UNSET or v == value)",
+   "after": "                    and (value is not _UNSET or v == value)"
+  },
+  {
+   "mutation": 1061,
+   "file": "src/hyperlink/_url.py",
+   "local": 917,
+   "line": 2360,
+   "function": "DecodedURL.__repr__",
+   "before": "        return \"%s(url=%r)\" % (cn, self._url)",
+   "after": "        return \"XX%s(url=%r)XX\" % (cn, self._url)"
+  },
+  {
+   "mutation": 1074,
+   "file": "src/hyperlink/_url.py",
+   "local": 930,
+   "line": 2416,
+   "function": "DecodedURL.__dir__",
+   "before": "            ret = dir(self.__class__) + list(self.__dict__.keys())",
+   "after": "            ret = None"
+  },
+  {
+   "mutation": 1078,
+   "file": "src/hyperlink/_url.py",
+   "local": 934,
+   "line": 2417,
+   "function": "DecodedURL.__dir__",
+   "before": "        ret = sorted(set(ret) - set([\"fromText\", \"asURI\", \"asIRI\", \"asText\"]))",
+   "after": "        ret = sorted(set(ret) - set([\"fromText\", \"asURI\", \"XXasIRIXX\", \"asText\"]))"
+  },
+  {
+   "mutation": 1080,
+   "file": "src/hyperlink/_url.py",
+   "local": 936,
+   "line": 2417,
+   "function": "DecodedURL.__dir__",
+   "before": "        ret = sorted(set(ret) - set([\"fromText\", \"asURI\", \"asIRI\", \"asText\"]))",
+   "after": "        ret = None"
+  },
+  {
+   "mutation": 1083,
+   "file": "src/hyperlink/_url.py",
+   "local": 939,
+   "line": 2429,
+   "function": "<module>",
+   "before": "\n@overload",
+   "after": ""
+  }
+ ]
+}

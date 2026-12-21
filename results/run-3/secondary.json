@@ -1,0 +1,1390 @@
+{
+ "heldout": {
+  "projects": [
+   "anonlink",
+   "argon2cffi",
+   "attrs",
+   "barva",
+   "buku",
+   "cdflib",
+   "chalice",
+   "chocolate",
+   "clkhash",
+   "cloudformation",
+   "corrscope",
+   "cryptoconditions",
+   "dataclassesjson",
+   "datacubecore",
+   "datatyping",
+   "dcstatthink",
+   "dpath",
+   "dvrip",
+   "elmops",
+   "exodata",
+   "fklearn",
+   "framewirc",
+   "fuzzywuzzy",
+   "geovoronoi",
+   "glue",
+   "h2",
+   "harmonbot",
+   "hpack",
+   "hyperdome"
+  ],
+  "endpoint": {
+   "found_by_cutoff": 256,
+   "found_by_horizon": 278,
+   "observed_additions": 22,
+   "observed_share": 0.920863309352518,
+   "models": {
+    "sbg": {
+     "predicted_additions": 20.451220906563226,
+     "predicted_share": 0.9260223165609551,
+     "error_pp": 0.5159007208437094,
+     "fit": {
+      "model": "sbg",
+      "a": 0.005436626649148973,
+      "b": 0.33221356645755684,
+      "nll": 731.4665199972209,
+      "at_bound": false
+     }
+    },
+    "goel_okumoto": {
+     "predicted_additions": 0.45928046424860725,
+     "predicted_share": 0.9982091485891359,
+     "error_pp": 7.734583923661786,
+     "fit": {
+      "model": "goel_okumoto",
+      "a": 100.45928046441,
+      "b": 0.054422693917586286,
+      "nll": 27.647624362348054,
+      "profiled": true,
+      "at_bound": false
+     }
+    },
+    "musa_okumoto": {
+     "predicted_additions": 31.54236480166044,
+     "predicted_share": 0.890303591182407,
+     "error_pp": -3.055971817011105,
+     "fit": {
+      "model": "musa_okumoto",
+      "lam": 32.620446087699904,
+      "th": 0.051126439208849433,
+      "nll": -13.26017078586402
+     }
+    },
+    "none": {
+     "predicted_additions": 0.0,
+     "predicted_share": 1.0,
+     "error_pp": 7.913669064748197,
+     "fit": {
+      "model": "none"
+     }
+    }
+   }
+  },
+  "ci95": {
+   "sbg": [
+    -6.25424176473373,
+    6.225727868027723,
+    1000
+   ],
+   "goel_okumoto": [
+    -8.032315980482926e-05,
+    15.96281107572252,
+    1000
+   ],
+   "musa_okumoto": [
+    -12.376973565852452,
+    1.854679855477775,
+    1000
+   ],
+   "none": [
+    0.0,
+    21.429442508710803,
+    1000
+   ],
+   "observed_share": [
+    0.785705574912892,
+    1.0,
+    1000
+   ],
+   "abs_err_minus_sbg": {
+    "goel_okumoto": [
+     -6.219172196267442,
+     10.799539082408483,
+     1000
+    ],
+    "musa_okumoto": [
+     -4.388871828716588,
+     7.048585600899593,
+     1000
+    ],
+    "none": [
+     -6.211013452652813,
+     16.703459859816807,
+     1000
+    ]
+   }
+  }
+ },
+ "cutoffs": {
+  "20": {
+   "endpoint": {
+    "found_by_cutoff": 257,
+    "found_by_horizon": 337,
+    "observed_additions": 80,
+    "observed_share": 0.7626112759643917,
+    "models": {
+     "sbg": {
+      "predicted_additions": 31.710587522861793,
+      "predicted_share": 0.8901647916865857,
+      "error_pp": 12.755351572219398,
+      "fit": {
+       "model": "sbg",
+       "a": 0.003281409811469565,
+       "b": 0.23915224983702005,
+       "nll": 465.13075445564095,
+       "at_bound": false
+      }
+     },
+     "goel_okumoto": {
+      "predicted_additions": 0.11056899479916638,
+      "predicted_share": 0.9995699554661193,
+      "error_pp": 23.695867950172754,
+      "fit": {
+       "model": "goel_okumoto",
+       "a": 72.11056899479917,
+       "b": 0.3410692730051672,
+       "nll": -87.29875004387856,
+       "profiled": true,
+       "at_bound": false
+      }
+     },
+     "musa_okumoto": {
+      "predicted_additions": 68.17154226414256,
+      "predicted_share": 0.7903520652838507,
+      "error_pp": 2.7740789319459003,
+      "fit": {
+       "model": "musa_okumoto",
+       "lam": 32.71203546715703,
+       "th": 0.04747032150209482,
+       "nll": -75.27042887684239
+      }
+     },
+     "none": {
+      "predicted_additions": 0.0,
+      "predicted_share": 1.0,
+      "error_pp": 23.73887240356083,
+      "fit": {
+       "model": "none"
+      }
+     }
+    }
+   },
+   "ci95": {
+    "sbg": [
+     -9.639532720118961,
+     34.67287901033779,
+     1000
+    ],
+    "goel_okumoto": [
+     2.0737369417385554,
+     47.83476057476016,
+     1000
+    ],
+    "musa_okumoto": [
+     -21.633682261479123,
+     26.406999517879477,
+     1000
+    ],
+    "none": [
+     2.2025221474560635,
+     47.923929282868514,
+     1000
+    ],
+    "observed_share": [
+     0.5207607071713148,
+     0.9779747785254393,
+     1000
+    ],
+    "abs_err_minus_sbg": {
+     "goel_okumoto": [
+      -6.820121027343253,
+      16.086789867192145,
+      1000
+     ],
+     "musa_okumoto": [
+      -14.957690561254488,
+      14.468170064692266,
+      1000
+     ],
+     "none": [
+      -6.796189700395805,
+      16.309642713767243,
+      1000
+     ]
+    }
+   }
+  },
+  "50": {
+   "endpoint": {
+    "found_by_cutoff": 269,
+    "found_by_horizon": 337,
+    "observed_additions": 68,
+    "observed_share": 0.798219584569733,
+    "models": {
+     "sbg": {
+      "predicted_additions": 24.162914213821004,
+      "predicted_share": 0.917578544071241,
+      "error_pp": 11.9358959501508,
+      "fit": {
+       "model": "sbg",
+       "a": 0.0035383642239547024,
+       "b": 0.25895290811188654,
+       "nll": 583.8251979672159,
+       "at_bound": false
+      }
+     },
+     "goel_okumoto": {
+      "predicted_additions": 0.09178222524688806,
+      "predicted_share": 0.9996589185129032,
+      "error_pp": 20.143933394317028,
+      "fit": {
+       "model": "goel_okumoto",
+       "a": 84.09178222524689,
+       "b": 0.1391886831172283,
+       "nll": -39.264635992753966,
+       "profiled": true,
+       "at_bound": false
+      }
+     },
+     "musa_okumoto": {
+      "predicted_additions": 43.02776133119072,
+      "predicted_share": 0.8621027784591242,
+      "error_pp": 6.388319388939124,
+      "fit": {
+       "model": "musa_okumoto",
+       "lam": 34.21420443665427,
+       "th": 0.05370557179048024,
+       "nll": -51.291034312047245
+      }
+     },
+     "none": {
+      "predicted_additions": 0.0,
+      "predicted_share": 1.0,
+      "error_pp": 20.178041543026705,
+      "fit": {
+       "model": "none"
+      }
+     }
+    }
+   },
+   "ci95": {
+    "sbg": [
+     -6.126521416949437,
+     28.078836988075903,
+     1000
+    ],
+    "goel_okumoto": [
+     0.8243268467335884,
+     39.22978736145767,
+     1000
+    ],
+    "musa_okumoto": [
+     -13.1154020759795,
+     23.276525780786425,
+     1000
+    ],
+    "none": [
+     0.8392480498175346,
+     40.63836787680738,
+     1000
+    ],
+    "observed_share": [
+     0.5936163212319263,
+     0.9916075195018247,
+     1000
+    ],
+    "abs_err_minus_sbg": {
+     "goel_okumoto": [
+      -5.311379715648634,
+      13.118167783809483,
+      1000
+     ],
+     "musa_okumoto": [
+      -9.220942417322268,
+      8.099248818967597,
+      1000
+     ],
+     "none": [
+      -5.3112719883259665,
+      14.97831087601302,
+      1000
+     ]
+    }
+   }
+  },
+  "100": {
+   "endpoint": {
+    "found_by_cutoff": 291,
+    "found_by_horizon": 337,
+    "observed_additions": 46,
+    "observed_share": 0.8635014836795252,
+    "models": {
+     "sbg": {
+      "predicted_additions": 22.44261407783174,
+      "predicted_share": 0.9283996078712546,
+      "error_pp": 6.489812419172947,
+      "fit": {
+       "model": "sbg",
+       "a": 0.004755295049310934,
+       "b": 0.35783177448264336,
+       "nll": 805.4120737567312,
+       "at_bound": false
+      }
+     },
+     "goel_okumoto": {
+      "predicted_additions": 0.9084706126623416,
+      "predicted_share": 0.9968878237388741,
+      "error_pp": 13.33863400593489,
+      "fit": {
+       "model": "goel_okumoto",
+       "a": 106.90847061656932,
+       "b": 0.04816127058639381,
+       "nll": 33.95850867410998,
+       "profiled": true,
+       "at_bound": false
+      }
+     },
+     "musa_okumoto": {
+      "predicted_additions": 33.92778146262344,
+      "predicted_share": 0.8955836238135699,
+      "error_pp": 3.2082140134044757,
+      "fit": {
+       "model": "musa_okumoto",
+       "lam": 32.529349145855925,
+       "th": 0.04752060335166488,
+       "nll": -10.434009813436376
+      }
+     },
+     "none": {
+      "predicted_additions": 0.0,
+      "predicted_share": 1.0,
+      "error_pp": 13.649851632047483,
+      "fit": {
+       "model": "none"
+      }
+     }
+    }
+   },
+   "ci95": {
+    "sbg": [
+     -5.4060514006964935,
+     18.525512729040077,
+     1000
+    ],
+    "goel_okumoto": [
+     -0.00013529425655328653,
+     25.852619129489636,
+     1000
+    ],
+    "musa_okumoto": [
+     -10.225708333623986,
+     15.49730594208112,
+     1000
+    ],
+    "none": [
+     0.0,
+     29.38017483922829,
+     1000
+    ],
+    "observed_share": [
+     0.7061982516077171,
+     1.0,
+     1000
+    ],
+    "abs_err_minus_sbg": {
+     "goel_okumoto": [
+      -5.337401888160747,
+      9.8796493159967,
+      1000
+     ],
+     "musa_okumoto": [
+      -5.372568773485299,
+      5.6232110862134554,
+      1000
+     ],
+     "none": [
+      -5.232661722801034,
+      16.593719653176755,
+      1000
+     ]
+    }
+   }
+  },
+  "200": {
+   "endpoint": {
+    "found_by_cutoff": 301,
+    "found_by_horizon": 337,
+    "observed_additions": 36,
+    "observed_share": 0.8931750741839762,
+    "models": {
+     "sbg": {
+      "predicted_additions": 10.942238189465563,
+      "predicted_share": 0.9649222296634945,
+      "error_pp": 7.174715547951827,
+      "fit": {
+       "model": "sbg",
+       "a": 0.004829490408030323,
+       "b": 0.36416419119281684,
+       "nll": 917.2958529029589,
+       "at_bound": false
+      }
+     },
+     "goel_okumoto": {
+      "predicted_additions": 0.18172096632396517,
+      "predicted_share": 0.9993966401223126,
+      "error_pp": 10.622156593833632,
+      "fit": {
+       "model": "goel_okumoto",
+       "a": 116.18173167464188,
+       "b": 0.03246421915822199,
+       "nll": 76.83143395951764,
+       "profiled": true,
+       "at_bound": false
+      }
+     },
+     "musa_okumoto": {
+      "predicted_additions": 18.324352104190808,
+      "predicted_share": 0.9426152375055573,
+      "error_pp": 4.944016332158108,
+      "fit": {
+       "model": "musa_okumoto",
+       "lam": 33.31835602393206,
+       "th": 0.050069661958567886,
+       "nll": 23.097357677107055
+      }
+     },
+     "none": {
+      "predicted_additions": 0.0,
+      "predicted_share": 1.0,
+      "error_pp": 10.682492581602377,
+      "fit": {
+       "model": "none"
+      }
+     }
+    }
+   },
+   "ci95": {
+    "sbg": [
+     -2.178426802779523,
+     19.52515192573083,
+     1000
+    ],
+    "goel_okumoto": [
+     -5.996811380803952e-10,
+     24.025435946544796,
+     1000
+    ],
+    "musa_okumoto": [
+     -5.091803110783113,
+     17.76440395198835,
+     1000
+    ],
+    "none": [
+     0.0,
+     24.47955064534976,
+     1000
+    ],
+    "observed_share": [
+     0.7552044935465024,
+     1.0,
+     1000
+    ],
+    "abs_err_minus_sbg": {
+     "goel_okumoto": [
+      -2.1784268027792355,
+      6.704669563923754,
+      1000
+     ],
+     "musa_okumoto": [
+      -3.7218632285875675,
+      3.2108072038824034,
+      1000
+     ],
+     "none": [
+      -2.178426802779523,
+      9.176869319906734,
+      1000
+     ]
+    }
+   }
+  }
+ },
+ "lopo_sbg_error_pp": {
+  "by_project": {
+   "aiosmtplib": 6.545183577808967,
+   "anonlink": 6.823939480480745,
+   "argon2cffi": 7.062788591821423,
+   "attrs": 6.699962649606894,
+   "barva": 6.510055820321248,
+   "buku": 6.546459092386636,
+   "cdflib": 6.493704330011174,
+   "chalice": 6.511517667012456,
+   "chocolate": 6.6739681150213,
+   "ciw": 6.510768553525081,
+   "clkhash": 6.779921213830864,
+   "cloudformation": 6.493099978197126,
+   "corrscope": 6.509806149986175,
+   "cryptoconditions": 6.563778419075305,
+   "cyberpandas": 6.492913263451938,
+   "dataclassesjson": 6.492242624079092,
+   "datacubecore": 6.493117097088352,
+   "datatyping": 7.194729809905642,
+   "dcstatthink": 7.41485754391803,
+   "dpath": 7.576102375909488,
+   "dsntnn": 6.5638519824502195,
+   "dvrip": 6.792091030588243,
+   "elmops": 6.6932418458718,
+   "ethkeys": 6.492340131158347,
+   "exodata": 6.493099978197126,
+   "fklearn": 6.493243919240266,
+   "framewirc": 6.492939926049779,
+   "fuzzywuzzy": 6.492383784743227,
+   "geovoronoi": 7.5090042615898245,
+   "glue": 6.4933517183544005,
+   "h2": 7.085608789319419,
+   "habitipy": 6.9910337680090695,
+   "harmonbot": 6.510962277440124,
+   "hissp": 6.628631244851391,
+   "hpack": 3.881195158658979,
+   "hyperdome": 6.810058131482288,
+   "hyperlink": 0.22713580589063254
+  },
+  "min": 0.22713580589063254,
+  "max": 7.576102375909488
+ },
+ "loto_sbg_error_pp": {
+  "by_test": {
+   "aiosmtplib::aiosmtplib/tests/test_auth_utils.py::test_auth_crammd5_verify_bytes": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "aiosmtplib::aiosmtplib/tests/test_auth_utils.py::test_auth_crammd5_verify_str": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "aiosmtplib::aiosmtplib/tests/test_auth_utils.py::test_auth_plain_encode_bytes": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "aiosmtplib::aiosmtplib/tests/test_auth_utils.py::test_auth_plain_encode_str": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "aiosmtplib::aiosmtplib/tests/test_errors.py::test_raise_smtp_sender_refused": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_pairs_from_groups": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_probabilistic_python_native_match_2p": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.6250528572900365
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_probabilistic_python_native_match_np": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_probabilistic_python_native_match_np_ndedup": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_python_native_match_2p": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_solving.py::test_python_native_match_np": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_stats.py::test_cumul_number_matches_vs_threshold": {
+    "rows_found": 6,
+    "sbg_error_pp": 6.5087382123074855
+   },
+   "anonlink::anonlink/tests/test_stats.py::test_matches_nonmatches_hist": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "anonlink::anonlink/tests/test_stats.py::test_nonmatch_index_score": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "argon2cffi::argon2cffi/tests/test_legacy.py::TestHash::test_hash_fast": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.561094551960522
+   },
+   "argon2cffi::argon2cffi/tests/test_low_level.py::TestHash::test_hash_fast": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.491161709234728
+   },
+   "argon2cffi::argon2cffi/tests/test_utils.py::test_decoded_str_len": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.981904958041573
+   },
+   "attrs::attrs/tests/test_dunders.py::TestAddHash::test_hash_attribute": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.505302941539304
+   },
+   "attrs::attrs/tests/test_dunders.py::TestAddHash::test_hash_attribute_mirrors_eq": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "attrs::attrs/tests/test_funcs.py::TestAsDict::test_lists_tuples": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.490916747254216
+   },
+   "attrs::attrs/tests/test_funcs.py::TestAsTuple::test_recurse_retain": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.622306658767219
+   },
+   "attrs::attrs/tests/test_funcs.py::TestEvolve::test_unknown": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "attrs::attrs/tests/test_make.py::TestFieldsDict::test_fields_dict": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "attrs::attrs/tests/test_make.py::TestFieldsDict::test_instance": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "barva::barva/tests/utils/test_color.py::test_to_hex_within_000000_FFFFFF": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.510055820321248
+   },
+   "buku::buku/tests/test_bukuDb.py::test_browse_by_index": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.546459092386636
+   },
+   "chalice::tests/unit/test_app.py::test_handles_binary_responses": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.490916747254216
+   },
+   "chalice::tests/unit/test_app.py::test_http_response_to_dict": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "chocolate::tests/test_cmaes.py::TestCMAES::test_losses": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.525501620405382
+   },
+   "chocolate::tests/test_cmaes.py::TestMOCMAES::test_losses": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.579119676050571
+   },
+   "chocolate::tests/test_quasirandom.py::TestQuasiRandom::test_losses": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "chocolate::tests/test_thompson.py::TestThompsonSampling::test_next": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.525501620405382
+   },
+   "ciw::ciw/tests/test_individual.py::TestIndividual::test_init_method_1h": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "ciw::ciw/tests/test_individual.py::TestIndividual::test_init_method_2h": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "clkhash::clkhash/tests/test_comparators.py::test_numeric_overlaps_with_integers": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "clkhash::clkhash/tests/test_comparators.py::test_numeric_properties": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.740064549068614
+   },
+   "clkhash::clkhash/tests/test_comparators.py::test_numeric_properties_with_integers": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "corrscope::corrscope/tests/test_renderer.py::test_calc_limits_xs": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "cryptoconditions::tests/test_condition.py::test_from_uri_parse_error_missing_cost": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "cryptoconditions::tests/test_condition.py::test_from_uri_parse_error_missing_fpt": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "cryptoconditions::tests/test_condition.py::test_from_uri_with_unsupported_type": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.525501620405382
+   },
+   "datatyping::tests/test_customtype.py::test_deep_nesting": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_customtype.py::test_nested": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_customtype.py::test_simple_pos_int": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_customtype.py::test_simple_ti_list": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_customtype.py::test_simple_title": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_advanced": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_nested_dict": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_plain": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_plain_key_error": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_plain_no_strict": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_plain_no_strict_error": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_dict_struct.py::test_plain_type_error": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_list_struct.py::test_heavy_nested": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_list_struct.py::test_list_lengths": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_list_struct.py::test_nested": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_list_struct.py::test_plain": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_list_struct.py::test_plain_type_error": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_printer.py::test_advanced": {
+    "rows_found": 19,
+    "sbg_error_pp": 6.708392915953832
+   },
+   "datatyping::tests/test_printer.py::test_dict_mix": {
+    "rows_found": 16,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_printer.py::test_simple_dict": {
+    "rows_found": 10,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_printer.py::test_simple_ints": {
+    "rows_found": 10,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_printer.py::test_simple_mix": {
+    "rows_found": 8,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_printer.py::test_simple_strs": {
+    "rows_found": 10,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_str.py::test_simple": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_str.py::test_simple_error": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_structure_check.py::test_dict_nested": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_structure_check.py::test_different_sequences": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_tuple_struct.py::test_list_lengths": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_tuple_struct.py::test_plain": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "datatyping::tests/test_tuple_struct.py::test_plain_type_error": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_convert_two_data": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_draw_bs_pairs": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_draw_bs_reps": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.561094551960522
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_draw_perm_reps": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.75171243413163
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_ecdf": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_ecdf_formal": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.625815078587505
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_ks_stat": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_pandas_conversion": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.490357262467949
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_studentized_diff_of_means": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.748080302504156
+   },
+   "dcstatthink::tests/test_dc_stat_think.py::test_swap_random": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_expand": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.490916747254216
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_fold": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_get": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_has": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_kvs": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_leaves": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_match": {
+    "rows_found": 9,
+    "sbg_error_pp": 7.0337840300163545
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_match_nonmatching": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.620549393012287
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_set_create_missing": {
+    "rows_found": 9,
+    "sbg_error_pp": 6.271126717879049
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_set_walkable": {
+    "rows_found": 7,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_types": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_view": {
+    "rows_found": 11,
+    "sbg_error_pp": 6.505302941539304
+   },
+   "dpath::tests/test_segments.py::TestSegments::test_walk": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.490774966907697
+   },
+   "dsntnn::tests/test_losses.py::TestLosses::test_sameeuclidean": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "dsntnn::tests/test_losses.py::TestLosses::test_samel1": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.525501620405382
+   },
+   "dsntnn::tests/test_losses.py::TestLosses::test_samemse": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "dvrip::test_dvrip.py::test_ConnectionEntry_forjson": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_ConnectionEntry_forjson_jsonto": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_ConnectionEntry_jsonto_forjson": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_RecordEntry_forjson_jsonto": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_RecordEntry_jsonto": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.378714091840343
+   },
+   "dvrip::test_dvrip.py::test_RecordEntry_jsonto_forjson": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_ip_forjson": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_ip_forjson_jsonto": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_dvrip.py::test_ip_jsonto_forjson": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_typing.py::test_Object_eq": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_typing.py::test_Object_forjson_jsonto": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_typing.py::test_Object_jsonto": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "dvrip::test_typing.py::test_Object_repr": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "dvrip::test_typing.py::test_optionalmember_jsonto": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "elmops::tests/test_elm_deps_sync.py::test_spec_order_is_preserved": {
+    "rows_found": 9,
+    "sbg_error_pp": 6.652364663424604
+   },
+   "elmops::tests/test_native_deps_sync.py::test_spec_order_is_preserved": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.525501620405382
+   },
+   "geovoronoi::tests/test_main.py::test_coords_to_points_and_points_to_coords": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.505302941539304
+   },
+   "geovoronoi::tests/test_main.py::test_voronoi_regions_from_coords_italy": {
+    "rows_found": 35,
+    "sbg_error_pp": 7.483519920304538
+   },
+   "h2::test/test_basic_logic.py::TestBasicClient::test_changing_max_frame_size": {
+    "rows_found": 20,
+    "sbg_error_pp": 6.579119676050571
+   },
+   "h2::test/test_flow_control_window.py::TestAutomaticFlowControl::test_acknowledging_1024_bytes_when_empty_increments": {
+    "rows_found": 18,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_flow_control_window.py::TestAutomaticFlowControl::test_cannot_acknowledge_less_than_zero": {
+    "rows_found": 17,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_flow_control_window.py::TestAutomaticFlowControl::test_connection_only_empty": {
+    "rows_found": 18,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_flow_control_window.py::TestAutomaticFlowControl::test_mixing_update_forms": {
+    "rows_found": 561,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_flow_control_window.py::TestAutomaticFlowControl::test_must_acknowledge_for_stream": {
+    "rows_found": 17,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettings::test_cannot_set_invalid_vals_for_initial_window_size": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettings::test_cannot_set_invalid_values_for_enable_connect_protocol": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettings::test_cannot_set_invalid_values_for_enable_push": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettings::test_cannot_set_invalid_values_for_max_frame_size": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettings::test_cannot_set_invalid_values_for_max_header_list_size": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettingsEquality::test_another_type_equality": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettingsEquality::test_delegated_eq": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.482617845274197
+   },
+   "h2::test/test_settings.py::TestSettingsEquality::test_equality_multiple": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_settings.py::TestSettingsEquality::test_equality_reflexive": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "h2::test/test_state_machines.py::TestStreamStateMachine::test_state_transitions": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "habitipy::tests/test_cli.py::TestCli::test_tasks_change": {
+    "rows_found": 20,
+    "sbg_error_pp": 6.9910337680090695
+   },
+   "harmonbot::tests/test_location.py::TestWindDegreesToDirection::test_ssw_output": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "hissp::tests/test_compiler.py::TestCompileGeneral::test_compile_literal": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.625206250541915
+   },
+   "hissp::tests/test_munger.py::TestMunger::test_demunge": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.490916747254216
+   },
+   "hpack::test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": {
+    "rows_found": 51,
+    "sbg_error_pp": 3.8804732597979563
+   },
+   "hyperdome::test/hyperdome_common_test/test_available_port.py::test_not_integer_error": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_encrypt_decrypt_message": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_import_export_same_pub_key": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_key_rotation": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_no_double_decrypt": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_other_passphrases_cannot_import": {
+    "rows_found": 1,
+    "sbg_error_pp": 6.489812419172947
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_out_of_order_recieve": {
+    "rows_found": 4,
+    "sbg_error_pp": 6.507449203976456
+   },
+   "hyperdome::test/hyperdome_common_test/test_encryption.py::test_x25519_from_ed25519": {
+    "rows_found": 3,
+    "sbg_error_pp": 6.543015581006129
+   },
+   "hyperdome::test/hyperdome_common_test/test_server.py::test_random_text_fails": {
+    "rows_found": 2,
+    "sbg_error_pp": 6.639381880191242
+   },
+   "hyperlink::src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": {
+    "rows_found": 5,
+    "sbg_error_pp": 6.267212229038865
+   },
+   "hyperlink::src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn": {
+    "rows_found": 26,
+    "sbg_error_pp": 1.113952074918767
+   }
+  },
+  "min": 1.113952074918767,
+  "max": 7.483519920304538
+ },
+ "pair_level": {
+  "found_by_cutoff": 1161,
+  "found_by_horizon": 1213,
+  "observed_additions": 52,
+  "observed_share": 0.957131079967024,
+  "models": {
+   "sbg": {
+    "predicted_additions": 33.511875996630316,
+    "predicted_share": 0.9719451294959541,
+    "error_pp": 1.4814049528930173,
+    "fit": {
+     "model": "sbg",
+     "a": 0.0006381816321933864,
+     "b": 0.3168172153209353,
+     "nll": 1589.3728227559252,
+     "at_bound": false
+    }
+   },
+   "goel_okumoto": {
+    "predicted_additions": 0.20151521802426942,
+    "predicted_share": 0.9998264597355555,
+    "error_pp": 4.2695379768531545,
+    "fit": {
+     "model": "goel_okumoto",
+     "a": 173.20151521802455,
+     "b": 0.0682459204163045,
+     "nll": -82.64004554242726,
+     "profiled": true,
+     "at_bound": false
+    }
+   },
+   "musa_okumoto": {
+    "predicted_additions": 53.073624419380025,
+    "predicted_share": 0.9562846738847803,
+    "error_pp": -0.08464060822436226,
+    "fit": {
+     "model": "musa_okumoto",
+     "lam": 63.5504046051755,
+     "th": 0.030397544322902592,
+     "nll": -151.47990606030544
+    }
+   },
+   "none": {
+    "predicted_additions": 0.0,
+    "predicted_share": 1.0,
+    "error_pp": 4.286892003297604,
+    "fit": {
+     "model": "none"
+    }
+   }
+  }
+ },
+ "ablation_no_first_input_split": {
+  "fit": {
+   "model": "sbg",
+   "a": 0.0070050565960187985,
+   "b": 0.11365383980243715,
+   "nll": 1524.3392826686118,
+   "at_bound": false
+  },
+  "predicted_additions": 32.87642375321186,
+  "error_pp": 3.498935621481958
+ },
+ "per_project": [
+  {
+   "project": "aiosmtplib",
+   "found_by_100": 3,
+   "observed_additions": 0,
+   "predicted_additions": 4.717851234214976e-05
+  },
+  {
+   "project": "anonlink",
+   "found_by_100": 14,
+   "observed_additions": 0,
+   "predicted_additions": 0.6236375801340772
+  },
+  {
+   "project": "argon2cffi",
+   "found_by_100": 14,
+   "observed_additions": 0,
+   "predicted_additions": 1.22982533121076
+  },
+  {
+   "project": "attrs",
+   "found_by_100": 6,
+   "observed_additions": 0,
+   "predicted_additions": 0.3412649287523334
+  },
+  {
+   "project": "barva",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.076776851322464e-05
+  },
+  {
+   "project": "buku",
+   "found_by_100": 3,
+   "observed_additions": 0,
+   "predicted_additions": 7.564830427275737e-05
+  },
+  {
+   "project": "chalice",
+   "found_by_100": 2,
+   "observed_additions": 0,
+   "predicted_additions": 0.005815497282665172
+  },
+  {
+   "project": "chocolate",
+   "found_by_100": 10,
+   "observed_additions": 0,
+   "predicted_additions": 6.995434588663585e-05
+  },
+  {
+   "project": "ciw",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.727514952593495e-05
+  },
+  {
+   "project": "clkhash",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 0.6995910464734917
+  },
+  {
+   "project": "corrscope",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 5.612616123462644e-05
+  },
+  {
+   "project": "cryptoconditions",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 7.076776851322464e-05
+  },
+  {
+   "project": "datatyping",
+   "found_by_100": 36,
+   "observed_additions": 0,
+   "predicted_additions": 3.091005981037398e-05
+  },
+  {
+   "project": "dcstatthink",
+   "found_by_100": 22,
+   "observed_additions": 0,
+   "predicted_additions": 1.4165892418338832
+  },
+  {
+   "project": "dpath",
+   "found_by_100": 20,
+   "observed_additions": 0,
+   "predicted_additions": 2.532720313485496
+  },
+  {
+   "project": "dsntnn",
+   "found_by_100": 4,
+   "observed_additions": 0,
+   "predicted_additions": 6.426038750051433e-05
+  },
+  {
+   "project": "dvrip",
+   "found_by_100": 7,
+   "observed_additions": 0,
+   "predicted_additions": 0.5121328748033811
+  },
+  {
+   "project": "elmops",
+   "found_by_100": 11,
+   "observed_additions": 0,
+   "predicted_additions": 6.751407800686948e-05
+  },
+  {
+   "project": "geovoronoi",
+   "found_by_100": 35,
+   "observed_additions": 0,
+   "predicted_additions": 2.600918483008451
+  },
+  {
+   "project": "h2",
+   "found_by_100": 25,
+   "observed_additions": 0,
+   "predicted_additions": 0.39168414885996117
+  },
+  {
+   "project": "habitipy",
+   "found_by_100": 20,
+   "observed_additions": 0,
+   "predicted_additions": 3.868576741286968
+  },
+  {
+   "project": "harmonbot",
+   "found_by_100": 1,
+   "observed_additions": 0,
+   "predicted_additions": 7.971541740570132e-05
+  },
+  {
+   "project": "hissp",
+   "found_by_100": 2,
+   "observed_additions": 0,
+   "predicted_additions": 0.3432067923709672
+  },
+  {
+   "project": "hpack",
+   "found_by_100": 29,
+   "observed_additions": 22,
+   "predicted_additions": 51.065451679952204
+  },
+  {
+   "project": "hyperdome",
+   "found_by_100": 11,
+   "observed_additions": 0,
+   "predicted_additions": 0.43935192052156347
+  },
+  {
+   "project": "hyperlink",
+   "found_by_100": 5,
+   "observed_additions": 24,
+   "predicted_additions": 10.660879206238086
+  }
+ ],
+ "decision_rule": {
+  "rule": "raise the budget when the project's predicted additions are at least 0.5 mutations",
+  "n_projects": 26,
+  "flagged": 10,
+  "with_late_find": 2,
+  "agree": 18
+ }
+}

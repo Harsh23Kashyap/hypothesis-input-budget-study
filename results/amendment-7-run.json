@@ -1,0 +1,188 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-7.md",
+ "run": "run-11",
+ "command": "cd <workspace>/toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment7.py --run run-11 --reach-sessions 100 --workers 6",
+ "analysis_command": "<workspace>/projects/study-297/environment/.venv/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment7.py --run run-11",
+ "started": "2026-12-11T12:48:23+0530",
+ "finished": "2026-12-11T13:02:25+0530",
+ "exit_code": 0,
+ "exit_code_note": "exit status of the prt heavy call, written by the launching shell to private/scratch/a7/run-11.exit",
+ "analysis_started": "2026-12-11T13:03:00+0530",
+ "analysis_finished": "2026-12-11T13:03:01+0530",
+ "analysis_exit_code": 0,
+ "outputs": [
+  "results/run-11/run-meta.json",
+  "results/run-11/sessions.jsonl",
+  "results/run-11/progress.jsonl",
+  "results/run-11/repro-direct.json",
+  "results/run-11/run-end.json",
+  "results/run-11/analysis.json"
+ ],
+ "receipts": 1205,
+ "receipt_files": [
+  "results/receipts/run-11/ (1204 receipts: sessions and the direct reproducer call)",
+  "results/receipts/run-11-analysis.json.gz"
+ ],
+ "run_end": {
+  "finished": "2026-12-11T13:02:25+0530",
+  "sessions": 1203,
+  "phases": [
+   {
+    "phase": "reach",
+    "sessions": 300,
+    "finished": "2026-12-11T12:52:54+0530"
+   },
+   {
+    "phase": "control",
+    "sessions": 20,
+    "finished": "2026-12-11T12:52:59+0530"
+   },
+   {
+    "phase": "repro",
+    "sessions": 3,
+    "finished": "2026-12-11T12:53:02+0530"
+   },
+   {
+    "phase": "repro-direct",
+    "calls": 1,
+    "finished": "2026-12-11T12:53:02+0530"
+   },
+   {
+    "phase": "paired",
+    "sessions": 880,
+    "finished": "2026-12-11T13:02:25+0530"
+   }
+  ],
+  "errors": 0,
+  "timed_out": 0,
+  "missing_stats": 0,
+  "rc_counts": {
+   "0": 860,
+   "1": 343
+  }
+ },
+ "versions": {
+  "idna": "2.10",
+  "hypothesis": "6.123.4",
+  "python": "3.12.13"
+ },
+ "primary_result": {
+  "R_primary": {
+   "definition": "of the 21 test_hostnames_idn late-only ids, the number whose mutated line ran during the test in none of the 100 unmutated reach sessions and is not reached by the static name graph",
+   "of": 21,
+   "value": 0
+  },
+  "reach_groups": {
+   "decoded_3": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 1,
+     "never": 1,
+     "test": 1
+    },
+    "n": 3,
+    "never_dynamic_but_static_reachable": [
+     146,
+     718
+    ],
+    "runs_in_test": [
+     605
+    ],
+    "static_reachable": 3,
+    "static_unreachable": 0
+   },
+   "hpack_22": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 22,
+     "never": 0,
+     "test": 0
+    },
+    "n": 22,
+    "never_dynamic_but_static_reachable": [
+     1683,
+     2052,
+     2231,
+     2382,
+     3265,
+     3277,
+     3413,
+     3431,
+     3646,
+     4238,
+     4351,
+     5573,
+     5613,
+     6729,
+     7210,
+     7900,
+     7925,
+     8052,
+     9452,
+     9622,
+     9657,
+     10145
+    ],
+    "runs_in_test": [],
+    "static_reachable": 22,
+    "static_unreachable": 0
+   },
+   "idn_21": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 9,
+     "never": 12,
+     "test": 0
+    },
+    "n": 21,
+    "never_dynamic_but_static_reachable": [
+     18,
+     117,
+     258,
+     308,
+     324,
+     375,
+     388,
+     401,
+     415,
+     460,
+     471,
+     496,
+     597,
+     618,
+     625,
+     639,
+     834,
+     898,
+     948,
+     1008,
+     1083
+    ],
+    "runs_in_test": [],
+    "static_reachable": 21,
+    "static_unreachable": 0
+   }
+  },
+  "control_passes": true,
+  "repro_deterministic": true,
+  "repro_direct_fails_like_test": true,
+  "paired_attributable": 20,
+  "paired_ids": 22,
+  "not_valid": 0,
+  "not_valid_share_pct": 0.0
+ },
+ "evidence_label": "actual local execution: reachability coverage and static call graph of the 46 late-find lines, traced positive control, hostname reproducer and hpack same-seed pairs, amendment 7",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json",
+  "results/freeze-amendment-2.json",
+  "results/freeze-amendment-3.json",
+  "results/freeze-amendment-3-analysis.json",
+  "results/freeze-amendment-4.json",
+  "results/freeze-amendment-5.json",
+  "results/freeze-amendment-6.json",
+  "results/freeze-amendment-7.json"
+ ]
+}

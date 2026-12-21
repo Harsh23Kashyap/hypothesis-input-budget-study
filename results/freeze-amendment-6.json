@@ -1,0 +1,13 @@
+{
+ "label": "amendment-6",
+ "sealed_at": "2026-12-11T03:53:47+0530",
+ "files": {
+  "AMENDMENT-6.md": "8e5a73c9d23fb686ee839f2772491251d159228d93e622d2afc9c3f35f376896",
+  "results/amendment-6-prior-evidence.json": "78e0649f05a546e4f2e2349dce3700950bb364f4944fe45da3c45ec872980905",
+  "scripts/a6_trace.py": "d5c593f219b2b1c04599f478f23d1f289609fd069521ddddfcdbcbf0753a8970",
+  "scripts/analyze_amendment6.py": "148c2ffed0226e0b16debd328a810564e42ad6852dee519a476fa68bac09c4a8",
+  "scripts/cheap_adds_a6.py": "211de836ada934edd73b93c3b20c52dc7fb85c507f5f3239067f2d24bdd838bc",
+  "scripts/run_amendment6.py": "53ce62c48db38dfe7fc4c2fded495a57af157c45389fdc7c5e8e3ec15f120761",
+  "tests/test_amendment6.py": "b3338b0e878ca63abec354a81787b3c01c1e6c866101e8b6a457c54160d36c5b"
+ }
+}

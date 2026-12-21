@@ -1,0 +1,15 @@
+{"dev_projects": ["aiosmtplib", "ciw", "cyberpandas", "dsntnn", "ethkeys", "habitipy", "hissp", "hyperlink"], "dev_projects_with_pbt_finds": ["aiosmtplib", "ciw", "dsntnn", "habitipy", "hissp", "hyperlink"], "fig24_counts": {"0": 0, "1": 29, "5": 30, "10": 30, "20": 30, "30": 31, "40": 31, "50": 31, "100": 35, "150": 36, "200": 36, "250": 41, "300": 44, "350": 48, "400": 51, "450": 57, "500": 59}, "monotone": true}
+{"sbg": {"predicted_additions": 0.0, "predicted_share": 1.0, "error_pp": 40.67796610169492}, "goel_okumoto": {"predicted_additions": 24.247208325996105, "predicted_share": 0.5907451336343037, "error_pp": -0.24752053487471226}, "musa_okumoto": {"predicted_additions": 24.242425042146873, "predicted_share": 0.5907928308994767, "error_pp": -0.24275080835741703}, "none": {"predicted_additions": 0.0, "predicted_share": 1.0, "error_pp": 40.67796610169492}}
+{"B": 500, "seed": 11, "ci95_error_pp": {"sbg": [-40.669258368575655, 48.84950096069362, 490], "goel_okumoto": [-15.517494218208013, 38.724641852192185, 500], "musa_okumoto": [-14.289314820869054, 39.999290088710396, 500], "none": [0.0, 75.78947368421053, 500]}, "ci95_abs_error_minus_sbg": {"goel_okumoto": [-55.521092732978154, 3.5857890052172414, 490], "musa_okumoto": [-55.520266264069846, 3.602207975586385, 490], "none": [-15.092779544256382, 63.86644411639996, 490]}, "half_width_pp": {"sbg": 44.759379664634636, "goel_okumoto": 27.1210680352001, "musa_okumoto": 27.144302454789724, "none": 37.89473684210527}, "projected_full_half_width_pp": {"sbg": 20.812688790607595, "goel_okumoto": 12.611040477209944, "musa_okumoto": 12.621844262869452, "none": 17.620694714852608}}
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:121: RuntimeWarning: overflow encountered in exp
+  p = np.exp(theta)
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:140: RuntimeWarning: invalid value encountered in scalar multiply
+  return a * b * np.exp(-b * t)
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:114: RuntimeWarning: overflow encountered in exp
+  return np.exp(special.betaln(a, b + j) - special.betaln(a, b))
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:144: RuntimeWarning: invalid value encountered in scalar divide
+  return np.log1p(lam * th * t) / th
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:144: RuntimeWarning: overflow encountered in scalar multiply
+  return np.log1p(lam * th * t) / th
+<workspace>/projects/study-297/scripts/../src/pbt_budget.py:173: RuntimeWarning: invalid value encountered in scalar divide
+  return float(at_risk * (1 - s_h / s_c)), fit

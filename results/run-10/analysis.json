@@ -1,0 +1,1251 @@
+{
+ "amendment": 6,
+ "run": "run-10",
+ "T1_trace": {
+  "per_id": {
+   "10": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "18": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "22": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "109": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 1,
+    "test_hits_total": 581,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "117": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "strategy module (hypothesis.py)"
+   },
+   "146": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "151": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "234": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "258": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "272": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "299": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "305": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "307": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": "function bodies outside it"
+   },
+   "308": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "324": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "330": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "332": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "335": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "368": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "375": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "388": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "400": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "401": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "415": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "422": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": "import-time code outside it"
+   },
+   "425": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "435": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "448": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "459": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "460": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "471": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "496": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "504": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "507": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "508": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "526": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "544": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "548": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "597": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "605": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "612": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "618": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "625": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "639": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   },
+   "700": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "718": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": "function bodies outside it"
+   },
+   "722": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "780": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "799": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "818": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "834": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "839": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "845": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "872": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "889": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "897": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "898": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "926": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "934": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "947": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "948": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "950": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 1,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "999": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1000": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": "function bodies outside it"
+   },
+   "1008": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "function bodies outside it"
+   },
+   "1013": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1031": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1034": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1046": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1052": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1061": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1074": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1078": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": "function bodies outside it"
+   },
+   "1080": {
+    "sessions": 1,
+    "valid": 1,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 1,
+    "module_loaded": 1,
+    "same_as_run9": 1,
+    "group": null
+   },
+   "1083": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 20,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "import-time code outside it"
+   }
+  },
+  "by_group": {
+   "null": {
+    "ids": 49,
+    "line_ran_at_import": 12,
+    "line_ran_in_test": 1,
+    "line_never_ran": 36
+   },
+   "function bodies outside it": {
+    "ids": 16,
+    "line_ran_at_import": 2,
+    "line_ran_in_test": 0,
+    "line_never_ran": 14
+   },
+   "strategy module (hypothesis.py)": {
+    "ids": 1,
+    "line_ran_at_import": 0,
+    "line_ran_in_test": 0,
+    "line_never_ran": 1
+   },
+   "import-time code outside it": {
+    "ids": 9,
+    "line_ran_at_import": 8,
+    "line_ran_in_test": 0,
+    "line_never_ran": 1
+   }
+  },
+  "sessions": 474,
+  "valid": 474,
+  "file_is_mutant": 474,
+  "module_loaded": 474,
+  "same_as_run9": 474,
+  "late_only_21": {
+   "ids": 21,
+   "line_ran_in_test_any": 0,
+   "line_ran_at_import_any": 10,
+   "line_never_ran": 11
+  },
+  "id_117": {
+   "sessions": 20,
+   "valid": 20,
+   "import_hit": 0,
+   "test_hit": 0,
+   "test_hits_total": 0,
+   "file_is_mutant": 20,
+   "module_loaded": 20,
+   "same_as_run9": 20,
+   "group": "strategy module (hypothesis.py)"
+  }
+ },
+ "T2_control": {
+  "valid_pairs": 20,
+  "a_both": 8,
+  "b_mutant_only": 12,
+  "c_wt_only": 0,
+  "d_neither": 0,
+  "identical": 0,
+  "excess_pct": 60.0,
+  "ci95_pct": [
+   33.26,
+   78.12
+  ],
+  "attributable": true,
+  "mutant_fails": 20,
+  "mutant_found_at_values": [
+   1
+  ],
+  "passes": true
+ },
+ "A_audit": {
+  "hpack": {
+   "sessions": 300,
+   "valid": 300,
+   "tests": {
+    "test/test_encode_decode.py::TestEncodingProperties::test_decode_either_succeeds_or_raises_error": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_encode_decode.py::TestEncodingProperties::test_decode_fails_for_invalid_prefixes": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_encode_decode.py::TestEncodingProperties::test_encode_decode_round_trips": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_encode_decode.py::TestEncodingProperties::test_encode_fails_for_invalid_prefixes": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_encode_decode.py::TestEncodingProperties::test_encode_fails_for_negative_integers": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_encode_decode.py::TestEncodingProperties::test_encode_positive_integer_always_valid": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_hpack.py::TestDictToIterable::test_ordering": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "test/test_huffman.py::TestHuffmanDecoder::test_huffman_decoder_properly_handles_all_bytestrings": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    }
+   }
+  },
+  "hyperlink": {
+   "sessions": 300,
+   "valid": 300,
+   "tests": {
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": {
+     "failures": 11,
+     "sessions": 300,
+     "rate_pct": 3.67,
+     "wilson_95_pct": [
+      2.06,
+      6.45
+     ],
+     "failures_within_100": 1,
+     "fails_on_unmutated": true
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_encoded_urls": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_long_idn_punycode": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_ascii": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostname_labels_valid_idn": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn_nolead": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_idna_text_min_max": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_idna_text_valid": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_paths": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_port_numbers_bounds": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    },
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_port_numbers_bounds_allow_zero": {
+     "failures": 0,
+     "sessions": 300,
+     "rate_pct": 0.0,
+     "wilson_95_pct": [
+      0.0,
+      1.26
+     ],
+     "failures_within_100": 0,
+     "fails_on_unmutated": false
+    }
+   }
+  }
+ },
+ "E_endpoint": {
+  "E": 3,
+  "of": 25,
+  "unrun": 0,
+  "per_test": [
+   {
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "late_finds": 3,
+    "status": "fails",
+    "failures": 11,
+    "sessions": 300,
+    "wilson_95_pct": [
+     2.06,
+     6.45
+    ]
+   },
+   {
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "late_finds": 22,
+    "status": "no failure",
+    "failures": 0,
+    "sessions": 300,
+    "wilson_95_pct": [
+     0.0,
+     1.26
+    ]
+   }
+  ]
+ },
+ "C_paired": {
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": {
+   "146": {
+    "valid_pairs": 20,
+    "a_both": 1,
+    "b_mutant_only": 0,
+    "c_wt_only": 0,
+    "d_neither": 19,
+    "identical": 20,
+    "excess_pct": 0.0,
+    "ci95_pct": [
+     -17.05,
+     17.05
+    ],
+    "attributable": false
+   },
+   "605": {
+    "valid_pairs": 20,
+    "a_both": 1,
+    "b_mutant_only": 0,
+    "c_wt_only": 0,
+    "d_neither": 19,
+    "identical": 20,
+    "excess_pct": 0.0,
+    "ci95_pct": [
+     -17.05,
+     17.05
+    ],
+    "attributable": false
+   },
+   "718": {
+    "valid_pairs": 20,
+    "a_both": 0,
+    "b_mutant_only": 0,
+    "c_wt_only": 0,
+    "d_neither": 20,
+    "identical": 20,
+    "excess_pct": 0.0,
+    "ci95_pct": [
+     -16.11,
+     16.11
+    ],
+    "attributable": false
+   }
+  },
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls#summary": {
+   "ids": 3,
+   "attributable": 0
+  }
+ },
+ "failure_handling": {
+  "sessions": 1234,
+  "not_valid": 0,
+  "not_valid_share_pct": 0.0,
+  "over_5pct": false,
+  "by_phase": {
+   "trace": 0,
+   "control": 0,
+   "audit": 0,
+   "paired": 0
+  }
+ },
+ "inputs_sha256": {
+  "sessions": "b230aca8e8ffcfaf4702c1373fe783de79c8f3919bddcd9ec3c00652b6f0be81",
+  "run9_sessions": "87c392b88233a538931591a868cb5fd02b96ad0990c9c25a8fd4d47080460065"
+ }
+}

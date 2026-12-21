@@ -1,0 +1,1032 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-6.md",
+ "compared_against": "results/run-10",
+ "environment": "fresh venvs, uv cache off (UV_NO_CACHE=1, --no-cache): environment/a3/.venv-rerun-a6 from environment/a3/freeze.txt (uv pip install --no-deps), environment/.venv-rerun-a6 from environment/uv.lock (uv sync --frozen); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; pytest cache provider off; example database off through scripts/a3_profile.py; a fresh project copy per session",
+ "versions_in_fresh_venv": [
+  "2.10",
+  "6.123.4",
+  "3.12.13"
+ ],
+ "pinned_versions_match": true,
+ "started": "2026-12-11T04:40:01+0530",
+ "finished": "2026-12-11T04:41:06+0530",
+ "commands": [
+  "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+  "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a6",
+  "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a6/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+  "uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- python3 validate/rerun_clean_a6.py",
+  "mutant arm: <fresh a3 venv>/bin/python -B validate/a3_mutant_driver.py <copy> <file> <local>",
+  "per session: <fresh a3 venv>/bin/python -B -m pytest -p a3_profile [-p a6_trace] -p no:cacheprovider -q -o addopts= --hypothesis-show-statistics --hypothesis-seed=<row seed> <row's PBT node ids>",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a6/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment6.py --run run-10-analysis-rerun"
+ ],
+ "build": {
+  "ok": true,
+  "fresh_freeze_equals_freeze_txt": true,
+  "steps": [
+   {
+    "cmd": "git -C cache/src/saviravi__hypothesis rev-parse HEAD",
+    "rc": 0,
+    "head": "67bd0b83fb79dfd3bbf0a7958d8d966deced819c"
+   },
+   {
+    "cmd": "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a6",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a6\nActivate with: source <workspace>/projects/study-297/environment/a3/.venv-rerun-a6/bin/activate\n"
+   },
+   {
+    "cmd": "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a6/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using Python 3.12.13 environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a6\nResolved 16 packages in 1.91s\n   Building hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n   Building mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n   Building glob2==0.7\n      Built mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n      Built hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n      Built glob2==0.7\nPrepared 16 packages in 873ms\nInstalled 16 packages in 1.79s\n + attrs==25.1.0\n + click==8.1.7\n + glob2==0.7\n + hypothesis==6.123.4 (from file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python)\n + idna==2.10\n + iniconfig==2.0.0\n + junit-xml==1.9\n + mutmut==2.5.1 (from file://<workspace>/cache/src/saviravi__mutmut)\n + packaging==24.1\n + parso==0.8.4\n + pluggy==1.5.0\n + pony==0.7.19\n + pytest==8.3.3\n + six==1.17.0\n + sortedcontainers==2.4.0\n + toml==0.10.2\n"
+   },
+   {
+    "cmd": "uv sync --frozen --no-cache --python 3.12",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: .venv-rerun-a6\nDownloading pygments (1.2MiB)\nDownloading pandas (10.8MiB)\nDownloading scipy (21.4MiB)\nDownloading numpy (4.8MiB)\n Downloaded pygments\n Downloaded numpy\n Downloaded pandas\n Downloaded scipy\nPrepared 11 packages in 2.61s\nInstalled 11 packages in 1.24s\n + iniconfig==2.3.1\n + numpy==2.2.6\n + packaging==26.4\n + pandas==2.2.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==8.4.2\n + python-dateutil==4.0.0\n + pytz==2026.6\n + scipy==1.15.3\n + tzdata==2026.6\n"
+   }
+  ]
+ },
+ "sessions": {
+  "drawn_with": "random.Random(6).sample(sorted names of the valid run-10 sessions, 30)",
+  "population": 1234,
+  "drawn": [
+   "trace-m00948-j14",
+   "audit-hpack-k166",
+   "trace-m00471-j14",
+   "audit-hyperlink-k236",
+   "audit-hpack-k076",
+   "audit-hpack-k001",
+   "audit-hpack-k299",
+   "trace-m01008-j17",
+   "trace-m00460-j04",
+   "trace-m00018-j04",
+   "paired-hyperlink-test_decoded_urls-mutant-m00146-j15",
+   "audit-hpack-k045",
+   "audit-hyperlink-k259",
+   "trace-m00496-j02",
+   "audit-hyperlink-k106",
+   "trace-m00308-j18",
+   "trace-m00639-j15",
+   "trace-m00639-j17",
+   "audit-hpack-k193",
+   "audit-hyperlink-k096",
+   "trace-m00898-j15",
+   "trace-m00834-j20",
+   "audit-hyperlink-k244",
+   "audit-hpack-k181",
+   "trace-m00324-j20",
+   "paired-hyperlink-test_decoded_urls-mutant-m00718-j08",
+   "audit-hpack-k191",
+   "paired-hyperlink-test_decoded_urls-wt-m00718-j02",
+   "trace-m00308-j10",
+   "audit-hyperlink-k213"
+  ],
+  "by_phase": {
+   "trace": 13,
+   "audit": 14,
+   "paired": 3
+  },
+  "workers": 6,
+  "pbt_results_compared": 166,
+  "traced_sessions": 13,
+  "matched_count": 30,
+  "matched": true,
+  "results": [
+   {
+    "name": "trace-m00948-j14",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 948,
+    "pair": 14,
+    "seed": 124199196856449,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 2.237,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "f55ae60896f1cc0353fd2ab5e5ebb3753b23ffa7d84c46e8267217bae9c935fe",
+     "file_mutants": 950,
+     "sha256_on_disk": "f55ae60896f1cc0353fd2ab5e5ebb3753b23ffa7d84c46e8267217bae9c935fe"
+    },
+    "trace_run10": {
+     "line": 1974,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "f55ae60896f1cc0353fd2ab5e5ebb3753b23ffa7d84c46e8267217bae9c935fe",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1974,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "f55ae60896f1cc0353fd2ab5e5ebb3753b23ffa7d84c46e8267217bae9c935fe",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k166",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 166,
+    "seed": 266329538649916,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 7.493,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00471-j14",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 471,
+    "pair": 14,
+    "seed": 83265149195746,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 2.199,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "5c70d3ce1d5bb57423c279b012d6694349ac357fc04d4066ecf86ef89f3dfd82",
+     "file_mutants": 950,
+     "sha256_on_disk": "5c70d3ce1d5bb57423c279b012d6694349ac357fc04d4066ecf86ef89f3dfd82"
+    },
+    "trace_run10": {
+     "line": 589,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "5c70d3ce1d5bb57423c279b012d6694349ac357fc04d4066ecf86ef89f3dfd82",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 589,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "5c70d3ce1d5bb57423c279b012d6694349ac357fc04d4066ecf86ef89f3dfd82",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k236",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 236,
+    "seed": 154058276035145,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 21.624,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k076",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 76,
+    "seed": 202113332294049,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 7.36,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k001",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 1,
+    "seed": 199775572423448,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 7.555,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k299",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 299,
+    "seed": 104467500290063,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 8.629,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m01008-j17",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 1008,
+    "pair": 17,
+    "seed": 63735859436506,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 2.675,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "794c22006819d9d55cc3b2624b30720362f7dd9a8f04b51125fde9c4a7fd42a4",
+     "file_mutants": 950,
+     "sha256_on_disk": "794c22006819d9d55cc3b2624b30720362f7dd9a8f04b51125fde9c4a7fd42a4"
+    },
+    "trace_run10": {
+     "line": 2231,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "794c22006819d9d55cc3b2624b30720362f7dd9a8f04b51125fde9c4a7fd42a4",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 2231,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "794c22006819d9d55cc3b2624b30720362f7dd9a8f04b51125fde9c4a7fd42a4",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "trace-m00460-j04",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 460,
+    "pair": 4,
+    "seed": 180232150488445,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 4.033,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8543638b3a21076f303e26f09e0695a332668bae30c01a7b5e3727d1cd9d1acb",
+     "file_mutants": 950,
+     "sha256_on_disk": "8543638b3a21076f303e26f09e0695a332668bae30c01a7b5e3727d1cd9d1acb"
+    },
+    "trace_run10": {
+     "line": 557,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8543638b3a21076f303e26f09e0695a332668bae30c01a7b5e3727d1cd9d1acb",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 557,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8543638b3a21076f303e26f09e0695a332668bae30c01a7b5e3727d1cd9d1acb",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "trace-m00018-j04",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 18,
+    "pair": 4,
+    "seed": 116533007719722,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 3.83,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "0b5351ed2685f240114d9f364edeb0ae9ae5ed474486010c8f8a4a44fb3f01e1",
+     "file_mutants": 25,
+     "sha256_on_disk": "0b5351ed2685f240114d9f364edeb0ae9ae5ed474486010c8f8a4a44fb3f01e1"
+    },
+    "trace_run10": {
+     "line": 35,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "0b5351ed2685f240114d9f364edeb0ae9ae5ed474486010c8f8a4a44fb3f01e1",
+     "modules_from_path": [
+      "hyperlink._socket"
+     ]
+    },
+    "trace_rerun": {
+     "line": 35,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "0b5351ed2685f240114d9f364edeb0ae9ae5ed474486010c8f8a4a44fb3f01e1",
+     "modules_from_path": [
+      "hyperlink._socket"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-hyperlink-test_decoded_urls-mutant-m00146-j15",
+    "phase": "paired",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 146,
+    "pair": 15,
+    "seed": 195843875185108,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 5.6,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8b8223447dd823cc868c58a88ae71b28e3a3f125c1b0a1ffeb6194b1cd6dd2cd",
+     "file_mutants": 950,
+     "sha256_on_disk": "8b8223447dd823cc868c58a88ae71b28e3a3f125c1b0a1ffeb6194b1cd6dd2cd"
+    },
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k045",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 45,
+    "seed": 160220623768165,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 9.477,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k259",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 259,
+    "seed": 256044399413984,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 24.999,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00496-j02",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 496,
+    "pair": 2,
+    "seed": 167879108428833,
+    "rc": 1,
+    "rc_run10": 1,
+    "timed_out": false,
+    "seconds": 2.145,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8ce778ac461b6681361947e2daa9083cc10c5855ac10e072a432b1dc994ffacf",
+     "file_mutants": 950,
+     "sha256_on_disk": "8ce778ac461b6681361947e2daa9083cc10c5855ac10e072a432b1dc994ffacf"
+    },
+    "trace_run10": {
+     "line": 664,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8ce778ac461b6681361947e2daa9083cc10c5855ac10e072a432b1dc994ffacf",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 664,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8ce778ac461b6681361947e2daa9083cc10c5855ac10e072a432b1dc994ffacf",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k106",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 106,
+    "seed": 247498217669103,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 24.526,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00308-j18",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 308,
+    "pair": 18,
+    "seed": 102774732952029,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 3.272,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "file_mutants": 950,
+     "sha256_on_disk": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce"
+    },
+    "trace_run10": {
+     "line": 352,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 352,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "trace-m00639-j15",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 639,
+    "pair": 15,
+    "seed": 158507053446926,
+    "rc": 1,
+    "rc_run10": 1,
+    "timed_out": false,
+    "seconds": 2.237,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "file_mutants": 950,
+     "sha256_on_disk": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308"
+    },
+    "trace_run10": {
+     "line": 1072,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1072,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "trace-m00639-j17",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 639,
+    "pair": 17,
+    "seed": 18048808703551,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 3.835,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "file_mutants": 950,
+     "sha256_on_disk": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308"
+    },
+    "trace_run10": {
+     "line": 1072,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1072,
+     "hits_import": 1,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "cf1beeb48a4d34b7ebb7d2b678ece63acfa9e1fd56df1dffe69fdb5f209d7308",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k193",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 193,
+    "seed": 229379836196374,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 11.011,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k096",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 96,
+    "seed": 26372970618373,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 24.384,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00898-j15",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 898,
+    "pair": 15,
+    "seed": 179722223651569,
+    "rc": 1,
+    "rc_run10": 1,
+    "timed_out": false,
+    "seconds": 2.399,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "070dcc57711f9c3021cf9014b461b7e864c508b0bbb2e00ca21cd7490e15ed50",
+     "file_mutants": 950,
+     "sha256_on_disk": "070dcc57711f9c3021cf9014b461b7e864c508b0bbb2e00ca21cd7490e15ed50"
+    },
+    "trace_run10": {
+     "line": 1809,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "070dcc57711f9c3021cf9014b461b7e864c508b0bbb2e00ca21cd7490e15ed50",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1809,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "070dcc57711f9c3021cf9014b461b7e864c508b0bbb2e00ca21cd7490e15ed50",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "trace-m00834-j20",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 834,
+    "pair": 20,
+    "seed": 165513244392216,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 4.032,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "6e4ad5219d0190a9fc68c05d050226b806bc0ecd463da7fb55009598eaef8ee0",
+     "file_mutants": 950,
+     "sha256_on_disk": "6e4ad5219d0190a9fc68c05d050226b806bc0ecd463da7fb55009598eaef8ee0"
+    },
+    "trace_run10": {
+     "line": 1634,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "6e4ad5219d0190a9fc68c05d050226b806bc0ecd463da7fb55009598eaef8ee0",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 1634,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "6e4ad5219d0190a9fc68c05d050226b806bc0ecd463da7fb55009598eaef8ee0",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k244",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 244,
+    "seed": 216079795120849,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 21.888,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k181",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 181,
+    "seed": 173265697467723,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 10.121,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00324-j20",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 324,
+    "pair": 20,
+    "seed": 115590483415819,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 4.019,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "0cd8d03fe5f91cc4f269aa15ba7d221c320bbb5f7e1b042c5b0979bc2e4b39d8",
+     "file_mutants": 950,
+     "sha256_on_disk": "0cd8d03fe5f91cc4f269aa15ba7d221c320bbb5f7e1b042c5b0979bc2e4b39d8"
+    },
+    "trace_run10": {
+     "line": 382,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "0cd8d03fe5f91cc4f269aa15ba7d221c320bbb5f7e1b042c5b0979bc2e4b39d8",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 382,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "0cd8d03fe5f91cc4f269aa15ba7d221c320bbb5f7e1b042c5b0979bc2e4b39d8",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "paired-hyperlink-test_decoded_urls-mutant-m00718-j08",
+    "phase": "paired",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 718,
+    "pair": 8,
+    "seed": 117664470236757,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 5.202,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "bad3144debbc24561e1809055f3a0be7ccdf5752abcce9c1a4bde357dfc2ea08",
+     "file_mutants": 950,
+     "sha256_on_disk": "bad3144debbc24561e1809055f3a0be7ccdf5752abcce9c1a4bde357dfc2ea08"
+    },
+    "matched": true
+   },
+   {
+    "name": "audit-hpack-k191",
+    "phase": "audit",
+    "project": "hpack",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 191,
+    "seed": 187863350035185,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 8.798,
+    "pbts": 9,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "paired-hyperlink-test_decoded_urls-wt-m00718-j02",
+    "phase": "paired",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": 718,
+    "pair": 2,
+    "seed": 120585407834592,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 5.258,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   },
+   {
+    "name": "trace-m00308-j10",
+    "phase": "trace",
+    "project": "hyperlink",
+    "arm": "mutant",
+    "mutation": 308,
+    "pair": 10,
+    "seed": 205804370726132,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 3.626,
+    "pbts": 1,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "mutant_sha256_matches_run_meta": true,
+    "mutant_write": {
+     "sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "file_mutants": 950,
+     "sha256_on_disk": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce"
+    },
+    "trace_run10": {
+     "line": 352,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "trace_rerun": {
+     "line": 352,
+     "hits_import": 0,
+     "hits_test": 0,
+     "tests_called": 1,
+     "file_sha256": "8f1370d4250a6e4a79e85c0cd98b107112efc3dce9a5dc2cffa1a7ebb65ff3ce",
+     "modules_from_path": [
+      "hyperlink._url"
+     ]
+    },
+    "matched_trace": true,
+    "matched": true
+   },
+   {
+    "name": "audit-hyperlink-k213",
+    "phase": "audit",
+    "project": "hyperlink",
+    "arm": "wt",
+    "mutation": null,
+    "pair": 213,
+    "seed": 195202822895220,
+    "rc": 0,
+    "rc_run10": 0,
+    "timed_out": false,
+    "seconds": 13.401,
+    "pbts": 13,
+    "test_file_sha256_matches_receipt": true,
+    "matched_stats": true,
+    "differing_pbts": [],
+    "matched": true
+   }
+  ]
+ },
+ "analysis": {
+  "exit_code": 0,
+  "seconds": 1.154,
+  "out": "results/run-10-analysis-rerun/analysis.json",
+  "inputs_copied_byte_equal": {
+   "sessions.jsonl": true,
+   "run-meta.json": true
+  },
+  "values_compared": 941,
+  "matched": true,
+  "differences": []
+ },
+ "compared": [
+  "sessions: totalcalls, validcount, foundidx of every PBT in 30 drawn run-10 sessions; for traced sessions line, hits_import, hits_test, tests_called, file_sha256 and modules_from_path; test file sha256; mutated file sha256",
+  "analysis: every value of results/run-10/analysis.json"
+ ],
+ "excluded_fields": [
+  "per-test time and session seconds (AMENDMENT-6: times are not compared)",
+  "the traced file's absolute path (a different copy per session)",
+  "pytest exit code recorded, not compared"
+ ],
+ "tolerances": {
+  "sessions": "exact",
+  "trace hit counts": "exact",
+  "analysis": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

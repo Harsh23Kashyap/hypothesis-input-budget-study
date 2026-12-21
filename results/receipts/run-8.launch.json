@@ -1,0 +1,8 @@
+{
+ "run": "run-8",
+ "cwd": "<workspace>/toolkit",
+ "command": "PRT_HEAVY_GB=3 python3 -m prt heavy -- -- <workspace>/projects/study-297/environment/a3/.venv/bin/python -B <workspace>/projects/study-297/scripts/run_amendment4.py --run run-8 --sessions 400 --workers 6",
+ "pid": 70804,
+ "launched": "2026-12-10T14:22:24+0530",
+ "log": "validate/run-8.log"
+}

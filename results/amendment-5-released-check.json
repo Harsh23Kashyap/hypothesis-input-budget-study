@@ -1,0 +1,412 @@
+{
+ "label": "authored diagnostic, post hoc, released-output replay plus run-8 sessions; written before AMENDMENT-5 was sealed",
+ "inputs": {
+  "sweep": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "run-8 sessions": "d95caafef61ebf409732254de1b5fef9dd02b0fb253764e4fcc5162f9ac37bfa",
+  "mutant locations": "45d71e64d92ede497f1ca6ac9477344a93d2a8fc1972db368605fa15fb660b60"
+ },
+ "find_rule": "status == Killed and foundidx recorded; found_at = foundidx + 1 (the notebook rule)",
+ "kill_rate": {
+  "released": {
+   "n": 75,
+   "found": 26,
+   "rate_pct": 34.67,
+   "wilson95": [
+    24.88,
+    45.95
+   ],
+   "minus_unmutated_pp": 10.42,
+   "minus_unmutated_ci95": [
+    -0.33,
+    22.37
+   ],
+   "fisher_p_two_sided": 0.06308110702460801
+  },
+  "killed_status_without_index": [
+   109,
+   146,
+   508,
+   605
+  ],
+  "unmutated_run8": {
+   "n": 400,
+   "failed": 97,
+   "rate_pct": 24.25,
+   "wilson95": [
+    20.31,
+    28.68
+   ]
+  }
+ },
+ "found_at": {
+  "released_finds": [
+   67,
+   85,
+   89,
+   103,
+   127,
+   204,
+   225,
+   226,
+   259,
+   264,
+   266,
+   305,
+   314,
+   334,
+   334,
+   358,
+   376,
+   389,
+   403,
+   412,
+   421,
+   428,
+   434,
+   436,
+   458,
+   475
+  ],
+  "released_median": 324.0,
+  "released_after_100": 23,
+  "released_n": 26,
+  "unmutated_median": 258.0,
+  "unmutated_after_100": 87,
+  "unmutated_n": 97,
+  "ks_all": {
+   "statistic": 0.1994,
+   "p": 0.3352,
+   "samples": [
+    26,
+    97
+   ]
+  },
+  "ks_late_only_vs_unmutated_after_100": {
+   "statistic": 0.3218,
+   "p": 0.0461,
+   "samples": [
+    21,
+    87
+   ]
+  }
+ },
+ "late_finds": {
+  "hyperlink_late": 24,
+  "idn_earliest": 22,
+  "only_idn": 21,
+  "only_idn_ids": [
+   18,
+   117,
+   258,
+   308,
+   324,
+   375,
+   388,
+   401,
+   415,
+   460,
+   471,
+   496,
+   597,
+   618,
+   625,
+   639,
+   834,
+   898,
+   948,
+   1008,
+   1083
+  ]
+ },
+ "location": {
+  "groups": {
+   "strategy module (hypothesis.py)": {
+    "n": 2,
+    "found": 1,
+    "rate_pct": 50.0,
+    "wilson95": [
+     9.45,
+     90.55
+    ],
+    "minus_unmutated_pp": 25.75,
+    "minus_unmutated_ci95": [
+     -15.04,
+     66.49
+    ],
+    "fisher_p_two_sided": 0.4285926973610749
+   },
+   "import-time code outside it": {
+    "n": 20,
+    "found": 9,
+    "rate_pct": 45.0,
+    "wilson95": [
+     25.82,
+     65.79
+    ],
+    "minus_unmutated_pp": 20.75,
+    "minus_unmutated_ci95": [
+     1.07,
+     41.91
+    ],
+    "fisher_p_two_sided": 0.06019067470033315
+   },
+   "function bodies outside it": {
+    "n": 53,
+    "found": 16,
+    "rate_pct": 30.19,
+    "wilson95": [
+     19.52,
+     43.54
+    ],
+    "minus_unmutated_pp": 5.94,
+    "minus_unmutated_ci95": [
+     -5.61,
+     19.86
+    ],
+    "fisher_p_two_sided": 0.39797064209464295
+   }
+  },
+  "late_only_idn_by_group": {
+   "strategy module (hypothesis.py)": 1,
+   "import-time code outside it": 8,
+   "function bodies outside it": 12
+  },
+  "rule": "strategy module = src/hyperlink/hypothesis.py, which holds hostnames() and every function it calls; import-time = a module-level or class-body line elsewhere; function bodies = a line inside a def elsewhere. hostnames(), hostname_labels(), idna_text() and idna_characters() call no hyperlink function outside hypothesis.py (read from the source at ec7d1726), so a function-body mutant elsewhere is not on the test's call path."
+ },
+ "finds": [
+  {
+   "mutation": 18,
+   "found_at": 266,
+   "file": "src/hyperlink/_socket.py",
+   "line": 35,
+   "function": "inet_pton",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 117,
+   "found_at": 334,
+   "file": "src/hyperlink/hypothesis.py",
+   "line": 245,
+   "function": "hostnames",
+   "group": "strategy module (hypothesis.py)",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 258,
+   "found_at": 475,
+   "file": "src/hyperlink/_url.py",
+   "line": 232,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 307,
+   "found_at": 67,
+   "file": "src/hyperlink/_url.py",
+   "line": 352,
+   "function": "_encode_query_key",
+   "group": "function bodies outside it",
+   "late_only_via_idn": false
+  },
+  {
+   "mutation": 308,
+   "found_at": 314,
+   "file": "src/hyperlink/_url.py",
+   "line": 352,
+   "function": "_encode_query_key",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 324,
+   "found_at": 264,
+   "file": "src/hyperlink/_url.py",
+   "line": 382,
+   "function": "_encode_fragment_part",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 375,
+   "found_at": 403,
+   "file": "src/hyperlink/_url.py",
+   "line": 430,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 388,
+   "found_at": 412,
+   "file": "src/hyperlink/_url.py",
+   "line": 437,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 401,
+   "found_at": 358,
+   "file": "src/hyperlink/_url.py",
+   "line": 443,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 415,
+   "found_at": 421,
+   "file": "src/hyperlink/_url.py",
+   "line": 451,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 422,
+   "found_at": 89,
+   "file": "src/hyperlink/_url.py",
+   "line": 461,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": false
+  },
+  {
+   "mutation": 460,
+   "found_at": 434,
+   "file": "src/hyperlink/_url.py",
+   "line": 557,
+   "function": "scheme_uses_netloc",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 471,
+   "found_at": 226,
+   "file": "src/hyperlink/_url.py",
+   "line": 589,
+   "function": "_typecheck",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 496,
+   "found_at": 458,
+   "file": "src/hyperlink/_url.py",
+   "line": 664,
+   "function": "_decode_query_key",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 597,
+   "found_at": 376,
+   "file": "src/hyperlink/_url.py",
+   "line": 1031,
+   "function": "URL.__init__",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 618,
+   "found_at": 259,
+   "file": "src/hyperlink/_url.py",
+   "line": 1046,
+   "function": "URL.__init__",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 625,
+   "found_at": 389,
+   "file": "src/hyperlink/_url.py",
+   "line": 1055,
+   "function": "URL.__init__",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 639,
+   "found_at": 428,
+   "file": "src/hyperlink/_url.py",
+   "line": 1072,
+   "function": "URL",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 718,
+   "found_at": 103,
+   "file": "src/hyperlink/_url.py",
+   "line": 1397,
+   "function": "URL.from_text",
+   "group": "function bodies outside it",
+   "late_only_via_idn": false
+  },
+  {
+   "mutation": 834,
+   "found_at": 436,
+   "file": "src/hyperlink/_url.py",
+   "line": 1634,
+   "function": "URL.click",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 898,
+   "found_at": 225,
+   "file": "src/hyperlink/_url.py",
+   "line": 1809,
+   "function": "URL.to_text",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 948,
+   "found_at": 334,
+   "file": "src/hyperlink/_url.py",
+   "line": 1974,
+   "function": "URL.remove",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 1000,
+   "found_at": 127,
+   "file": "src/hyperlink/_url.py",
+   "line": 2218,
+   "function": "DecodedURL.fragment",
+   "group": "function bodies outside it",
+   "late_only_via_idn": false
+  },
+  {
+   "mutation": 1008,
+   "found_at": 305,
+   "file": "src/hyperlink/_url.py",
+   "line": 2231,
+   "function": "DecodedURL.userinfo",
+   "group": "function bodies outside it",
+   "late_only_via_idn": true
+  },
+  {
+   "mutation": 1078,
+   "found_at": 85,
+   "file": "src/hyperlink/_url.py",
+   "line": 2417,
+   "function": "DecodedURL.__dir__",
+   "group": "function bodies outside it",
+   "late_only_via_idn": false
+  },
+  {
+   "mutation": 1083,
+   "found_at": 204,
+   "file": "src/hyperlink/_url.py",
+   "line": 2429,
+   "function": "<module>",
+   "group": "import-time code outside it",
+   "late_only_via_idn": true
+  }
+ ]
+}

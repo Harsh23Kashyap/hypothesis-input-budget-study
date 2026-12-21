@@ -1,0 +1,11 @@
+{
+ "label": "amendment-8",
+ "sealed_at": "2026-12-12T01:39:40+0530",
+ "files": {
+  "AMENDMENT-8.md": "45a629872c99507dec84b242bff528ad71a1accec6d5437772e4c9a669ac1942",
+  "scripts/a8_profile.py": "3ed8fd98f63d7e703dc6d59b72968b0f8c46ae2f44566a5ccc91902aa6b492bf",
+  "scripts/analyze_amendment8.py": "82c347d94fda1f298d084be58e742349adc147862b859be9076482a82771cf8f",
+  "scripts/run_amendment8.py": "7fd9b4f7fc92a4d21407863ffefe568e3f3068ca32ae3be0ee588e9341864fb6",
+  "tests/test_amendment8.py": "4e2608bbfcfa1c8cae1793a354267d77835fcfc436aafc978c2fdf32b60d7f6c"
+ }
+}

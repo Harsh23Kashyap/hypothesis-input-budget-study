@@ -1,0 +1,984 @@
+{
+ "label": "clean rerun supplement",
+ "amendment": "AMENDMENT-7.md",
+ "compared_against": "results/run-11",
+ "why": "the sealed random.Random(7) draw of 30 sessions contained no control and no repro session",
+ "environment": "environment/a3/.venv-rerun-a7 (built fresh by validate/rerun_clean_a7.py, uv cache off); a fresh project copy per session",
+ "versions_in_fresh_venv": [
+  "2.10",
+  "6.123.4",
+  "3.12.13"
+ ],
+ "started": "2026-12-11T13:16:59+0530",
+ "finished": "2026-12-11T13:17:23+0530",
+ "command": "cd toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- python3 validate/rerun_controls_a7.py",
+ "sessions": 23,
+ "by_phase": {
+  "control": 20,
+  "repro": 3
+ },
+ "matched_count": 23,
+ "control_test_time_hits_positive": 20,
+ "hostnames_matched": 23,
+ "tolerances": "exact",
+ "matched": true,
+ "results": [
+  {
+   "name": "control-trace-j01",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 1,
+   "seed": 248237254313776,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.05,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j02",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 2,
+   "seed": 274723222854918,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.061,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j03",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 3,
+   "seed": 187281862763260,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.018,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j04",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 4,
+   "seed": 130686108761239,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.046,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j05",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 5,
+   "seed": 63818702457530,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.032,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j06",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 6,
+   "seed": 197971143894237,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.168,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j07",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 7,
+   "seed": 181532900220162,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.816,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j08",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 8,
+   "seed": 1224842793266,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.904,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j09",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 9,
+   "seed": 152762837087610,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.844,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j10",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 10,
+   "seed": 123031964419724,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.887,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j11",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 11,
+   "seed": 138481700827048,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 5.039,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j12",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 12,
+   "seed": 187699859993345,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.962,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j13",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 13,
+   "seed": 23488914395720,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.898,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j14",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 14,
+   "seed": 262920872985901,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.789,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j15",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 15,
+   "seed": 195867594731779,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 5.05,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j16",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 16,
+   "seed": 163163907019950,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 4.986,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j17",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 17,
+   "seed": 98613072493578,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 5.021,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j18",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 18,
+   "seed": 182726846669696,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 5.127,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j19",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 19,
+   "seed": 138580006364754,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 3.353,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "control-trace-j20",
+   "phase": "control",
+   "project": "hyperlink",
+   "arm": "mutant",
+   "mutation": 0,
+   "pair": 20,
+   "seed": 249243513995698,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 3.362,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "mutant_sha256_matches_run_meta": true,
+   "mutant_write": {
+    "applied": 1,
+    "sha256_on_disk": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+   },
+   "trace_run11": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "trace_rerun": {
+    "line": 247,
+    "hits_import": 0,
+    "hits_test": 2,
+    "tests_called": 1,
+    "file_sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d",
+    "modules_from_path": [
+     "hyperlink.hypothesis"
+    ]
+   },
+   "matched_trace": true,
+   "matched": true
+  },
+  {
+   "name": "repro-session-1",
+   "phase": "repro",
+   "project": "hyperlink",
+   "arm": "wt",
+   "mutation": null,
+   "pair": 1,
+   "seed": 38571920305601,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 6.188,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "matched": true
+  },
+  {
+   "name": "repro-session-2",
+   "phase": "repro",
+   "project": "hyperlink",
+   "arm": "wt",
+   "mutation": null,
+   "pair": 2,
+   "seed": 38571920305601,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 6.338,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "matched": true
+  },
+  {
+   "name": "repro-session-3",
+   "phase": "repro",
+   "project": "hyperlink",
+   "arm": "wt",
+   "mutation": null,
+   "pair": 3,
+   "seed": 38571920305601,
+   "rc": 1,
+   "rc_run11": 1,
+   "timed_out": false,
+   "seconds": 6.358,
+   "pbts": 1,
+   "test_file_sha256_matches_receipt": true,
+   "matched_stats": true,
+   "differing_pbts": [],
+   "matched_hostname": true,
+   "matched": true
+  }
+ ]
+}

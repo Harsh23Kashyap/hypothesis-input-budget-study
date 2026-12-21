@@ -1,0 +1,730 @@
+{
+ "validator": "validate/validate_amendment1.py",
+ "amendment": "AMENDMENT-1.md",
+ "supersedes": "results/extension-validation.json",
+ "run": "run-3",
+ "inputs": {
+  "results/run-3/baseline.json": "43300b3ec808d1811ab2d8f86e95e8a336bd7709ade72587894d962a4544e48a",
+  "results/run-3/primary.json": "53e4917f4de5de2bd2af99bb147f4156f04086efe2430c2a6a80cec64e12396c",
+  "results/run-3/secondary.json": "e4cdc2ad60cfe824cc8f899232ea524a7e71e6b54a0d78405c5ed66b4e2ac724",
+  "results/run-3-decision.json": "63e522ded153ad9d4e2e653f4ed388bb7a3e0693c698e4099e9be78c52b1f509",
+  "results/amendment-1-run.json": "9b48c39295ad6ff48c2cb6fcea54b3197a2d91da1e934498d469b3d468cb2fe4",
+  "results/freeze.json": "cd0a1811c245572dc06efeea0396ab3b533960c57fd6bbeebec3f8659c0ecac5",
+  "results/freeze-amendment-1.json": "7202ea9521bc830ded2eebb3f1579b73403d139f7b03e3f2261d000d3552652f",
+  "PROTOCOL.md": "3e72fae7a52fdf43416368a2cdb4a90786ff7dc7c052cb74a00d1e11cf4fc646",
+  "AMENDMENT-1.md": "e8c9edcbe4086c7f79e050b0e77e8f6a0aca86ee14af6b12865849c89d55d4a0",
+  "../../cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "../../cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/tested_detections.csv": "ed80f8c1545ad634248465726b6837b59f4138687d5daed8024edb8af13e80e0"
+ },
+ "independence": "stdlib csv parsing, own likelihoods, own optimiser (grid plus Nelder-Mead plus bounded L-BFGS-B polish, profile likelihood for Goel-Okumoto), own bootstrap; no import of src/ or scripts/",
+ "tolerances": {
+  "identity": 1e-09,
+  "nll_at_reported_params": 1e-06,
+  "optimum_gain": 0.0001,
+  "point_error_pp": 0.01,
+  "per_project_additions": "0.05 absolute or 1% relative",
+  "bootstrap_endpoint_pp": 2.0,
+  "counts": "exact"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sweep sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "detections sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PROTOCOL.md states both input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal intact (every sealed file matches results/freeze.json)",
+   "ok": true,
+   "detail": "changed: []"
+  },
+  {
+   "name": "amendment seal intact (results/freeze-amendment-1.json)",
+   "ok": true,
+   "detail": "changed: []"
+  },
+  {
+   "name": "cohort size 37,247 rows, 37 projects, 3,219 mutations",
+   "ok": true,
+   "detail": "rows 37247, projects 37, mutations 3219"
+  },
+  {
+   "name": "Fig. 24 counts equal the notebook rule at all 17 cutoffs",
+   "ok": true,
+   "detail": "ours {0: 0, 1: 185, 5: 240, 10: 255, 20: 257, 30: 262, 40: 265, 50: 269, 100: 291, 150: 297, 200: 301, 250: 309, 300: 316, 350: 322, 400: 327, 450: 334, 500: 337}"
+  },
+  {
+   "name": "Fig. 24 counts non-decreasing in the report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Fig. 24 shares = count(<= k) / count(<= 500)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rounded shares equal the paper's 55, 76, 86, 96",
+   "ok": true,
+   "detail": "ours {1: 55, 20: 76, 100: 86, 350: 96}"
+  },
+  {
+   "name": "plateau at 500 within 332 to 342",
+   "ok": true,
+   "detail": "337"
+  },
+  {
+   "name": "Table 5 means equal the notebook's saved output (1e-12)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Table 5 means equal the reported baseline (1e-12)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "baseline within_tolerance flag agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint counts 291 / 337 / 46",
+   "ok": true,
+   "detail": "ours 291/337/46"
+  },
+  {
+   "name": "observed share identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sbg: predicted share and error follow from predicted additions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sbg: error matches our independent refit within 0.01 pp",
+   "ok": true,
+   "detail": "report 6.489812, ours 6.489806"
+  },
+  {
+   "name": "goel_okumoto: predicted share and error follow from predicted additions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "goel_okumoto: error matches our independent refit within 0.01 pp",
+   "ok": true,
+   "detail": "report 13.338634, ours 13.338634"
+  },
+  {
+   "name": "musa_okumoto: predicted share and error follow from predicted additions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "musa_okumoto: error matches our independent refit within 0.01 pp",
+   "ok": true,
+   "detail": "report 3.208214, ours 3.208214"
+  },
+  {
+   "name": "none: predicted share and error follow from predicted additions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "none: error matches our independent refit within 0.01 pp",
+   "ok": true,
+   "detail": "report 13.649852, ours 13.649852"
+  },
+  {
+   "name": "sBG: our likelihood at the reported (a, b) equals the reported nll",
+   "ok": true,
+   "detail": "ours 805.412073757 vs 805.412073757"
+  },
+  {
+   "name": "sBG: predicted additions follow from the reported (a, b) and the at-risk count",
+   "ok": true,
+   "detail": "at risk 2927"
+  },
+  {
+   "name": "sBG: reported fit is the optimum (ours not lower by more than 1e-4)",
+   "ok": true,
+   "detail": "ours 805.412073756"
+  },
+  {
+   "name": "GO: our likelihood at the reported (a, b) equals the reported nll",
+   "ok": true,
+   "detail": "ours 33.958508674 vs 33.958508674"
+  },
+  {
+   "name": "GO: predicted additions follow from the reported (a, b)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GO: reported fit is the optimum",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "MO: our likelihood at the reported (lambda, theta) equals the reported nll",
+   "ok": true,
+   "detail": "ours -10.434009813 vs -10.434009813"
+  },
+  {
+   "name": "MO: predicted additions follow from the reported parameters",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "MO: reported fit is the optimum",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary D = |err GO| - |err sBG| identity (decision file)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary D matches our refit within 0.02 pp",
+   "ok": true,
+   "detail": "report 6.848822, ours 6.848828"
+  },
+  {
+   "name": "all intervals ordered and use B finite replicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "decision file copies the reported primary interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary decision follows the protocol rule",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "co-primary accuracy label and reliability follow the protocol rule",
+   "ok": true,
+   "detail": "under-predicts the late finds, half-width 11.8790"
+  },
+  {
+   "name": "MO vs sBG tie rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run record rounds the primary numbers correctly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed-stability numbers in the amended record equal the largest endpoint deviation from seed 0 and the largest pairwise spread over seeds 0 to 4",
+   "ok": true,
+   "detail": "deviation from seed 0 {\"sbg\": 1.2767485939682217, \"d_go\": 0.5406477314656346, \"d_mo\": 0.23654906897973405}; the protocol's 'within 0.5 points of each other' read pairwise over seeds 0 to 4 gives {\"sbg\": 1.599019414107559, \"d_go\": 0.5406477314656346, \"d_mo\": 0.41147491968961347}"
+  },
+  {
+   "name": "seed-stability expectation (0.5 points): the record lists it as missed exactly when a spread exceeds 0.5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "development slice is 8 projects by sha256 % 4 == 0; held-out list is the other 29",
+   "ok": true,
+   "detail": "dev ['aiosmtplib', 'ciw', 'cyberpandas', 'dsntnn', 'ethkeys', 'habitipy', 'hissp', 'hyperlink']"
+  },
+  {
+   "name": "held-out counts",
+   "ok": true,
+   "detail": "ours 256/278"
+  },
+  {
+   "name": "held-out point errors match our refit",
+   "ok": true,
+   "detail": "{\"sbg\": [0.5159007208437094, 0.5158417561500594], \"goel_okumoto\": [7.734583923661786, 7.734583963462738], \"musa_okumoto\": [-3.055971817011105, -3.0559720835696136], \"none\": [7.913669064748197, 7.913669064748197]}"
+  },
+  {
+   "name": "held-out sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 731.466519997, reported 731.466519997, our optimum 731.466519994"
+  },
+  {
+   "name": "held-out Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 100.459280 b 0.054423 nll 27.647624362 (ours at those 27.647624362); our optimum a 100.459280 b 0.054423 nll 27.647624362; detections 100"
+  },
+  {
+   "name": "held-out Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported -13.260170786, reported -13.260170786, our optimum -13.260170786"
+  },
+  {
+   "name": "cutoff 20 sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 465.130754456, reported 465.130754456, our optimum 465.130754455"
+  },
+  {
+   "name": "cutoff 20 Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 72.110569 b 0.341069 nll -87.298750044 (ours at those -87.298750044); our optimum a 72.110569 b 0.341069 nll -87.298750044; detections 72"
+  },
+  {
+   "name": "cutoff 20 Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported -75.270428877, reported -75.270428877, our optimum -75.270428877"
+  },
+  {
+   "name": "cutoff 50 sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 583.825197967, reported 583.825197967, our optimum 583.825197966"
+  },
+  {
+   "name": "cutoff 50 Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 84.091782 b 0.139189 nll -39.264635993 (ours at those -39.264635993); our optimum a 84.091782 b 0.139189 nll -39.264635993; detections 84"
+  },
+  {
+   "name": "cutoff 50 Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported -51.291034312, reported -51.291034312, our optimum -51.291034312"
+  },
+  {
+   "name": "cutoff 100 sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 805.412073757, reported 805.412073757, our optimum 805.412073756"
+  },
+  {
+   "name": "cutoff 100 Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 106.908471 b 0.048161 nll 33.958508674 (ours at those 33.958508674); our optimum a 106.908471 b 0.048161 nll 33.958508674; detections 106"
+  },
+  {
+   "name": "cutoff 100 Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported -10.434009813, reported -10.434009813, our optimum -10.434009813"
+  },
+  {
+   "name": "cutoff 200 sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 917.295852903, reported 917.295852903, our optimum 917.295852847"
+  },
+  {
+   "name": "cutoff 200 Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 116.181732 b 0.032464 nll 76.831433960 (ours at those 76.831433960); our optimum a 116.181732 b 0.032464 nll 76.831433960; detections 116"
+  },
+  {
+   "name": "cutoff 200 Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 23.097357677, reported 23.097357677, our optimum 23.097357677"
+  },
+  {
+   "name": "cutoff stress (20, 50, 100, 200): counts and point errors match our refits",
+   "ok": true,
+   "detail": "{\"20\": {\"sbg\": 12.7553, \"goel_okumoto\": 23.6959, \"musa_okumoto\": 2.7741, \"none\": 23.7389}, \"50\": {\"sbg\": 11.9359, \"goel_okumoto\": 20.1439, \"musa_okumoto\": 6.3883, \"none\": 20.178}, \"100\": {\"sbg\": 6.4898, \"goel_okumoto\": 13.3386, \"musa_okumoto\": 3.2082, \"none\": 13.6499}, \"200\": {\"sbg\": 7.1747, \"goel_okumoto\": 10.6222, \"musa_okumoto\": 4.944, \"none\": 10.6825}}"
+  },
+  {
+   "name": "pair level counts 1,161 / 1,213 and point errors",
+   "ok": true,
+   "detail": "{\"sbg\": 1.4814, \"goel_okumoto\": 4.2695, \"musa_okumoto\": -0.0846, \"none\": 4.2869}"
+  },
+  {
+   "name": "pair level sBG: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported 1589.372822756, reported 1589.372822756, our optimum 1589.372822732"
+  },
+  {
+   "name": "pair level Goel-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "reported a 173.201515 b 0.068246 nll -82.640045542 (ours at those -82.640045542); our optimum a 173.201515 b 0.068246 nll -82.640045542; detections 173"
+  },
+  {
+   "name": "pair level Musa-Okumoto: likelihood identity and optimum",
+   "ok": true,
+   "detail": "nll at reported -151.479906060, reported -151.479906060, our optimum -151.479906060"
+  },
+  {
+   "name": "ablation (sBG from input 1) matches our refit",
+   "ok": true,
+   "detail": "report 3.498936, ours 3.498936"
+  },
+  {
+   "name": "leave-one-project-out: 37 refits match",
+   "ok": true,
+   "detail": "mismatches {}; ours min 0.2271 max 7.5760"
+  },
+  {
+   "name": "leave-one-test-out: 147 tests, rows_found and refits match",
+   "ok": true,
+   "detail": "mismatches []; ours min 1.1140 max 7.4835"
+  },
+  {
+   "name": "per-project fits (26 projects with a find by 100) and decision-rule counts",
+   "ok": true,
+   "detail": "flagged 10, late 2, agree 18, true positives 2; mismatches []"
+  },
+  {
+   "name": "reported B = 2,000 intervals within 2.0 pp of our B = 10,000 intervals (separate RNG stream)",
+   "ok": true,
+   "detail": "{\"sbg\": [-0.053, -0.809], \"goel_okumoto\": [0.0, -0.363], \"musa_okumoto\": [-0.176, -0.632], \"d_go\": [-0.114, -0.141], \"d_mo\": [0.071, 0.126]}"
+  },
+  {
+   "name": "decisions unchanged under our bootstrap (primary, reliability, MO tie)",
+   "ok": true,
+   "detail": "primary inconclusive [-5.194, 9.971], sBG half-width 12.257"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the Fig. 24 counts at 20 and 100 inputs",
+   "rejected": true,
+   "newly_failed_checks": [
+    "Fig. 24 counts equal the notebook rule at all 17 cutoffs",
+    "Fig. 24 counts non-decreasing in the report"
+   ]
+  },
+  {
+   "name": "reorder: reverse the row order of the released sweep CSV",
+   "rejected": true,
+   "newly_failed_checks": [
+    "sweep sha256 matches PROTOCOL.md"
+   ]
+  },
+  {
+   "name": "score change: sBG error +0.05 points in primary.json",
+   "rejected": true,
+   "newly_failed_checks": [
+    "sbg: predicted share and error follow from predicted additions",
+    "sbg: error matches our independent refit within 0.01 pp",
+    "primary D = |err GO| - |err sBG| identity (decision file)",
+    "primary D matches our refit within 0.02 pp",
+    "run record rounds the primary numbers correctly"
+   ]
+  },
+  {
+   "name": "score change: primary interval lower end moved to +0.1",
+   "rejected": true,
+   "newly_failed_checks": [
+    "decision file copies the reported primary interval",
+    "primary decision follows the protocol rule",
+    "run record rounds the primary numbers correctly",
+    "seed-stability numbers in the amended record equal the largest endpoint deviation from seed 0 and the largest pairwise spread over seeds 0 to 4"
+   ]
+  },
+  {
+   "name": "score change: one foundidx in the sweep set to 150",
+   "rejected": true,
+   "newly_failed_checks": [
+    "sweep sha256 matches PROTOCOL.md",
+    "Fig. 24 counts equal the notebook rule at all 17 cutoffs",
+    "Fig. 24 shares = count(<= k) / count(<= 500)",
+    "endpoint counts 291 / 337 / 46",
+    "observed share identity",
+    "sbg: error matches our independent refit within 0.01 pp",
+    "goel_okumoto: error matches our independent refit within 0.01 pp",
+    "musa_okumoto: error matches our independent refit within 0.01 pp",
+    "none: error matches our independent refit within 0.01 pp",
+    "sBG: our likelihood at the reported (a, b) equals the reported nll",
+    "sBG: predicted additions follow from the reported (a, b) and the at-risk count",
+    "primary D matches our refit within 0.02 pp",
+    "cutoff 20 sBG: likelihood identity and optimum",
+    "cutoff 50 sBG: likelihood identity and optimum",
+    "cutoff 100 sBG: likelihood identity and optimum",
+    "cutoff 200 sBG: likelihood identity and optimum",
+    "cutoff 200 Goel-Okumoto: likelihood identity and optimum",
+    "cutoff 200 Musa-Okumoto: likelihood identity and optimum",
+    "cutoff stress (20, 50, 100, 200): counts and point errors match our refits",
+    "pair level counts 1,161 / 1,213 and point errors",
+    "ablation (sBG from input 1) matches our refit"
+   ]
+  },
+  {
+   "name": "membership change: drop one project from the held-out list",
+   "rejected": true,
+   "newly_failed_checks": [
+    "development slice is 8 projects by sha256 % 4 == 0; held-out list is the other 29"
+   ]
+  },
+  {
+   "name": "membership change: move a development project into the held-out list",
+   "rejected": true,
+   "newly_failed_checks": [
+    "development slice is 8 projects by sha256 % 4 == 0; held-out list is the other 29"
+   ]
+  },
+  {
+   "name": "membership change: delete every hpack row from the sweep",
+   "rejected": true,
+   "newly_failed_checks": [
+    "sweep sha256 matches PROTOCOL.md",
+    "cohort size 37,247 rows, 37 projects, 3,219 mutations",
+    "Fig. 24 counts equal the notebook rule at all 17 cutoffs",
+    "Fig. 24 shares = count(<= k) / count(<= 500)",
+    "rounded shares equal the paper's 55, 76, 86, 96",
+    "plateau at 500 within 332 to 342",
+    "Table 5 means equal the notebook's saved output (1e-12)",
+    "Table 5 means equal the reported baseline (1e-12)",
+    "baseline within_tolerance flag agrees",
+    "endpoint counts 291 / 337 / 46",
+    "observed share identity",
+    "sbg: error matches our independent refit within 0.01 pp",
+    "goel_okumoto: error matches our independent refit within 0.01 pp",
+    "musa_okumoto: error matches our independent refit within 0.01 pp",
+    "none: error matches our independent refit within 0.01 pp",
+    "sBG: our likelihood at the reported (a, b) equals the reported nll",
+    "sBG: predicted additions follow from the reported (a, b) and the at-risk count",
+    "sBG: reported fit is the optimum (ours not lower by more than 1e-4)",
+    "GO: our likelihood at the reported (a, b) equals the reported nll",
+    "GO: reported fit is the optimum",
+    "MO: our likelihood at the reported (lambda, theta) equals the reported nll",
+    "MO: reported fit is the optimum",
+    "primary D matches our refit within 0.02 pp",
+    "development slice is 8 projects by sha256 % 4 == 0; held-out list is the other 29",
+    "held-out counts",
+    "held-out point errors match our refit",
+    "held-out sBG: likelihood identity and optimum",
+    "held-out Goel-Okumoto: likelihood identity and optimum",
+    "held-out Musa-Okumoto: likelihood identity and optimum",
+    "cutoff 20 sBG: likelihood identity and optimum",
+    "cutoff 20 Goel-Okumoto: likelihood identity and optimum",
+    "cutoff 20 Musa-Okumoto: likelihood identity and optimum",
+    "cutoff 50 sBG: likelihood identity and optimum",
+    "cutoff 50 Goel-Okumoto: likelihood identity and optimum",
+    "cutoff 50 Musa-Okumoto: likelihood identity and optimum",
+    "cutoff 100 sBG: likelihood identity and optimum",
+    "cutoff 100 Goel-Okumoto: likelihood identity and optimum",
+    "cutoff 100 Musa-Okumoto: likelihood identity and optimum",
+    "cutoff 200 sBG: likelihood identity and optimum",
+    "cutoff 200 Goel-Okumoto: likelihood identity and optimum",
+    "cutoff 200 Musa-Okumoto: likelihood identity and optimum",
+    "cutoff stress (20, 50, 100, 200): counts and point errors match our refits",
+    "pair level counts 1,161 / 1,213 and point errors",
+    "pair level sBG: likelihood identity and optimum",
+    "pair level Goel-Okumoto: likelihood identity and optimum",
+    "pair level Musa-Okumoto: likelihood identity and optimum",
+    "ablation (sBG from input 1) matches our refit"
+   ]
+  },
+  {
+   "name": "label flip: one Killed row relabelled Survived",
+   "rejected": true,
+   "newly_failed_checks": [
+    "sweep sha256 matches PROTOCOL.md",
+    "Fig. 24 counts equal the notebook rule at all 17 cutoffs",
+    "Fig. 24 shares = count(<= k) / count(<= 500)",
+    "endpoint counts 291 / 337 / 46",
+    "observed share identity",
+    "sbg: error matches our independent refit within 0.01 pp",
+    "goel_okumoto: error matches our independent refit within 0.01 pp",
+    "none: error matches our independent refit within 0.01 pp",
+    "sBG: our likelihood at the reported (a, b) equals the reported nll",
+    "sBG: predicted additions follow from the reported (a, b) and the at-risk count",
+    "primary D matches our refit within 0.02 pp",
+    "cutoff 20 sBG: likelihood identity and optimum",
+    "cutoff 50 sBG: likelihood identity and optimum",
+    "cutoff 100 sBG: likelihood identity and optimum",
+    "cutoff 200 sBG: likelihood identity and optimum",
+    "cutoff stress (20, 50, 100, 200): counts and point errors match our refits",
+    "pair level counts 1,161 / 1,213 and point errors"
+   ]
+  },
+  {
+   "name": "label flip: primary decision inconclusive -> supported",
+   "rejected": true,
+   "newly_failed_checks": [
+    "primary decision follows the protocol rule"
+   ]
+  },
+  {
+   "name": "label flip: co-primary reliable_for_action false -> true",
+   "rejected": true,
+   "newly_failed_checks": [
+    "co-primary accuracy label and reliability follow the protocol rule"
+   ]
+  }
+ ],
+ "recomputed": {
+  "fig24_counts": {
+   "0": 0,
+   "1": 185,
+   "5": 240,
+   "10": 255,
+   "20": 257,
+   "30": 262,
+   "40": 265,
+   "50": 269,
+   "100": 291,
+   "150": 297,
+   "200": 301,
+   "250": 309,
+   "300": 316,
+   "350": 322,
+   "400": 327,
+   "450": 334,
+   "500": 337
+  },
+  "table5": {
+   "roundtrip": 0.2828541666666667,
+   "partial_roundtrip": 0.2621538461538461,
+   "commutative": 0.37177777777777776,
+   "const_eq": 1.084963768115942,
+   "const_inclusion": 0.12670588235294117,
+   "inclusion": 0.387,
+   "typecheck": 2.5187692307692306,
+   "const_bounds": 0.3908,
+   "gen_val_bounds": 0.6203333333333333,
+   "exception": 0.08266666666666667,
+   "const_neq": 0.511,
+   "gen_val_neq": 0.519
+  },
+  "endpoint_c100": {
+   "found_by_cutoff": 291,
+   "found_by_horizon": 337,
+   "observed_additions": 46,
+   "observed_share": 0.8635014836795252,
+   "predicted_additions": {
+    "sbg": 22.442636926363093,
+    "goel_okumoto": 0.9084705648462833,
+    "musa_okumoto": 33.9277831790361,
+    "none": 0.0
+   },
+   "error_pp": {
+    "sbg": 6.489805651565406,
+    "goel_okumoto": 13.338634022264383,
+    "musa_okumoto": 3.208213540317484,
+    "none": 13.649851632047483
+   }
+  },
+  "primary_endpoint": 6.848828370698977,
+  "seed_spread_pp": {
+   "max_deviation_from_seed0": {
+    "sbg": 1.2767485939682217,
+    "d_go": 0.5406477314656346,
+    "d_mo": 0.23654906897973405
+   },
+   "max_pairwise_seeds0to4": {
+    "sbg": 1.599019414107559,
+    "d_go": 0.5406477314656346,
+    "d_mo": 0.41147491968961347
+   }
+  },
+  "heldout_error_pp": {
+   "sbg": 0.5158417561500594,
+   "goel_okumoto": 7.734583963462738,
+   "musa_okumoto": -3.0559720835696136,
+   "none": 7.913669064748197
+  },
+  "cutoff_error_pp": {
+   "20": {
+    "sbg": 12.7553,
+    "goel_okumoto": 23.6959,
+    "musa_okumoto": 2.7741,
+    "none": 23.7389
+   },
+   "50": {
+    "sbg": 11.9359,
+    "goel_okumoto": 20.1439,
+    "musa_okumoto": 6.3883,
+    "none": 20.178
+   },
+   "100": {
+    "sbg": 6.4898,
+    "goel_okumoto": 13.3386,
+    "musa_okumoto": 3.2082,
+    "none": 13.6499
+   },
+   "200": {
+    "sbg": 7.1747,
+    "goel_okumoto": 10.6222,
+    "musa_okumoto": 4.944,
+    "none": 10.6825
+   }
+  },
+  "pair_error_pp": {
+   "sbg": 1.481419265592343,
+   "goel_okumoto": 4.2695379798807,
+   "musa_okumoto": -0.08464112795529832,
+   "none": 4.286892003297604
+  },
+  "ablation_error_pp": 3.4989356195893273,
+  "lopo_min_max": [
+   0.22712338341127625,
+   7.576034888433513
+  ],
+  "loto_min_max": [
+   1.11397166963485,
+   7.483499944193972
+  ],
+  "decision_rule": {
+   "flagged": 10,
+   "with_late_find": 2,
+   "agree": 18,
+   "true_positives": 2
+  },
+  "bootstrap": {
+   "B": 10000,
+   "seed": 20261209,
+   "nonfinite": {
+    "count": 0,
+    "reasons": []
+   },
+   "rng": "numpy default_rng(seed).integers(0, 37, 37) per replicate over projects sorted by name",
+   "ci95": {
+    "sbg": [
+     -5.280358135492766,
+     19.232928427818376,
+     10000
+    ],
+    "goel_okumoto": [
+     -0.0001542833862991366,
+     25.854255741248373,
+     10000
+    ],
+    "musa_okumoto": [
+     -10.012369425757813,
+     16.129409081602905,
+     10000
+    ],
+    "none": [
+     0.0,
+     29.74143457117595,
+     10000
+    ],
+    "d_go": [
+     -5.194455729875042,
+     9.97068568889592,
+     10000
+    ],
+    "d_mo": [
+     -5.443482371273329,
+     5.492985237570496,
+     10000
+    ],
+    "d_none": [
+     -5.115459056467173,
+     17.076061976049143,
+     10000
+    ]
+   },
+   "seconds": 1445.9
+  }
+ },
+ "corruption_scope": "corruption runs repeat every check except the refit loops (bootstrap, leave-one-out, per-project); a corruption counts as rejected only if a check that passed on the clean data fails on the corrupted copy",
+ "clean_light_failures": [],
+ "seconds": 1882.3
+}

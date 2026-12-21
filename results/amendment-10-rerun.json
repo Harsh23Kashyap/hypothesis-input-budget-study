@@ -1,0 +1,825 @@
+{
+ "label": "clean rerun",
+ "amendment": "AMENDMENT-10.md and AMENDMENT-11.md",
+ "compared_against": "results/run-13",
+ "scope": "sampled session re-executions (30 of 6,080 pair sessions and the 5 suite sessions of one drawn id) plus the two sealed analyses rerun on byte-equal inputs; not a re-execution of all 6,105 sessions",
+ "environment": "fresh venvs, uv cache off (UV_NO_CACHE=1, --no-cache): environment/a3/.venv-rerun-a10 from environment/a3/freeze.txt (uv pip install --no-deps), environment/.venv-rerun-a10 from environment/uv.lock (uv sync --frozen); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1; pytest cache provider off; database off (scripts/a10_profile.py); a fresh hyperlink copy per pair session and per suite target",
+ "versions_in_fresh_venv": [
+  "2.10",
+  "6.123.4",
+  "3.12.13"
+ ],
+ "pinned_versions_match": true,
+ "started": "2026-12-12T05:36:19+0530",
+ "finished": "2026-12-12T05:37:33+0530",
+ "commands": [
+  "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a10",
+  "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a10/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+  "uv sync --frozen --no-cache --python 3.12",
+  "cd toolkit && PRT_HEAVY_GB=3 python3 -m prt heavy -- python3 validate/rerun_clean_a10.py",
+  "mutant: <fresh a3 venv>/bin/python -B validate/a3_mutant_driver.py <copy> <file> <local>",
+  "pair session: A10_ARM=<arm> <fresh a3 venv>/bin/python -B -m pytest -p a10_profile -p no:cacheprovider -q -o addopts= --hypothesis-show-statistics --hypothesis-seed=<row seed> src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+  "suite session: A10_ARM=default <same command> -rfE src/hyperlink/test",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a10/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment10.py run-13-analysis-rerun",
+  "<workspace>/projects/study-297/environment/.venv-rerun-a10/bin/python -B <workspace>/projects/study-297/scripts/analyze_amendment11.py run-13-analysis-rerun"
+ ],
+ "build": {
+  "ok": true,
+  "fresh_freeze_equals_freeze_txt": true,
+  "steps": [
+   {
+    "cmd": "uv venv --no-cache --python 3.12 <workspace>/projects/study-297/environment/a3/.venv-rerun-a10",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a10\nActivate with: source <workspace>/projects/study-297/environment/a3/.venv-rerun-a10/bin/activate\n"
+   },
+   {
+    "cmd": "uv pip install --no-cache --no-deps --python <workspace>/projects/study-297/environment/a3/.venv-rerun-a10/bin/python -r <workspace>/projects/study-297/environment/a3/freeze.txt",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using Python 3.12.13 environment at: <workspace>/projects/study-297/environment/a3/.venv-rerun-a10\nResolved 16 packages in 1.63s\n   Building hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n   Building mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n   Building glob2==0.7\n      Built mutmut @ file://<workspace>/cache/src/saviravi__mutmut\n      Built hypothesis @ file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python\n      Built glob2==0.7\nPrepared 16 packages in 900ms\nInstalled 16 packages in 1.80s\n + attrs==25.1.0\n + click==8.1.7\n + glob2==0.7\n + hypothesis==6.123.4 (from file://<workspace>/cache/src/saviravi__hypothesis/hypothesis-python)\n + idna==2.10\n + iniconfig==2.0.0\n + junit-xml==1.9\n + mutmut==2.5.1 (from file://<workspace>/cache/src/saviravi__mutmut)\n + packaging==24.1\n + parso==0.8.4\n + pluggy==1.5.0\n + pony==0.7.19\n + pytest==8.3.3\n + six==1.17.0\n + sortedcontainers==2.4.0\n + toml==0.10.2\n"
+   },
+   {
+    "cmd": "uv sync --frozen --no-cache --python 3.12",
+    "rc": 0,
+    "stdout_tail": "",
+    "stderr_tail": "Using CPython 3.12.13\nCreating virtual environment at: .venv-rerun-a10\nDownloading pygments (1.2MiB)\nDownloading numpy (4.8MiB)\nDownloading scipy (21.4MiB)\nDownloading pandas (10.8MiB)\n Downloaded pygments\n Downloaded numpy\n Downloaded pandas\n Downloaded scipy\nPrepared 11 packages in 2.76s\nInstalled 11 packages in 1.23s\n + iniconfig==2.3.1\n + numpy==2.2.6\n + packaging==26.4\n + pandas==2.2.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==8.4.2\n + python-dateutil==4.0.0\n + pytz==2026.6\n + scipy==1.15.3\n + tzdata==2026.6\n"
+   }
+  ]
+ },
+ "sessions": {
+  "drawn_with": "rng = random.Random(10); rng.sample(sorted names of the valid run-13 default and override sessions, 30); then rng.choice([109, 146, 508, 605]) for the suite target",
+  "population": 6080,
+  "drawn_pair": [
+   "override-t00612-s01",
+   "default-t00146-s27",
+   "override-t00299-s34",
+   "override-t00400-s34",
+   "override-t00618-s16",
+   "default-t00022-s02",
+   "default-t00618-s09",
+   "override-t00335-s30",
+   "override-t00415-s25",
+   "default-t00897-s34",
+   "override-t00898-s34",
+   "default-t00496-s33",
+   "default-t00151-s02",
+   "override-t00460-s26",
+   "override-t00415-s15",
+   "default-t01031-s06",
+   "default-t00324-s24",
+   "default-t00834-s08",
+   "default-t01078-s39",
+   "default-t00258-s06",
+   "override-t00272-s04",
+   "default-t00448-s17",
+   "override-t00722-s22",
+   "default-t01074-s29",
+   "override-t00018-s07",
+   "override-t00272-s11",
+   "default-t00926-s04",
+   "override-t00950-s10",
+   "default-t00845-s29",
+   "override-t00332-s23"
+  ],
+  "drawn_suite_target": 146,
+  "workers": 6,
+  "pair": {
+   "n": 30,
+   "matched_count": 30,
+   "kills": 10,
+   "mutant_sessions": 30,
+   "matched": true,
+   "results": [
+    {
+     "name": "override-t00612-s01",
+     "arm": "override",
+     "target": 612,
+     "j": 1,
+     "seed": 31487698821894,
+     "rc": 0,
+     "stats": [
+      618,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.307,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00146-s27",
+     "arm": "default",
+     "target": 146,
+     "j": 27,
+     "seed": 44911850118973,
+     "rc": 1,
+     "stats": [
+      253,
+      195,
+      195
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 1.957,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00299-s34",
+     "arm": "override",
+     "target": 299,
+     "j": 34,
+     "seed": 132383250978141,
+     "rc": 0,
+     "stats": [
+      593,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.267,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00400-s34",
+     "arm": "override",
+     "target": 400,
+     "j": 34,
+     "seed": 132383250978141,
+     "rc": 0,
+     "stats": [
+      593,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.263,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00618-s16",
+     "arm": "override",
+     "target": 618,
+     "j": 16,
+     "seed": 77934022228699,
+     "rc": 0,
+     "stats": [
+      636,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.32,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00022-s02",
+     "arm": "default",
+     "target": 22,
+     "j": 2,
+     "seed": 38571920305601,
+     "rc": 1,
+     "stats": [
+      577,
+      465,
+      465
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.716,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00618-s09",
+     "arm": "default",
+     "target": 618,
+     "j": 9,
+     "seed": 240586554305671,
+     "rc": 0,
+     "stats": [
+      598,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.625,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00335-s30",
+     "arm": "override",
+     "target": 335,
+     "j": 30,
+     "seed": 249261111805789,
+     "rc": 0,
+     "stats": [
+      595,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.764,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00415-s25",
+     "arm": "override",
+     "target": 415,
+     "j": 25,
+     "seed": 34556358221476,
+     "rc": 1,
+     "stats": [
+      304,
+      257,
+      257
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.742,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00897-s34",
+     "arm": "default",
+     "target": 897,
+     "j": 34,
+     "seed": 132383250978141,
+     "rc": 0,
+     "stats": [
+      593,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.802,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00898-s34",
+     "arm": "override",
+     "target": 898,
+     "j": 34,
+     "seed": 132383250978141,
+     "rc": 0,
+     "stats": [
+      593,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.656,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00496-s33",
+     "arm": "default",
+     "target": 496,
+     "j": 33,
+     "seed": 43272156710806,
+     "rc": 1,
+     "stats": [
+      546,
+      472,
+      472
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.578,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00151-s02",
+     "arm": "default",
+     "target": 151,
+     "j": 2,
+     "seed": 38571920305601,
+     "rc": 1,
+     "stats": [
+      577,
+      465,
+      465
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.561,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00460-s26",
+     "arm": "override",
+     "target": 460,
+     "j": 26,
+     "seed": 268222860096669,
+     "rc": 0,
+     "stats": [
+      607,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.67,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00415-s15",
+     "arm": "override",
+     "target": 415,
+     "j": 15,
+     "seed": 209051346285017,
+     "rc": 0,
+     "stats": [
+      639,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.715,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t01031-s06",
+     "arm": "default",
+     "target": 1031,
+     "j": 6,
+     "seed": 152153619243956,
+     "rc": 0,
+     "stats": [
+      606,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.77,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00324-s24",
+     "arm": "default",
+     "target": 324,
+     "j": 24,
+     "seed": 191390146318801,
+     "rc": 1,
+     "stats": [
+      305,
+      246,
+      246
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.78,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00834-s08",
+     "arm": "default",
+     "target": 834,
+     "j": 8,
+     "seed": 240410667535965,
+     "rc": 0,
+     "stats": [
+      618,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.758,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t01078-s39",
+     "arm": "default",
+     "target": 1078,
+     "j": 39,
+     "seed": 152970601797524,
+     "rc": 0,
+     "stats": [
+      607,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.829,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00258-s06",
+     "arm": "default",
+     "target": 258,
+     "j": 6,
+     "seed": 152153619243956,
+     "rc": 0,
+     "stats": [
+      606,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.915,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00272-s04",
+     "arm": "override",
+     "target": 272,
+     "j": 4,
+     "seed": 137134656575609,
+     "rc": 1,
+     "stats": [
+      262,
+      219,
+      219
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 3.367,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00448-s17",
+     "arm": "default",
+     "target": 448,
+     "j": 17,
+     "seed": 43819436214878,
+     "rc": 0,
+     "stats": [
+      613,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 4.744,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00722-s22",
+     "arm": "override",
+     "target": 722,
+     "j": 22,
+     "seed": 76343661882981,
+     "rc": 1,
+     "stats": [
+      567,
+      433,
+      433
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 4.248,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t01074-s29",
+     "arm": "default",
+     "target": 1074,
+     "j": 29,
+     "seed": 78716430824259,
+     "rc": 0,
+     "stats": [
+      661,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 3.729,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00018-s07",
+     "arm": "override",
+     "target": 18,
+     "j": 7,
+     "seed": 84128587749974,
+     "rc": 1,
+     "stats": [
+      129,
+      106,
+      106
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 2.506,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00272-s11",
+     "arm": "override",
+     "target": 272,
+     "j": 11,
+     "seed": 260420764180325,
+     "rc": 0,
+     "stats": [
+      580,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 2.845,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00926-s04",
+     "arm": "default",
+     "target": 926,
+     "j": 4,
+     "seed": 137134656575609,
+     "rc": 1,
+     "stats": [
+      262,
+      219,
+      219
+     ],
+     "causes": [
+      "Domain too long"
+     ],
+     "timed_out": false,
+     "seconds": 1.535,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00950-s10",
+     "arm": "override",
+     "target": 950,
+     "j": 10,
+     "seed": 76184993973807,
+     "rc": 0,
+     "stats": [
+      614,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 2.254,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "default-t00845-s29",
+     "arm": "default",
+     "target": 845,
+     "j": 29,
+     "seed": 78716430824259,
+     "rc": 0,
+     "stats": [
+      661,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 2.042,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "override-t00332-s23",
+     "arm": "override",
+     "target": 332,
+     "j": 23,
+     "seed": 193869176096608,
+     "rc": 0,
+     "stats": [
+      589,
+      500,
+      null
+     ],
+     "causes": [],
+     "timed_out": false,
+     "seconds": 1.96,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    }
+   ]
+  },
+  "suite": {
+   "target": 146,
+   "n": 5,
+   "matched_count": 5,
+   "matched": true,
+   "results": [
+    {
+     "name": "suite-t00146-s01",
+     "j": 1,
+     "seed": 31487698821894,
+     "rc": 1,
+     "causes": [
+      "FailedHealthCheck"
+     ],
+     "failed_count": 7,
+     "tests_with_statistics": 11,
+     "fields_differing": [],
+     "timed_out": false,
+     "seconds": 17.913,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "suite-t00146-s02",
+     "j": 2,
+     "seed": 38571920305601,
+     "rc": 1,
+     "causes": [
+      "Domain too long",
+      "FailedHealthCheck"
+     ],
+     "failed_count": 7,
+     "tests_with_statistics": 12,
+     "fields_differing": [],
+     "timed_out": false,
+     "seconds": 10.658,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "suite-t00146-s03",
+     "j": 3,
+     "seed": 118259373532697,
+     "rc": 1,
+     "causes": [
+      "FailedHealthCheck"
+     ],
+     "failed_count": 6,
+     "tests_with_statistics": 12,
+     "fields_differing": [],
+     "timed_out": false,
+     "seconds": 9.018,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "suite-t00146-s04",
+     "j": 4,
+     "seed": 137134656575609,
+     "rc": 1,
+     "causes": [
+      "Domain too long",
+      "FailedHealthCheck"
+     ],
+     "failed_count": 7,
+     "tests_with_statistics": 12,
+     "fields_differing": [],
+     "timed_out": false,
+     "seconds": 9.171,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    },
+    {
+     "name": "suite-t00146-s05",
+     "j": 5,
+     "seed": 144797266557564,
+     "rc": 1,
+     "causes": [
+      "FailedHealthCheck"
+     ],
+     "failed_count": 5,
+     "tests_with_statistics": 13,
+     "fields_differing": [],
+     "timed_out": false,
+     "seconds": 11.97,
+     "mutant_written": true,
+     "mutant_sha256_matches_run_meta": true,
+     "matched": true
+    }
+   ]
+  },
+  "matched": true
+ },
+ "analysis": {
+  "exit_codes": [
+   0,
+   0
+  ],
+  "out": [
+   "results/run-13-analysis-rerun/analysis.json",
+   "results/run-13-analysis-rerun-a11/analysis.json"
+  ],
+  "inputs_copied_byte_equal": {
+   "sessions.jsonl": true,
+   "run-meta.json": true
+  },
+  "values_compared": 3627,
+  "run_field": {
+   "a10": {
+    "run13": "run-13",
+    "rerun": "run-13-analysis-rerun"
+   },
+   "a11": {
+    "run13": "run-13",
+    "rerun": "run-13-analysis-rerun"
+   }
+  },
+  "matched": true
+ },
+ "compared": [
+  "pair sessions: exit code, test_hostnames_idn totalcalls, validcount, foundidx (or no statistics block), causes, and the written mutant's sha256 against run-meta",
+  "suite sessions: exit code, causes, the sorted failed test ids, and the three statistics of every test",
+  "analysis: every value of results/run-13/analysis.json and results/run-13-a11/analysis.json except the top-level run field"
+ ],
+ "excluded_fields": [
+  "per-test time and session seconds (times are not compared)",
+  "absolute paths (a fresh copy per session)",
+  "the top-level run field of both analysis files (the sealed scripts write their run-name argument there)"
+ ],
+ "tolerances": {
+  "sessions": "exact",
+  "analysis": "exact"
+ },
+ "matched": true,
+ "differences": []
+}

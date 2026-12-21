@@ -1,0 +1,309 @@
+{
+ "label": "post hoc identity check of AMENDMENT-3 run-7 (descriptive; the sealed label stays 'identity not confirmed')",
+ "run": "run-7",
+ "inputs": {
+  "results/run-7/identity.json": "128242e3e060a77ac9be4a9b5ed592f133b31699428d7aa237766ccaf6b358b3",
+  "results/run-7/sessions.jsonl": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71"
+ },
+ "sealed_choice": {
+  "index": 23,
+  "agree": 79,
+  "n": 98,
+  "lead": 1,
+  "confirmed": false
+ },
+ "mappings": 26,
+ "identity_sessions_ok": 379,
+ "scores_sorted": [
+  [
+   23,
+   79
+  ],
+  [
+   22,
+   78
+  ],
+  [
+   24,
+   78
+  ],
+  [
+   25,
+   78
+  ],
+  [
+   5,
+   63
+  ],
+  [
+   13,
+   63
+  ],
+  [
+   19,
+   63
+  ],
+  [
+   4,
+   62
+  ],
+  [
+   12,
+   62
+  ],
+  [
+   18,
+   62
+  ],
+  [
+   8,
+   57
+  ],
+  [
+   9,
+   57
+  ],
+  [
+   15,
+   57
+  ],
+  [
+   16,
+   57
+  ],
+  [
+   20,
+   57
+  ],
+  [
+   21,
+   57
+  ],
+  [
+   1,
+   54
+  ],
+  [
+   2,
+   54
+  ],
+  [
+   3,
+   54
+  ],
+  [
+   6,
+   54
+  ],
+  [
+   7,
+   54
+  ],
+  [
+   10,
+   54
+  ],
+  [
+   11,
+   54
+  ],
+  [
+   14,
+   54
+  ],
+  [
+   17,
+   54
+  ],
+  [
+   0,
+   53
+  ]
+ ],
+ "mappings_within_one_id_of_best": [
+  22,
+  24,
+  25
+ ],
+ "ids_where_they_differ_from_best": {
+  "22": [
+   10384
+  ],
+  "24": [
+   10384
+  ],
+  "25": [
+   10384
+  ]
+ },
+ "best_agreement_among_other_mappings": 63,
+ "hpack_identity_disagreeing_ids": [
+  1075,
+  1995,
+  2052,
+  3368,
+  4467,
+  5573,
+  5613,
+  5645,
+  6219,
+  6389,
+  6729,
+  6811,
+  7210,
+  7851,
+  8052,
+  8104,
+  8809,
+  9217,
+  9657
+ ],
+ "hpack_disagreeing_ids_replicate_agreement_of_20": {
+  "1075": 17,
+  "1995": 14,
+  "2052": 8,
+  "3368": 19,
+  "4467": 15,
+  "5573": 13,
+  "5613": 10,
+  "5645": 7,
+  "6219": 5,
+  "6389": 11,
+  "6729": 5,
+  "6811": 7,
+  "7210": 14,
+  "7851": 20,
+  "8052": 5,
+  "8104": 17,
+  "8809": 14,
+  "9217": 6,
+  "9657": 5
+ },
+ "replicate_agreement": {
+  "hpack": {
+   "ids": 98,
+   "released_killed": 51,
+   "exact_found_set_agreement_per_run": [
+    82,
+    80,
+    83,
+    75,
+    77,
+    82,
+    76,
+    80,
+    74,
+    76,
+    79,
+    79,
+    78,
+    83,
+    81,
+    77,
+    84,
+    77,
+    78,
+    77
+   ],
+   "killed_status_agreement_per_run": [
+    82,
+    80,
+    83,
+    75,
+    77,
+    82,
+    76,
+    80,
+    74,
+    76,
+    79,
+    79,
+    78,
+    83,
+    81,
+    77,
+    84,
+    77,
+    78,
+    77
+   ],
+   "session_cross_tab": {
+    "released_killed__replicate_killed": 844,
+    "released_killed__replicate_survived": 176,
+    "released_survived__replicate_killed": 206,
+    "released_survived__replicate_survived": 734
+   },
+   "released_killed_ids_never_killed_in_any_run": 0,
+   "released_survived_ids_killed_in_every_run": 0
+  },
+  "hyperlink": {
+   "ids": 75,
+   "released_killed": 29,
+   "exact_found_set_agreement_per_run": [
+    38,
+    40,
+    42,
+    36,
+    41,
+    40,
+    37,
+    40,
+    38,
+    42,
+    41,
+    43,
+    41,
+    39,
+    35,
+    37,
+    45,
+    36,
+    40,
+    39
+   ],
+   "killed_status_agreement_per_run": [
+    40,
+    43,
+    44,
+    40,
+    43,
+    43,
+    40,
+    44,
+    41,
+    43,
+    42,
+    45,
+    46,
+    42,
+    38,
+    39,
+    46,
+    38,
+    41,
+    41
+   ],
+   "session_cross_tab": {
+    "released_killed__replicate_killed": 178,
+    "released_killed__replicate_survived": 402,
+    "released_survived__replicate_killed": 259,
+    "released_survived__replicate_survived": 661
+   },
+   "released_killed_ids_never_killed_in_any_run": 0,
+   "released_survived_ids_killed_in_every_run": 0
+  }
+ },
+ "baseline_finds_on_unmutated_code": {
+  "hpack": 0,
+  "hyperlink": 5
+ },
+ "missing_stats_sessions": [
+  {
+   "name": "identity-hpack-huffman_table.py-00003",
+   "phase": "identity",
+   "missing": [
+    "test/test_huffman.py::TestHuffmanDecoder::test_huffman_decoder_properly_handles_all_bytestrings"
+   ]
+  }
+ ]
+}

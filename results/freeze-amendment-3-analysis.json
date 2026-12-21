@@ -1,0 +1,8 @@
+{
+ "label": "amendment-3-analysis",
+ "sealed_at": "2026-12-10T04:48:15+0530",
+ "files": {
+  "scripts/analyze_amendment3.py": "d706ab96ee486efdec9739f61702a1830c31a7b2c43844a119f7cdebef1074c1",
+  "tests/test_analyze_amendment3.py": "1017fe1ea7615e51432bb859a54f41492aac983a5a741ce5ff92a59b98709e7a"
+ }
+}

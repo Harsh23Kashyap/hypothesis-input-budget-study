@@ -1,0 +1,117 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-1.md",
+ "run": "run-3",
+ "command": "<workspace>/projects/study-297/environment/.venv/bin/python <workspace>/projects/study-297/scripts/run_amendment1.py --package <workspace>/projects/study-297 --run run-3 --sweep <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv --detections <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/tested_detections.csv",
+ "started": "2026-12-09T07:59:55+0530",
+ "finished": "2026-12-09T08:15:19+0530",
+ "exit_code": 0,
+ "seconds": 923.639,
+ "outputs": [
+  "results/run-3/baseline.json",
+  "results/run-3/primary.json",
+  "results/run-3/secondary.json",
+  "results/run-3/run-meta.json",
+  "results/run-3/progress.jsonl",
+  "results/run-3-decision.json"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "results/receipts/run-3.json.gz"
+ ],
+ "evidence_label": "actual local execution (released-output replay of the sweep), amendment 1",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json"
+ ],
+ "primary_result": {
+  "endpoint": "|error(goel_okumoto)| - |error(sbg)| at c = 100, H = 500, percentage points",
+  "point": 6.85,
+  "ci95": [
+   -5.31,
+   9.83
+  ],
+  "B": 2000,
+  "seed": 0,
+  "target_met": false,
+  "decision": "inconclusive"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.49,
+  "ci95": [
+   -5.33,
+   18.42
+  ],
+  "half_width": 11.88,
+  "target": "|error| <= 3.0",
+  "target_met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": false
+ },
+ "seed_stability_pp": {
+  "max_deviation_from_seed0": {
+   "sbg": 1.28,
+   "d_go": 0.54,
+   "d_mo": 0.24
+  },
+  "max_pairwise_seeds0to4": {
+   "sbg": 1.6,
+   "d_go": 0.54,
+   "d_mo": 0.41
+  }
+ },
+ "missed_protocol_expectations": [
+  "seed stability: largest endpoint deviation from seed 0 over seeds 1 to 4 (B = 1,000) is 1.28 points for the sBG interval, 0.54 for D(Goel-Okumoto), 0.24 for D(Musa-Okumoto); pairwise over seeds 0 to 4 it is 1.60, 0.54, 0.41; expected within 0.5"
+ ],
+ "versus_run_1": {
+  "primary_point": [
+   6.8488216003046665,
+   6.848821586761944
+  ],
+  "primary_ci95": [
+   [
+    -5.307972460380293,
+    9.829894602321545
+   ],
+   [
+    -5.307972460387068,
+    9.829894417355098
+   ]
+  ],
+  "primary_decision": [
+   "inconclusive",
+   "inconclusive"
+  ],
+  "sbg_error_pp": [
+   6.489812419172947,
+   6.489812419172947
+  ],
+  "sbg_ci95": [
+   [
+    -5.333768805438955,
+    18.424196278118277
+   ],
+   [
+    -5.333768805438955,
+    18.424196278118277
+   ]
+  ],
+  "cutoff_50_goel_okumoto_error_pp": [
+   20.120621598717747,
+   20.143933394317028
+  ],
+  "loto_sbg_error_pp": [
+   {
+    "min": 1.113952074918767,
+    "max": 7.483519920304538,
+    "n_tests": 136
+   },
+   {
+    "min": 1.113952074918767,
+    "max": 7.483519920304538,
+    "n_tests": 147
+   }
+  ]
+ }
+}

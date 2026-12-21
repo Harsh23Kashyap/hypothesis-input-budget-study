@@ -1,0 +1,3656 @@
+{
+ "amendment": 4,
+ "run": "run-8",
+ "E1_failure_rate": {
+  "sessions": 400,
+  "sessions_ok": 400,
+  "sessions_not_ok": 0,
+  "failures": 97,
+  "rate": {
+   "k": 97,
+   "n": 400,
+   "p": 0.2425,
+   "lo": 0.2030764095091307,
+   "hi": 0.286822422073032
+  },
+  "fail_within_100": {
+   "k": 10,
+   "n": 400,
+   "p": 0.025,
+   "lo": 0.013635091745936023,
+   "hi": 0.045401587871645666
+  },
+  "fail_after_100_within_500": {
+   "k": 87,
+   "n": 400,
+   "p": 0.2175,
+   "lo": 0.1798616207098898,
+   "hi": 0.2605128255889877
+  },
+  "share_of_failures_after_100": {
+   "k": 87,
+   "n": 97,
+   "p": 0.8969072164948454,
+   "lo": 0.8205423256074809,
+   "hi": 0.9430325066141896
+  },
+  "failure_input_index": [
+   {
+    "session": "idn-baseline-0002",
+    "found_at": 466
+   },
+   {
+    "session": "idn-baseline-0004",
+    "found_at": 220
+   },
+   {
+    "session": "idn-baseline-0007",
+    "found_at": 107
+   },
+   {
+    "session": "idn-baseline-0013",
+    "found_at": 342
+   },
+   {
+    "session": "idn-baseline-0018",
+    "found_at": 196
+   },
+   {
+    "session": "idn-baseline-0022",
+    "found_at": 434
+   },
+   {
+    "session": "idn-baseline-0024",
+    "found_at": 247
+   },
+   {
+    "session": "idn-baseline-0025",
+    "found_at": 258
+   },
+   {
+    "session": "idn-baseline-0027",
+    "found_at": 196
+   },
+   {
+    "session": "idn-baseline-0032",
+    "found_at": 185
+   },
+   {
+    "session": "idn-baseline-0033",
+    "found_at": 473
+   },
+   {
+    "session": "idn-baseline-0038",
+    "found_at": 91
+   },
+   {
+    "session": "idn-baseline-0041",
+    "found_at": 107
+   },
+   {
+    "session": "idn-baseline-0042",
+    "found_at": 291
+   },
+   {
+    "session": "idn-baseline-0048",
+    "found_at": 490
+   },
+   {
+    "session": "idn-baseline-0049",
+    "found_at": 82
+   },
+   {
+    "session": "idn-baseline-0050",
+    "found_at": 174
+   },
+   {
+    "session": "idn-baseline-0063",
+    "found_at": 179
+   },
+   {
+    "session": "idn-baseline-0067",
+    "found_at": 375
+   },
+   {
+    "session": "idn-baseline-0068",
+    "found_at": 92
+   },
+   {
+    "session": "idn-baseline-0073",
+    "found_at": 460
+   },
+   {
+    "session": "idn-baseline-0074",
+    "found_at": 358
+   },
+   {
+    "session": "idn-baseline-0079",
+    "found_at": 100
+   },
+   {
+    "session": "idn-baseline-0082",
+    "found_at": 275
+   },
+   {
+    "session": "idn-baseline-0085",
+    "found_at": 459
+   },
+   {
+    "session": "idn-baseline-0089",
+    "found_at": 72
+   },
+   {
+    "session": "idn-baseline-0095",
+    "found_at": 388
+   },
+   {
+    "session": "idn-baseline-0100",
+    "found_at": 481
+   },
+   {
+    "session": "idn-baseline-0103",
+    "found_at": 331
+   },
+   {
+    "session": "idn-baseline-0104",
+    "found_at": 266
+   },
+   {
+    "session": "idn-baseline-0105",
+    "found_at": 82
+   },
+   {
+    "session": "idn-baseline-0110",
+    "found_at": 468
+   },
+   {
+    "session": "idn-baseline-0116",
+    "found_at": 115
+   },
+   {
+    "session": "idn-baseline-0125",
+    "found_at": 184
+   },
+   {
+    "session": "idn-baseline-0128",
+    "found_at": 158
+   },
+   {
+    "session": "idn-baseline-0129",
+    "found_at": 133
+   },
+   {
+    "session": "idn-baseline-0133",
+    "found_at": 492
+   },
+   {
+    "session": "idn-baseline-0134",
+    "found_at": 288
+   },
+   {
+    "session": "idn-baseline-0137",
+    "found_at": 108
+   },
+   {
+    "session": "idn-baseline-0141",
+    "found_at": 130
+   },
+   {
+    "session": "idn-baseline-0143",
+    "found_at": 403
+   },
+   {
+    "session": "idn-baseline-0150",
+    "found_at": 455
+   },
+   {
+    "session": "idn-baseline-0152",
+    "found_at": 429
+   },
+   {
+    "session": "idn-baseline-0160",
+    "found_at": 249
+   },
+   {
+    "session": "idn-baseline-0164",
+    "found_at": 256
+   },
+   {
+    "session": "idn-baseline-0170",
+    "found_at": 273
+   },
+   {
+    "session": "idn-baseline-0172",
+    "found_at": 378
+   },
+   {
+    "session": "idn-baseline-0177",
+    "found_at": 162
+   },
+   {
+    "session": "idn-baseline-0178",
+    "found_at": 126
+   },
+   {
+    "session": "idn-baseline-0179",
+    "found_at": 408
+   },
+   {
+    "session": "idn-baseline-0181",
+    "found_at": 272
+   },
+   {
+    "session": "idn-baseline-0182",
+    "found_at": 365
+   },
+   {
+    "session": "idn-baseline-0183",
+    "found_at": 73
+   },
+   {
+    "session": "idn-baseline-0185",
+    "found_at": 371
+   },
+   {
+    "session": "idn-baseline-0194",
+    "found_at": 177
+   },
+   {
+    "session": "idn-baseline-0195",
+    "found_at": 184
+   },
+   {
+    "session": "idn-baseline-0197",
+    "found_at": 411
+   },
+   {
+    "session": "idn-baseline-0200",
+    "found_at": 311
+   },
+   {
+    "session": "idn-baseline-0201",
+    "found_at": 388
+   },
+   {
+    "session": "idn-baseline-0206",
+    "found_at": 159
+   },
+   {
+    "session": "idn-baseline-0207",
+    "found_at": 69
+   },
+   {
+    "session": "idn-baseline-0208",
+    "found_at": 282
+   },
+   {
+    "session": "idn-baseline-0214",
+    "found_at": 135
+   },
+   {
+    "session": "idn-baseline-0221",
+    "found_at": 404
+   },
+   {
+    "session": "idn-baseline-0227",
+    "found_at": 318
+   },
+   {
+    "session": "idn-baseline-0232",
+    "found_at": 378
+   },
+   {
+    "session": "idn-baseline-0233",
+    "found_at": 73
+   },
+   {
+    "session": "idn-baseline-0235",
+    "found_at": 215
+   },
+   {
+    "session": "idn-baseline-0237",
+    "found_at": 349
+   },
+   {
+    "session": "idn-baseline-0245",
+    "found_at": 420
+   },
+   {
+    "session": "idn-baseline-0254",
+    "found_at": 121
+   },
+   {
+    "session": "idn-baseline-0258",
+    "found_at": 433
+   },
+   {
+    "session": "idn-baseline-0275",
+    "found_at": 398
+   },
+   {
+    "session": "idn-baseline-0277",
+    "found_at": 271
+   },
+   {
+    "session": "idn-baseline-0282",
+    "found_at": 248
+   },
+   {
+    "session": "idn-baseline-0283",
+    "found_at": 375
+   },
+   {
+    "session": "idn-baseline-0289",
+    "found_at": 116
+   },
+   {
+    "session": "idn-baseline-0305",
+    "found_at": 217
+   },
+   {
+    "session": "idn-baseline-0308",
+    "found_at": 172
+   },
+   {
+    "session": "idn-baseline-0311",
+    "found_at": 330
+   },
+   {
+    "session": "idn-baseline-0313",
+    "found_at": 289
+   },
+   {
+    "session": "idn-baseline-0316",
+    "found_at": 108
+   },
+   {
+    "session": "idn-baseline-0325",
+    "found_at": 170
+   },
+   {
+    "session": "idn-baseline-0348",
+    "found_at": 337
+   },
+   {
+    "session": "idn-baseline-0349",
+    "found_at": 272
+   },
+   {
+    "session": "idn-baseline-0356",
+    "found_at": 65
+   },
+   {
+    "session": "idn-baseline-0359",
+    "found_at": 245
+   },
+   {
+    "session": "idn-baseline-0368",
+    "found_at": 437
+   },
+   {
+    "session": "idn-baseline-0371",
+    "found_at": 148
+   },
+   {
+    "session": "idn-baseline-0373",
+    "found_at": 253
+   },
+   {
+    "session": "idn-baseline-0375",
+    "found_at": 161
+   },
+   {
+    "session": "idn-baseline-0377",
+    "found_at": 254
+   },
+   {
+    "session": "idn-baseline-0380",
+    "found_at": 313
+   },
+   {
+    "session": "idn-baseline-0385",
+    "found_at": 144
+   },
+   {
+    "session": "idn-baseline-0390",
+    "found_at": 299
+   },
+   {
+    "session": "idn-baseline-0398",
+    "found_at": 460
+   },
+   {
+    "session": "idn-baseline-0399",
+    "found_at": 183
+   }
+  ],
+  "found_at_summary": {
+   "min": 65,
+   "median": 258,
+   "max": 492
+  },
+  "validcount_of_passing": [
+   500
+  ],
+  "labels": {
+   "flaky_on_unmutated": "confirmed",
+   "mostly_after_100": "yes"
+  }
+ },
+ "E2_cause": {
+  "per_failure": [
+   {
+    "session": "idn-baseline-0002",
+    "found_at": 466,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01d4\ud808\ude7ecl\u025f\u0254\u01f0\u0195\u025b\u926f\u974c\u0221\ud841\udf0c\u00ee\ud86d\udc86d.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01d4\ud808\ude7ecl\u025f\u0254\u01f0\u0195\u025b\u926f\u974c\u0221\ud841\udf0c\u00ee\ud86d\udc86d.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63",
+    "hostname_lengths": {
+     "chars": 100,
+     "utf8_bytes": 217,
+     "approx_ascii_bytes": 275,
+     "labels": 5,
+     "longest_label_approx_bytes": 57
+    }
+   },
+   {
+    "session": "idn-baseline-0004",
+    "found_at": 220,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.u\u0201\u1631\ud851\udeca\u63e2\u0185\u0205\u0251\u025c\u00f4\u0117\ud15e.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.u\u0201\u1631\ud851\udeca\u63e2\u0185\u0205\u0251\u025c\u00f4\u0117\ud15e.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05.\u01dfg\u020f\u020f\u0258\ud535\u0261\u0209\ud846\udc9c\u0144\u715a\ud84f\udc19\ub66f\u025b\u020b\u01f5\ud84d\ude4d\u8f05",
+    "hostname_lengths": {
+     "chars": 88,
+     "utf8_bytes": 212,
+     "approx_ascii_bytes": 267,
+     "labels": 5,
+     "longest_label_approx_bytes": 56
+    }
+   },
+   {
+    "session": "idn-baseline-0007",
+    "found_at": 107,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0258.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115.\u0258.\u0257\u01d6\u00eb\u00e1\u02384\u0213\u010b\u9cc6\u0113\u01ed\u0251y\u0127\u00f6\u0103\ud846\udf64\u0234\u0138\uc920\u014f\u0157\u01dc\u0115",
+    "hostname_lengths": {
+     "chars": 101,
+     "utf8_bytes": 206,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0013",
+    "found_at": 342,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113.\u025b\u01d0\u00ee\ud852\uddf7\u02633\u0173\u015b\u01557\ud854\udc2d\u00f59-e\u00f4\ud86a\ude5c\u00ff\u00ea\ud859\udc74\u0113",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 229,
+     "approx_ascii_bytes": 274,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0018",
+    "found_at": 196,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0266.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0266.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a.\u0123\u0217\u00e3\u01ab\u013c\u7183\u0119\ud84c\udff8\u01ad\u0183\ud856\udc18\u024br\u0249\u01ff\u0254\ud85f\udf4c\u01e5\ud869\ude08\u014f\u012d\u019a",
+    "hostname_lengths": {
+     "chars": 93,
+     "utf8_bytes": 214,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0022",
+    "found_at": 434,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6.\u01ce\u00f3\u01fb\ud84b\udc90\u0207\u66f1\uc3c4\ud849\udeff\uad1f\u01c1\u017a\u01bd\u0250\u024d\u0254\ud858\udcc6",
+    "hostname_lengths": {
+     "chars": 84,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0024",
+    "found_at": 247,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u016d\u0167\u01b6\ub308\ud857\udd1d\u01dd\u01dd'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u00e7\ud862\ude0d\u01ad\u47f3\u49d7\ud854\ude59\u0113\u00e7\u0171\u67f0\ud847\udf5e\u01fb\u01d0\u0127\u0262\u0117\u00df\u02216\u015d\ud853\udd50.\u016d\u0167\u01b6\ub308\ud857\udd1d\u01dd\u01dd",
+    "hostname_lengths": {
+     "chars": 95,
+     "utf8_bytes": 229,
+     "approx_ascii_bytes": 270,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0025",
+    "found_at": 258,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79.\u01dfg\u4963\u0199\u0254\u012f\u8aa3\u00f3\u00ea\ud85e\udeda\ud185\ud860\uddeb\u01d8\u01ce\u9bec\u0251\ua64d\ud25f\ud84d\udd79",
+    "hostname_lengths": {
+     "chars": 79,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 255,
+     "labels": 4,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0027",
+    "found_at": 196,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01b6\u0157\u00fcc\u00e7\u01a5\u0263\u026b\u0115\u0215\u0250\u015b\u0169\u023f\u0268\u0144\u2c54\u01f5\u01d6i\u0163\u024f\u01ce.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f.\u01b6\u0157\u00fcc\u00e7\u01a5\u0263\u026b\u0115\u0215\u0250\u015b\u0169\u023f\u0268\u0144\u2c54\u01f5\u01d6i\u0163\u024f\u01ce.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01b6\u0157\u00fcc\u00e7\u01a5\u0263\u026b\u0115\u0215\u0250\u015b\u0169\u023f\u0268\u0144\u2c54\u01f5\u01d6i\u0163\u024f\u01ce.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f.\u01b6\u0157\u00fcc\u00e7\u01a5\u0263\u026b\u0115\u0215\u0250\u015b\u0169\u023f\u0268\u0144\u2c54\u01f5\u01d6i\u0163\u024f\u01ce.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f.\u0175\u18a9\u0183\ud84a\udcdc\u011f\u0257\u01e9\ud85e\udead\u0157b\u0263\u01e9\u024dh\u0251\u0233\u00fb\u0263\u147f",
+    "hostname_lengths": {
+     "chars": 107,
+     "utf8_bytes": 220,
+     "approx_ascii_bytes": 270,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0032",
+    "found_at": 185,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u0221\uc290\u014b\u8acf\u0199\u0101\u0251\u0167\u01d2\u01ce\u0213.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u0221\uc290\u014b\u8acf\u0199\u0101\u0251\u0167\u01d2\u01ce\u0213.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0.\u013c1\u01a5\u01b4\u013c\u012b\ud854\ude66\u01fb\ud863\ude1b\u0153\u0267\u0213\u01df\ud86d\udd2f\u38c4\u00f2\u0146\u01d0\u0151\u0213\u525f\u01a5\u01d0",
+    "hostname_lengths": {
+     "chars": 107,
+     "utf8_bytes": 240,
+     "approx_ascii_bytes": 281,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0033",
+    "found_at": 473,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0251ff'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0144\u00ea\ubb4f\u00e9\u1307\u6fa5\u0225\u397f\u01bb\u0254j\ud85e\udc4f\u026c\u00e6\u0109\u0267\u019a\u748b\u71e7\u0127\u022d.\u0251ff",
+    "hostname_lengths": {
+     "chars": 91,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 262,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0038",
+    "found_at": 91,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u0255\u011b\u0159z\u0250\u2ce1\u014f\u0227\u021f\u0237\u010b\u3ec9\ud856\ude32\u01b0\u0138\ud843\udf54'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u013a\u0213\ud80c\ude1b\u013e\u00f1\ud857\udd5c\u0231\u01e7\u7fc8\u4486\u8965\u0211\u50f0\u01b4-\u00eb.\u0255\u011b\u0159z\u0250\u2ce1\u014f\u0227\u021f\u0237\u010b\u3ec9\ud856\ude32\u01b0\u0138\ud843\udf54",
+    "hostname_lengths": {
+     "chars": 84,
+     "utf8_bytes": 197,
+     "approx_ascii_bytes": 269,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0041",
+    "found_at": 107,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167.\u016f\u00f5\u6b8d\u00f9z\ud80c\udfdf\u026c\u0171\u00e6\u0159\u01c2\ud84a\udc80\u00fb\u00fa\u00eb\u01e9\u0185\u0109\u01c1\u00f6\u0167",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 234,
+     "approx_ascii_bytes": 279,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0042",
+    "found_at": 291,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0250\u00fb\u0142\u00e6\u00f0.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0250\u00fb\u0142\u00e6\u00f0.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239.\u0148\u0183\u01dc\u0199\ud844\ude3a4\u021b\u0249\u00e7\u5a11\u00e2\u00fb\u00ec\ud856\udd62\u0260\u015f\u017a\u90bd\u0251\u0259\u0221\u01b4\u020b\u01f9\u0239",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 234,
+     "approx_ascii_bytes": 271,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0048",
+    "found_at": 490,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0211b\u0161\u010bd\u0161\u00fe\ucea2\u82fb\u01bb\ud85a\ude9e\u00dfs\u018d\u0129\ud845\udfa3\ud86b\udd30.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0211b\u0161\u010bd\u0161\u00fe\ucea2\u82fb\u01bb\ud85a\ude9e\u00dfs\u018d\u0129\ud845\udfa3\ud86b\udd30.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129.\u017el\ud84c\uddd6\ubfa7\u01d0\u00f0\u013c\u015f\u00f9\u02156\u0159\u7446\u0233\u0171\u0ab5v\u0167\ud866\udf97\u0144\u0201\u0129",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 235,
+     "approx_ascii_bytes": 294,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0049",
+    "found_at": 82,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161.\u0215\u016f\u0161\u0260y\u01bd\u01d8\u018c\u025c\u0215\u011d\u0256\u0117\u01bf\u017c\u017a\u0103v\u44f6\u0161",
+    "hostname_lengths": {
+     "chars": 104,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0050",
+    "found_at": 174,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud85c\ude4a3\u010fd\u00f2\u00ee\u0101\u00f9\u01c2\u00f0\u4ab6\u00ff\u0157\u025e\u0105\u024f\u00df\u01c2.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud85c\ude4a3\u010fd\u00f2\u00ee\u0101\u00f9\u01c2\u00f0\u4ab6\u00ff\u0157\u025e\u0105\u024f\u00df\u01c2.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc.\u0142\u72f4\u00e6\u0253\u018d\u0258\ua822\u00ee\u00e7\ud853\ude9d\ud86a\udc32\ud858\uded3\u00ed\u8c0a\u0165\ud84c\udefc",
+    "hostname_lengths": {
+     "chars": 86,
+     "utf8_bytes": 213,
+     "approx_ascii_bytes": 258,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0063",
+    "found_at": 179,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea.\u0142\u5311\u015f\u502c\u0153\u306b\u022f\u0203\u013a\ud850\udda0\u0255o\u00f4\u8138\u012f\u00e9\ud860\udd4e\u026a\u00ea",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 229,
+     "approx_ascii_bytes": 284,
+     "labels": 5,
+     "longest_label_approx_bytes": 56
+    }
+   },
+   {
+    "session": "idn-baseline-0067",
+    "found_at": 375,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: 't\ucec0\u1c1d\u01dd\u3958\u012b\u0169\u010b\u01bea\u0231\u01b4j.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "t\ucec0\u1c1d\u01dd\u3958\u012b\u0169\u010b\u01bea\u0231\u01b4j.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f.\ud4b0\u0127\u0f49\u00f6\u013c\u0249\u0131\ud84c\udf14\u0237\u160d\ud851\udec7\ud84b\ude81\u0142rl\ud84e\udff5\u022b\ud848\udfbf\u0180\u015f",
+    "hostname_lengths": {
+     "chars": 97,
+     "utf8_bytes": 234,
+     "approx_ascii_bytes": 284,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0068",
+    "found_at": 92,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0169\u00f0\u01f5\u00f0\u025b\u0169\u00df\ud849\udd69\u0199\u01e7\u0238f\ud846\udd68\u0253.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f.\u00f8\ud86d\udd43\u01e7\u0234p\u02019\u018d\u01ad\ud85d\udc8f\u0159\u015f.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0169\u00f0\u01f5\u00f0\u025b\u0169\u00df\ud849\udd69\u0199\u01e7\u0238f\ud846\udd68\u0253.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f.\u00f8\ud86d\udd43\u01e7\u0234p\u02019\u018d\u01ad\ud85d\udc8f\u0159\u015f.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f.\u0242\u0151\ube25w\u0242\u9065\u016by\u013e9\u0256\u6e4c\u0261\u01d6\u020b\u00ff\u022b\u01ff\ud86c\udf3b\u0253\u0262\u017c\u0263\u011f",
+    "hostname_lengths": {
+     "chars": 102,
+     "utf8_bytes": 211,
+     "approx_ascii_bytes": 262,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0073",
+    "found_at": 460,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229.\u0231\u0105\u025e\ud843\udfdb\u5d01\u0125\u01ff\u011f\u01d6\u0113\ud86a\udcd4w\ud84c\ude04\u01ce\u0247\u00f5\ud229",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0074",
+    "found_at": 358,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd.\u01fb\u01fb\u01ef6\u3d3c\ud855\udc179\u01c3\u01df\u024b\u1e93\ud84e\ude36\u00ef\u017e\u01c1\u021f\u848cd",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0079",
+    "found_at": 100,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\ub321\u01bd\u0253\u0155\u01dc\ud84b\udfc2\u0165\u01c0.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\ub321\u01bd\u0253\u0155\u01dc\ud84b\udfc2\u0165\u01c0.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a.\u012f\u0240\u0234\u0115\u0229\ud865\udd7e3\u01ad\u00f8\u021b\u0240\ud84b\udece\u025a\u0209\u01be\u025a\ud863\uddfb\u00ef1\u010d\u844a",
+    "hostname_lengths": {
+     "chars": 96,
+     "utf8_bytes": 211,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 58
+    }
+   },
+   {
+    "session": "idn-baseline-0082",
+    "found_at": 275,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud840\udc44\u00f6\u00ed\u00e2\u01ab\u0123\u00e9\u01be1\u0148\u0217\ud84b\udca8\ud808\ude0c\u0237\u00e6\u018c.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w.\ud840\udc44\u00f6\u00ed\u00e2\u01ab\u0123\u00e9\u01be1\u0148\u0217\ud84b\udca8\ud808\ude0c\u0237\u00e6\u018c.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud840\udc44\u00f6\u00ed\u00e2\u01ab\u0123\u00e9\u01be1\u0148\u0217\ud84b\udca8\ud808\ude0c\u0237\u00e6\u018c.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w.\ud840\udc44\u00f6\u00ed\u00e2\u01ab\u0123\u00e9\u01be1\u0148\u0217\ud84b\udca8\ud808\ude0c\u0237\u00e6\u018c.\u00e7\u0242\u0213\u0242\u017e\u014b\ud81b\udf9d\u0233\u3dc8\u6b50\u7df2\u0240\ub131\u0161\u013e\u0173\u011d\u019a\u0180\ud844\udcd6w",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 225,
+     "approx_ascii_bytes": 273,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0085",
+    "found_at": 459,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f.\ud868\uddcd\ud85d\udc1b\u00f8\u50b6\u9b19\u018d\u025b\u010d\u025c\u01d4\u011bt\u00ee\u0171\u022d\ud869\udf3f",
+    "hostname_lengths": {
+     "chars": 84,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 50
+    }
+   },
+   {
+    "session": "idn-baseline-0089",
+    "found_at": 72,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d.\ud862\udf39\ud856\udc44\u91e6\ud852\udf18\u021b\u015d\u00e8\u0123\u0209\u0144\ud869\ude3e\u0115\u021fk\u01a5\u0266\u01e1\u016d",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 224,
+     "approx_ascii_bytes": 274,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0095",
+    "found_at": 388,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u0153\u0235.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u0153\u0235.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z.\u00ec\u0109\u00e1\ud84a\udf48\ud847\uded2\u0242\u0159\u0234\u01eb\u015d\u2c7b\u013e\u0175\u00e33\u01e1\u0177\u0163\u015f\u00ea\u01f5\u00f9\u0240\u0211\u0239z",
+    "hostname_lengths": {
+     "chars": 110,
+     "utf8_bytes": 228,
+     "approx_ascii_bytes": 266,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0100",
+    "found_at": 481,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0183\uca93\u015b\ud853\ude3a\u017c.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5.\u0183\uca93\u015b\ud853\ude3a\u017c.\u0121\u025d\u00ffw\ud84d\udce1\u012d\ud854\udce0\u0111\u3612\u72a4\u021f\u01d0\u01ed\u00f8\u01b0\u01a8\u0252\u0151\u645c\ud842\udefb\u00e5",
+    "hostname_lengths": {
+     "chars": 93,
+     "utf8_bytes": 217,
+     "approx_ascii_bytes": 272,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0103",
+    "found_at": 331,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219.\u013a\u015f\u015f\u019ag\uadc5\ud848\udea6\u012b\u019b\uc241\ud853\udcdb\ud855\udc94\u0105\u3eaej\u025e\u0219",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 269,
+     "labels": 5,
+     "longest_label_approx_bytes": 53
+    }
+   },
+   {
+    "session": "idn-baseline-0104",
+    "found_at": 266,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.9\u0135\u0129r\u0260\u00f4\u026c\u87da\u01a5\u0247\u0161\u0127\ud869\udd2d\u02531.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2.9\u0135\u0129r\u0260\u00f4\u026c\u87da\u01a5\u0247\u0161\u0127\ud869\udd2d\u02531.\u00eb\u00eb\u0183\u0180\ud865\uddb8\u0119\ud85c\ude11\u00df\u025c\u01b49\u00fd\u0239\ud850\ude2c\u9a93\ud86b\ude1e\u00f2",
+    "hostname_lengths": {
+     "chars": 87,
+     "utf8_bytes": 202,
+     "approx_ascii_bytes": 256,
+     "labels": 5,
+     "longest_label_approx_bytes": 53
+    }
+   },
+   {
+    "session": "idn-baseline-0105",
+    "found_at": 82,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u00f9\u494e\u5726a\u0235.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u00f9\u494e\u5726a\u0235.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0.\u0137\u02054\u0238\u01ba\ud851\udd43e\u01a5\u0257\u013am\u01d0\u01e5\ud869\udcb7\u00ef\u00fe\u00e4\u52ef\u00fb\ud81a\uddd7\u01c0",
+    "hostname_lengths": {
+     "chars": 93,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 59
+    }
+   },
+   {
+    "session": "idn-baseline-0110",
+    "found_at": 468,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s.\u0180\u0262\u7e79\u5d32\u0227\u01dc\u018c\u0153\u01b9\u5c44p\u01eb\u0188\u00e3\ud853\udf43i\u0137s",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 194,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0116",
+    "found_at": 115,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df.\u0142\ud853\udd27\u64a8\u0231\u01ff\u7708\u017a\u010f\u01f0\u019b\uc433\u0229e\u0142\u00e4\u00f6\u01b4\u01df",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0125",
+    "found_at": 184,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: 'd\u01d4\uc46e\u0103\u010f\u71f0a\u00e1.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "d\u01d4\uc46e\u0103\u010f\u71f0a\u00e1.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh.\u01ba\u017e\ud84e\udc78\u015f\u016b\u019b\u0201\u010b\u01ab\u01c1\u00eb\u837f\u36f7\u01ba\ud856\uddb5\u0254\u01f9\u0144\ud86d\udcfbrm\u014dh",
+    "hostname_lengths": {
+     "chars": 104,
+     "utf8_bytes": 224,
+     "approx_ascii_bytes": 278,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0128",
+    "found_at": 158,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb.\u0255\u010b\ub26d\u0117p\u54a5d\u0227\u998a\u024b\ud867\udc72\u016d\u020dz\u0229\ud842\ude2f\u01eb",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 194,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0129",
+    "found_at": 133,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u015b.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u015b.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229.\u0267\u025e\u0159\u0234\u00f4\u015f\u01f9\u0258\u0119\ubc1b\ud867\ude61\ud847\udd7f\u01c2\u00f53\u014d\u0169\u0119\u0109\u01a1\u0148u\u025b\u0229",
+    "hostname_lengths": {
+     "chars": 101,
+     "utf8_bytes": 210,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0133",
+    "found_at": 492,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be.\u0268\u0213\u01c2\u0111\u0185m\u01bd\u00df\ud841\udcc1\u0125\u0207\u021b\u00e3v\u019e\u0261\u0211\u465b\u01fb\u01be",
+    "hostname_lengths": {
+     "chars": 104,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0134",
+    "found_at": 288,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u011b\u014b\u0229\u0109n\u023f2g\u011b\u0259\u019b\u101f\u01e9.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u011b\u014b\u0229\u0109n\u023f2g\u011b\u0259\u019b\u101f\u01e9.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1.\u0249\u00f0\u0107s\u012dy\ud80c\udf47\u00f1\u01213\ud84e\uddd6\ud844\udcb7\uc09a\u01c3\u00fbg\u0240\u0254\u018c\u00e5\u0253\u01a3\u01e1",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 224,
+     "approx_ascii_bytes": 275,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0137",
+    "found_at": 108,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u0188\u0105\u01e1\u64ce\u01bf\u0137\u0171\ua1dd\u00f9\u0238\ud840\udf04\ud85b\udef7\u6a62\u00df\u014d.\u0188\u0105\u01e1\u64ce\u01bf\u0137\u0171\ua1dd\u00f9\u0238\ud840\udf04\ud85b\udef7\u6a62\u00df\u014d'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u016d\u7f1c\u0195\u5064\u00f2\u5fec\ud84b\udc15\u580e\u00e9\ud846\udd3a\u01fb\u00df\u01dd\u0266\ud864\uddb9\u0101\u8fd4.\u0188\u0105\u01e1\u64ce\u01bf\u0137\u0171\ua1dd\u00f9\u0238\ud840\udf04\ud85b\udef7\u6a62\u00df\u014d.\u0188\u0105\u01e1\u64ce\u01bf\u0137\u0171\ua1dd\u00f9\u0238\ud840\udf04\ud85b\udef7\u6a62\u00df\u014d",
+    "hostname_lengths": {
+     "chars": 85,
+     "utf8_bytes": 213,
+     "approx_ascii_bytes": 271,
+     "labels": 5,
+     "longest_label_approx_bytes": 57
+    }
+   },
+   {
+    "session": "idn-baseline-0141",
+    "found_at": 130,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u01ab\u0262\u00eb\u5230\u00f2\u016b\u017e\u0175\ud844\udcee\ucc12\u01d4\u0115\u0256\ud852\udda2\u00f2\u01d41\ud84f\udfb5\u0135\ud843\udd92'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u0213\u011f\u016d\u0180\u0192\u0253\u0233\u02636\u00f9\u019e\u0111\ud862\udcdd\u0253\ud846\udfb6\u021d\u0260\u022d\u012d\u010b\u0269.\u01ab\u0262\u00eb\u5230\u00f2\u016b\u017e\u0175\ud844\udcee\ucc12\u01d4\u0115\u0256\ud852\udda2\u00f2\u01d41\ud84f\udfb5\u0135\ud843\udd92",
+    "hostname_lengths": {
+     "chars": 108,
+     "utf8_bytes": 233,
+     "approx_ascii_bytes": 277,
+     "labels": 5,
+     "longest_label_approx_bytes": 57
+    }
+   },
+   {
+    "session": "idn-baseline-0143",
+    "found_at": 403,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: 'r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5.r3\u8dc9\u0153\u4971\u020f\uc8fb\u00fa\ud85a\ude46\u0155\ud848\udc7c\u0117\ud80c\udcba\u024d\u0105\u0173\u01a5",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 269,
+     "labels": 5,
+     "longest_label_approx_bytes": 53
+    }
+   },
+   {
+    "session": "idn-baseline-0150",
+    "found_at": 455,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6.\u01e1\u02691c\u01e3\u00fe\u01bb\u0240\ud85f\udcd1\u0135\u46d2\u0137\u01a3\u0135\u0148\u01be\ud863\udea7\u01b6\u01f0\u00e6",
+    "hostname_lengths": {
+     "chars": 104,
+     "utf8_bytes": 219,
+     "approx_ascii_bytes": 269,
+     "labels": 5,
+     "longest_label_approx_bytes": 53
+    }
+   },
+   {
+    "session": "idn-baseline-0152",
+    "found_at": 429,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u029c\u5379\u0175\ubc92\u0121\u01a3\u0252\u00ed.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a.\u029c\u5379\u0175\ubc92\u0121\u01a3\u0252\u00ed.\u01d0\ud84f\uddb3\u01ff\u0251\u00ed\ud85c\udfbd\u01f9\ud3b2\u0192\u0268\u00e9\u015bl\u3e4e\u012f\u01d4\u0e3a\u025c\u02420\u0259\u013a",
+    "hostname_lengths": {
+     "chars": 100,
+     "utf8_bytes": 218,
+     "approx_ascii_bytes": 275,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0160",
+    "found_at": 249,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '5\u01ab\u6b80f\u01a3\u0188\u00f4\u01e7.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236.\u019e\u0262\ud84f\udc02\u01a5\u0157\u00e7\u0115\u0207\u01fb\u024d\ubc5a\u0180.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "5\u01ab\u6b80f\u01a3\u0188\u00f4\u01e7.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236.\u019e\u0262\ud84f\udc02\u01a5\u0157\u00e7\u0115\u0207\u01fb\u024d\ubc5a\u0180.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236.\u015d\u024bp\u0225\u0253\ua34e\ud85f\udd31\u0217\u00fd\u0215\ucb50\u0260\u0142\u01ad\u0233\u0177\u00f8\ud851\udc09\u00fe\u012f\ub705\u00fa\u0236",
+    "hostname_lengths": {
+     "chars": 93,
+     "utf8_bytes": 202,
+     "approx_ascii_bytes": 255,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0164",
+    "found_at": 256,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u51e0\u01d8\u0129\u00e0\u3ec1\u01e7\u00ed\u01a5\u0135\u0262\u018d\u01fde.\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u51e0\u01d8\u0129\u00e0\u3ec1\u01e7\u00ed\u01a5\u0135\u0262\u018d\u01fde'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u51e0\u01d8\u0129\u00e0\u3ec1\u01e7\u00ed\u01a5\u0135\u0262\u018d\u01fde.\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u0121\u9388\u3779\ud854\ude80b\u01ba\ud852\ude24\u0171\u011d\u0257\u01d4\u0ebb\u01551\u8af8\u0192\u00ee\u01c3\u0225\u01e3\u0237.\u51e0\u01d8\u0129\u00e0\u3ec1\u01e7\u00ed\u01a5\u0135\u0262\u018d\u01fde",
+    "hostname_lengths": {
+     "chars": 93,
+     "utf8_bytes": 202,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0170",
+    "found_at": 273,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e.\u0127\u0171\u0101\u01dai\u00fc\u0247\u0233\u0173\u01aa7\ud847\udc76\ud86d\udc32\u0192\ubbdc\ud861\udf46\u01fb9\u025e",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 214,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 50
+    }
+   },
+   {
+    "session": "idn-baseline-0172",
+    "found_at": 378,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01a8\ud86b\udf6b\u0249\u022do.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01a8\ud86b\udf6b\u0249\u022do.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb.\u0201\u01f0\ud84c\udd5c\u0148m\u013e\u01ad\u0227\u0125\u01eb\u0252\u011f\u019e\u00ec\u0217\ud848\udd1d\ud847\ude50\u0231\ud86d\udca5\u010f\u013a\ud85c\udcbb",
+    "hostname_lengths": {
+     "chars": 97,
+     "utf8_bytes": 227,
+     "approx_ascii_bytes": 276,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0177",
+    "found_at": 162,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.a\u01d8\ud851\uddee\u00e2.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.a\u01d8\ud851\uddee\u00e2.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207.\ud85c\udf9c\ud842\udff6\u01bf\u025d\ud800\udcdd\u0155\u4f0c\u00e8\u00e9\u0148\u025b\u17cf\u0167\u0251\u00fb\ud86a\udcd9n\u022b\u00f8\u00fe\u0207",
+    "hostname_lengths": {
+     "chars": 92,
+     "utf8_bytes": 217,
+     "approx_ascii_bytes": 261,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0178",
+    "found_at": 126,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\ud840\udf5f\u0129\u0117'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\u00f4\u01a13\ud81a\ude23\u0163\u01d0\u0229\ud860\ude6b\u0262\u015f\u5b4f\ufa27\u0251\u01d4\u024d\u00ff\u017a\u01ad\u0173\u01b9\u0215\u01d6\u0188.\ud840\udf5f\u0129\u0117",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 216,
+     "approx_ascii_bytes": 270,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0179",
+    "found_at": 408,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u022f\u0151\u0199\u01da6\u00e5\u02621\u01535\u01f5.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce.\u022f\u0151\u0199\u01da6\u00e5\u02621\u01535\u01f5.\u0250\u01d44s\u024b\u01aa\u013e\u025e\u0201\u0261\u0211\u01ef\u00efc\u026a\ud858\udfa1\u01ce\u022f\u0205\u1418\u01133\u016f\u018d\u01b0\u01bf\u01ce",
+    "hostname_lengths": {
+     "chars": 123,
+     "utf8_bytes": 235,
+     "approx_ascii_bytes": 275,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0181",
+    "found_at": 272,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u01b4\u0252\u01b4\ud860\udd3a.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u01b4\u0252\u01b4\ud860\udd3a.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155.\u4f69\u020b\u8463\u0148\u01b9\u022d\ud848\udda1\ua0ea\u01dc\u00f1\u0148\ud85a\udcd9\u0157\u01d6\u0203\u00e9a\u024f\u5bc4\u0167\u0155",
+    "hostname_lengths": {
+     "chars": 92,
+     "utf8_bytes": 210,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0182",
+    "found_at": 365,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: 'r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.\u00f2\u0157.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e.\u00f2\u0157.r\ud84f\udef6\u0151-\u2c4a\u0146\u0127\u00fc\u01bb\u024d\u0215\uc999\u4cea\u0157\u01f9\u00f1\u01b6\u0109\u0256\u0221\u01ba\u711e",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 200,
+     "approx_ascii_bytes": 261,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0183",
+    "found_at": 73,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0183\u0250d\u00f4\u0227\u024f\u01e1\u01be\u012f\u024d\u0161\u01e5\u00ea\ud85d\uded8\u026c\u01d4.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0183\u0250d\u00f4\u0227\u024f\u01e1\u01be\u012f\u024d\u0161\u01e5\u00ea\ud85d\uded8\u026c\u01d4.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138.\ucc34\u01b9\u00f8\u01a1\u01b6\u0250\ud86d\udf9f5\u025c\u0237\u01eb\ud842\udf46\u00e8\u0127\u1ddaz\u01dd\u0138",
+    "hostname_lengths": {
+     "chars": 92,
+     "utf8_bytes": 197,
+     "approx_ascii_bytes": 262,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0185",
+    "found_at": 371,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70.\u40f9\u01fd\u00ed\u01eb\ud844\udf17\u01a5\u0258\u00fd\u0258\u0250\ud80c\uddab\u0223\u13ef0\u023f\u0265\u0229\ud850\ude70",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 219,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0194",
+    "found_at": 177,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0262\ud843\udcfd\ud865\udd695\u010f.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0262\ud843\udcfd\ud865\udd695\u010f.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249.\u0247\u01f0\u00e3\u0229\ud859\udec8\u01f5\u021b\u8229\u01da\u025d\u0233\ud841\uddd3\u01b4\u01bd\u015b\ud848\ude38\u02378\u0137\u025d\ud842\udf2e\u0249",
+    "hostname_lengths": {
+     "chars": 97,
+     "utf8_bytes": 225,
+     "approx_ascii_bytes": 273,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0195",
+    "found_at": 184,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u021b\u01c3\u8a58\u01f5\u01ef\u01f0\u0127\u00efn\ud72f.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed.\u021b\u01c3\u8a58\u01f5\u01ef\u01f0\u0127\u00efn\ud72f.\u00f0\ud851\udc5a\u00e8\u01e57\u83df\u0192\u019e\u01be\u02534\u01f9\u026c\ud867\udcea\uc131\u025b\u00e0\ud80c\udfab\u00e2q\u023f\u01ed",
+    "hostname_lengths": {
+     "chars": 102,
+     "utf8_bytes": 221,
+     "approx_ascii_bytes": 273,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0197",
+    "found_at": 411,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b.\u00fd\u0183\u01d8\u0250e\u0253\u019el\u018d\u00f9\u00f2\ub91d\u01b4\u0207\u0255\u026b\u0255\u3678\u9163\u01ef\u016b",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 219,
+     "approx_ascii_bytes": 274,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0200",
+    "found_at": 311,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137.\u0125\u024f\u00eb\u0260\u0144\u66fa\u0119\u025a\u010b\u010d\u0113\u00ec\ud850\udfa3\ud84c\udc49\u0209\u0192\u0192\u0267\u0658\u0137",
+    "hostname_lengths": {
+     "chars": 104,
+     "utf8_bytes": 229,
+     "approx_ascii_bytes": 279,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0201",
+    "found_at": 388,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\ud80c\ude7b46\ud84d\udcbf\u0235\u0138\ud84e\udf22\u0146j\u0233\u0185g\u0180'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\u019eu\ud840\ude65\u015d\u75a1\ucbcb\u00faw\u023c\u0151\u00fd\u0192\u0107\u01d4\ud850\udea5u\u0236\u01f0\u022b\u01a1\u0219.\ud80c\ude7b46\ud84d\udcbf\u0235\u0138\ud84e\udf22\u0146j\u0233\u0185g\u0180",
+    "hostname_lengths": {
+     "chars": 101,
+     "utf8_bytes": 212,
+     "approx_ascii_bytes": 265,
+     "labels": 5,
+     "longest_label_approx_bytes": 56
+    }
+   },
+   {
+    "session": "idn-baseline-0206",
+    "found_at": 159,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1.\u00f9\ud85b\udf6d\u019aj\ud855\udcc6\u0229\u0238w\u01e9\u00f2mt\u0127\ud84f\udfbd\u0135\u6b05\u00ea\u62e1",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0207",
+    "found_at": 69,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259.\ud86a\udfc5\u0157\u0153\ub34c\u0256\u013a\u00e9x\u016b\u0209\u01bb\u010f\u022b\u01c3\u01d0\u9684\u0259",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 189,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 50
+    }
+   },
+   {
+    "session": "idn-baseline-0208",
+    "found_at": 282,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247.\ud85e\udc61\u013ed\u012d\ud867\udd8dz\ud858\udeec\u01e1\ud846\udc06\u025d\u019b\u0260\u0111\u00f0b\ud854\udc26\u01c1\u012d\u0260\u01480\u0247",
+    "hostname_lengths": {
+     "chars": 114,
+     "utf8_bytes": 254,
+     "approx_ascii_bytes": 294,
+     "labels": 5,
+     "longest_label_approx_bytes": 58
+    }
+   },
+   {
+    "session": "idn-baseline-0214",
+    "found_at": 135,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud808\udc2f\u015b.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud808\udc2f\u015b.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27.\u01e3\u00fa\u022f\u01fb\u01d2\u01fb\u01da2\u00e3\ud862\uddaa\u01da\u01b4\u019b\u00f6\u023fr\u00ed\ud844\udd17\u1ce5\u3af0\u0163\u01c0\u0111\u023f\ud861\ude27",
+    "hostname_lengths": {
+     "chars": 106,
+     "utf8_bytes": 234,
+     "approx_ascii_bytes": 268,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0221",
+    "found_at": 404,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\ud80c\udce1\u015f\u01da\u4c93\u0239.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\ud80c\udce1\u015f\u01da\u4c93\u0239.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc.\u00e6\u01442\u010f\u01d4\u0123\u01ff\ua572\u024b\u550b\ua099\ud844\udced\u01b0\uc3b1\u01c0\u01c3\u00fa\u01e9\u0111\u56bc",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 201,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0227",
+    "found_at": 318,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.w\u0117\u0207\u015b\u016d\u011d\u0135.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.w\u0117\u0207\u015b\u016d\u011d\u0135.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce.\u026a\ud845\udddf\u0247\u0180\u02545\u0107\u0260\ud85f\udd5b\uc78c\u0115\u71c8\u014f\u0161\u00e8\u0240\u00f6\u00eb\u0237\u5c5b\u01ce",
+    "hostname_lengths": {
+     "chars": 95,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0232",
+    "found_at": 378,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263.\u0105\u0238j\ud844\udfcc\ud864\udcaf\u010f\u00f5\ud845\udd7f\u014b\ud85a\udf60\u0101\u00f4\u01c2\u0235\u00fb\u01e5\u0263",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 50
+    }
+   },
+   {
+    "session": "idn-baseline-0233",
+    "found_at": 73,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b.\u013a\u0109\u00ea\u0211\u019bb\u0137\u018d\u026c\ud81a\udd7a\u01bb\u00fa5\u0199o\u00f9\u01c05\u02640\u010b",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0235",
+    "found_at": 215,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.v\ud841\udf66u\u0261\u00f9\u018d\u6c15\u0151\u0251'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.\u0119\ud844\udd2e\u0238\u021f\u022f6\u0138\u00ee\u00e6\ud855\udf5c\u018d\u7bce\u0233\u0209\u01bb\u025e\u01d8\u0236\u0142\u0268\u0195.v\ud841\udf66u\u0261\u00f9\u018d\u6c15\u0151\u0251",
+    "hostname_lengths": {
+     "chars": 97,
+     "utf8_bytes": 207,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0237",
+    "found_at": 349,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe.\u01eb5\u0221\ud858\udfcb1\u0115\u020b\u026b\u01dc\u4646\u018c\ud857\udc7e\u019a3\u0180\u5eff\u91a9\u0119u\u01ce\uaefe",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 234,
+     "approx_ascii_bytes": 299,
+     "labels": 5,
+     "longest_label_approx_bytes": 59
+    }
+   },
+   {
+    "session": "idn-baseline-0245",
+    "found_at": 420,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d.\u0157\u0257\u012f\u0207\u0144\u01d6\u0234\u0257\u0115i\u01ce\u00ee\ud140\u4683\u02390\u0135\u0188\u01ddy\u015d",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 279,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0254",
+    "found_at": 121,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d.\u0148\u540b\u0171\u0a21\u0138\u024b\u0129\ud84c\udc4c\u0146\u025b\ud800\udfc0\u0237\u38a5\ud843\udea0\u0171\u01fft\u015d",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 224,
+     "approx_ascii_bytes": 274,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0258",
+    "found_at": 433,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u195c\u0240.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u195c\u0240.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n.\u00e5\u0240\u0237\ub992\u0129\ud85f\ude7f2\ud86d\ude0d37\ud867\udde8x5\u01aa\u8855m\u0219\u014d\u00fb\u00e1\u026a\u00ff\u0240n",
+    "hostname_lengths": {
+     "chars": 102,
+     "utf8_bytes": 205,
+     "approx_ascii_bytes": 267,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0275",
+    "found_at": 398,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01ad\u017c.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265.\u01ad\u017c.\u01c2\ud852\udc78\u368a\ud86c\udcc03\u015b\u020f\u021f\u0159\u026a\u011d\u4d0d\ud854\udd5f\u00fd\u02392\u5c79\u010b5\u018cy\u0265",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 265,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0277",
+    "found_at": 271,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u013cy\u01a8\u0229\ud84e\udc94\u017c\u01b0\u435f\ua98e\ud866\udc38\u025d\u011f\u0117\u01e3\u01ba\u01da\u0129\u01f0k\u01da\u025c\u01d0\u019a.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4.\u013cy\u01a8\u0229\ud84e\udc94\u017c\u01b0\u435f\ua98e\ud866\udc38\u025d\u011f\u0117\u01e3\u01ba\u01da\u0129\u01f0k\u01da\u025c\u01d0\u019a.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u013cy\u01a8\u0229\ud84e\udc94\u017c\u01b0\u435f\ua98e\ud866\udc38\u025d\u011f\u0117\u01e3\u01ba\u01da\u0129\u01f0k\u01da\u025c\u01d0\u019a.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4.\u013cy\u01a8\u0229\ud84e\udc94\u017c\u01b0\u435f\ua98e\ud866\udc38\u025d\u011f\u0117\u01e3\u01ba\u01da\u0129\u01f0k\u01da\u025c\u01d0\u019a.\u022b\u0219\u00f9\u023f\u00ff\u01e5\u00ef\ud80c\ude82\u0113\u514e\u01f9\uc6f2\ud85e\udea2\uccc4",
+    "hostname_lengths": {
+     "chars": 92,
+     "utf8_bytes": 209,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0282",
+    "found_at": 248,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223.\ucf7bo\u0177\u0121\u01a8\u00fe\ud855\udfe9\u0231\u1d25\u0255\u016f\u0242\ud867\udd55\ud84b\ude10\u00f07\ud855\udde9\u0223",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 224,
+     "approx_ascii_bytes": 284,
+     "labels": 5,
+     "longest_label_approx_bytes": 56
+    }
+   },
+   {
+    "session": "idn-baseline-0283",
+    "found_at": 375,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01b0he\u01f9\u01c0\u01df\u01e9\u01a1\u024d\u0258\ud859\udcea\u015fm.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01b0he\u01f9\u01c0\u01df\u01e9\u01a1\u024d\u0258\ud859\udcea\u015fm.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d.5\u0f67\u01372\u0266\u0146\u0239\u0255\u024f\u0256\u024b\u015d\u4a7dm\ud852\uded3\u0267\ud866\udef0\u0227\u0211s\ub805\ud865\udfdd\u025d",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 233,
+     "approx_ascii_bytes": 287,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0289",
+    "found_at": 116,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u1388\u01f9\u9cf6\u0211\u01d0\u023f\u017em\u01d0\u0177\u0225\u00e3\u693d\u0115s\ud848\ude3f\u0221\u0188\u00fe\u0144\u00fc0'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u0173\u0266n\u01e1\ud86d\udf09\ud86d\udefd\u01e1\u025b\u0207\u0203\u0142\u020d\u0142\ud84f\udcbf\u0263\u0183\u59b3.\u1388\u01f9\u9cf6\u0211\u01d0\u023f\u017em\u01d0\u0177\u0225\u00e3\u693d\u0115s\ud848\ude3f\u0221\u0188\u00fe\u0144\u00fc0",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 210,
+     "approx_ascii_bytes": 258,
+     "labels": 5,
+     "longest_label_approx_bytes": 58
+    }
+   },
+   {
+    "session": "idn-baseline-0305",
+    "found_at": 217,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u022f\u39611\u9522\ud85c\ude84\u00e3\u01ef\ub62e\u0135\u013c.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u022f\u39611\u9522\ud85c\ude84\u00e3\u01ef\ub62e\u0135\u013c.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229.\u0207\u016bakd\ud035\ud867\udedd\u0223\u01b4y\u0261\u0252s\u0215c\u0269\ud85f\udefe\u0247\u0266\u0266\u019b\u0229",
+    "hostname_lengths": {
+     "chars": 102,
+     "utf8_bytes": 200,
+     "approx_ascii_bytes": 256,
+     "labels": 5,
+     "longest_label_approx_bytes": 54
+    }
+   },
+   {
+    "session": "idn-baseline-0308",
+    "found_at": 172,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219.\u0111\u0109\u01d2\u025c\u7839y\ud860\udec3\u8553\ud866\udd28\u01d6\u00f8\u0234\u0260\u026c\u026c\u0157\u0219",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0311",
+    "found_at": 330,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud841\udcc4\u01159\u0183\ub698\u4c6a\u01d6\ud84a\udcc7\u00f8\u0213\u0101\ud196\ubf25\ud865\udead\u011f\u0265.\u00e9\uac98\ua2ba\u0235\u0236\u58faj\u0103\u0209\ud844\udfce\u00f8\ud859\ude6d\u0261.\u00e9\uac98\ua2ba\u0235\u0236\u58faj\u0103\u0209\ud844\udfce\u00f8\ud859\ude6d\u0261.\u0135\ud85a\udc2b\u022d\ud853\udee5\u0219\u0231\u011d\u00ee\u0180\ud865\udf58\u01a8\u0240\u019b\ud80c\udee4w\u0242b\u0195\ud840\ude32.\u0135\ud85a\udc2b\u022d\ud853\udee5\u0219\u0231\u011d\u00ee\u0180\ud865\udf58\u01a8\u0240\u019b\ud80c\udee4w\u0242b\u0195\ud840\ude32'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud841\udcc4\u01159\u0183\ub698\u4c6a\u01d6\ud84a\udcc7\u00f8\u0213\u0101\ud196\ubf25\ud865\udead\u011f\u0265.\u00e9\uac98\ua2ba\u0235\u0236\u58faj\u0103\u0209\ud844\udfce\u00f8\ud859\ude6d\u0261.\u00e9\uac98\ua2ba\u0235\u0236\u58faj\u0103\u0209\ud844\udfce\u00f8\ud859\ude6d\u0261.\u0135\ud85a\udc2b\u022d\ud853\udee5\u0219\u0231\u011d\u00ee\u0180\ud865\udf58\u01a8\u0240\u019b\ud80c\udee4w\u0242b\u0195\ud840\ude32.\u0135\ud85a\udc2b\u022d\ud853\udee5\u0219\u0231\u011d\u00ee\u0180\ud865\udf58\u01a8\u0240\u019b\ud80c\udee4w\u0242b\u0195\ud840\ude32",
+    "hostname_lengths": {
+     "chars": 84,
+     "utf8_bytes": 201,
+     "approx_ascii_bytes": 256,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0313",
+    "found_at": 289,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u01d0z\u01e1\u019b\u020b\ud856\ude88\u017e'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u00e8\u0177\u0263\ud85a\ude47\u018c\u024b\u01f0\ud866\udc5e\u00e4\u0138\u026a\ud845\udcbc\ud84c\udc5d\u0249\u3627\u013e\u01f9\ud842\udc5au.\u01d0z\u01e1\u019b\u020b\ud856\ude88\u017e",
+    "hostname_lengths": {
+     "chars": 87,
+     "utf8_bytes": 211,
+     "approx_ascii_bytes": 271,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0316",
+    "found_at": 108,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e.\u019e\u00e8\ucbc9\u567b\u0151\u024ba\u13db\u00dful\u0151\u01c2\u023f\ub968\u0259\u00f8\ub61e",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 194,
+     "approx_ascii_bytes": 264,
+     "labels": 5,
+     "longest_label_approx_bytes": 52
+    }
+   },
+   {
+    "session": "idn-baseline-0325",
+    "found_at": 170,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u0233\u023f\u01bf\u012b.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38.\u0233\u023f\u01bf\u012b.\u00f6\u0229d\uafd5\u01ab\u024b\u0260\u0233\u022b\ud853\uddef\u01fd\ub672\u0101\u00ee\u0192\u0138\ud808\udee7\u025b\u00eb\u0111w\ud81a\udd38",
+    "hostname_lengths": {
+     "chars": 96,
+     "utf8_bytes": 212,
+     "approx_ascii_bytes": 270,
+     "labels": 5,
+     "longest_label_approx_bytes": 63
+    }
+   },
+   {
+    "session": "idn-baseline-0348",
+    "found_at": 337,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u01abs\u014f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u9d4f\u01c1\u4b07\u7b25\u0151\u017c\u01c2\ud852\ude1c\u0180d\u025bo\u0125\u0262\u00e4\u0231\u021f\u0161\u01da\u0213\u00fbf\u0159.\u01abs\u014f",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 201,
+     "approx_ascii_bytes": 263,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0349",
+    "found_at": 272,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u7e23\u010f\u0157\u0153.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u7e23\u010f\u0157\u0153.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c.\u0253\ud0de\u0257\ud869\ude7a\u01e3\u01dc\ud866\udf22\u01a3\ub1ef\ud808\ude34\u88a5\u00f5\ud850\udcb6\u0125v9\ud859\udc29\u023c",
+    "hostname_lengths": {
+     "chars": 80,
+     "utf8_bytes": 201,
+     "approx_ascii_bytes": 260,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0356",
+    "found_at": 65,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\ud860\udd2a\u0227\u010f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\ud860\udd2a\u0227\u010f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f.\u01eb\u02501\ud868\udd9d4\u01ef-\uabd94\u017cm\u0256\u019a\u01b6\u00ef\u01f5\u00fe\u0240\u0159\u7bd1\u01b4\ud840\udc56\u020f",
+    "hostname_lengths": {
+     "chars": 99,
+     "utf8_bytes": 200,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0359",
+    "found_at": 245,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u54de.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1.\u54de.\u0135y\u5367\u1431\ud859\udeaa\u01ad\u018c\ud855\udf2e\u01c04\u0264\u021d\u00eb\u0249\ud844\uddf7\u016d\u00f5\u0209\ud86b\udc14\u01f5\ua4d1",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 211,
+     "approx_ascii_bytes": 255,
+     "labels": 5,
+     "longest_label_approx_bytes": 61
+    }
+   },
+   {
+    "session": "idn-baseline-0368",
+    "found_at": 437,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e.\u00f2\ud84b\uddb8\u01e1\u0175\u026c\u05a5\ud85f\udc14\uad12\ud84d\udfa5\u00df\u0258\u0238\u00f1\u6e55\u01e5\u01e7i\u013e",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 219,
+     "approx_ascii_bytes": 279,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0371",
+    "found_at": 148,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\ud02c\u01d8l\u023f\u0175.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p.\ud02c\u01d8l\u023f\u0175.\u7018\u010f\u012d\u0261\u5a4a\u01e7\u01a3\u016b\ub951\u6669\u00ea\ud856\udda2\ud84c\udf8c\u01dd\u0207\u015fe\u0171\ud6c8p",
+    "hostname_lengths": {
+     "chars": 89,
+     "utf8_bytes": 202,
+     "approx_ascii_bytes": 271,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0373",
+    "found_at": 253,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.a\u01ed\u6c58.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.a\u01ed\u6c58.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7.\u026a\u0242\ud854\ude2ei\u0107\ub015\ud84d\udf85\u00f0\u0169\u021f\ud850\udda9f\u01b6\u00fb2\u0169\u01b6\u0213\u00f4\u0131\u0175j\u0103\u01e7",
+    "hostname_lengths": {
+     "chars": 103,
+     "utf8_bytes": 214,
+     "approx_ascii_bytes": 266,
+     "labels": 5,
+     "longest_label_approx_bytes": 62
+    }
+   },
+   {
+    "session": "idn-baseline-0375",
+    "found_at": 161,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167.\u00ff\u024d\u67926\u01da\u016bd\ud862\udfc9\u0159\ud84b\udfaf\u01bb\u0109\u00fd\u00e7\ud394k\u0209\u0167",
+    "hostname_lengths": {
+     "chars": 94,
+     "utf8_bytes": 199,
+     "approx_ascii_bytes": 259,
+     "labels": 5,
+     "longest_label_approx_bytes": 51
+    }
+   },
+   {
+    "session": "idn-baseline-0377",
+    "found_at": 254,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: 'r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.\u01eb\u01ab\u025e\uc345d\u01da\u0229\u1a7b\u0242.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.\u01eb\u01ab\u025e\uc345d\u01da\u0229\u1a7b\u0242.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159.r\u0113\ud844\udff1k\u0215\u021d\u00e9\u01f0\u0163\u0169\ud84d\udee9\u01d4\ud861\udf5b\u014f\ud855\udca1\u0209\u00f9\u01f5\u01d6d\u025b\u0159",
+    "hostname_lengths": {
+     "chars": 101,
+     "utf8_bytes": 219,
+     "approx_ascii_bytes": 271,
+     "labels": 5,
+     "longest_label_approx_bytes": 60
+    }
+   },
+   {
+    "session": "idn-baseline-0380",
+    "found_at": 313,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u0219\u0240dt\u01c2\u01ad\u00eb\ud866\udd23.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u0219\u0240dt\u01c2\u01ad\u00eb\ud866\udd23.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt.\u12a3t\u022b\u026cm\u461e\u01d4\u013c\u0229\ud867\udee0\u0192\u9a05-\u78be\u0173\ud85f\udc3e\uad65\u01ddgt",
+    "hostname_lengths": {
+     "chars": 92,
+     "utf8_bytes": 196,
+     "approx_ascii_bytes": 265,
+     "labels": 5,
+     "longest_label_approx_bytes": 59
+    }
+   },
+   {
+    "session": "idn-baseline-0385",
+    "found_at": 144,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\u01bf\u0231\u0256q\u0207\u01e3\u0215\u00ee0\u014f\u9a6e\u0258\u0105\u01a8.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\u01bf\u0231\u0256q\u0207\u01e3\u0215\u00ee0\u014f\u9a6e\u0258\u0105\u01a8.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169.\ud858\udc35\u0125\uc9b1\u01dc\u00f2\u54e9\u021d\u0266\u00f6\u01be\u00eb1\u01df\u0127\u01ba\u02512\u0240z\u0169",
+    "hostname_lengths": {
+     "chars": 98,
+     "utf8_bytes": 195,
+     "approx_ascii_bytes": 260,
+     "labels": 5,
+     "longest_label_approx_bytes": 55
+    }
+   },
+   {
+    "session": "idn-baseline-0390",
+    "found_at": 299,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268.\ud846\udeae\u4c69\u0254\u0165\u024d\u0185\u0268\u00fa\u0183\u00ef\u0105\u01d2\u0163\u01ef\u01c2a\u01fd\u8f60\u012f\u01df\u0268",
+    "hostname_lengths": {
+     "chars": 109,
+     "utf8_bytes": 229,
+     "approx_ascii_bytes": 294,
+     "labels": 5,
+     "longest_label_approx_bytes": 58
+    }
+   },
+   {
+    "session": "idn-baseline-0398",
+    "found_at": 460,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b.\uc74b\u0165\ud840\udda2\u0234\ud85e\uddfd\u014d\u3721\u0137\u017e\u019e\u0264\u01a8\u0217\ud84c\udc4a\ud844\udc4b",
+    "hostname_lengths": {
+     "chars": 79,
+     "utf8_bytes": 204,
+     "approx_ascii_bytes": 254,
+     "labels": 5,
+     "longest_label_approx_bytes": 50
+    }
+   },
+   {
+    "session": "idn-baseline-0399",
+    "found_at": 183,
+    "exceptions": [
+     [
+      "idna.core.IDNAError",
+      "Domain too long"
+     ],
+     [
+      "AssertionError",
+      "Invalid IDN host name: '\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u022b\u0229\u010f\ud80c\udca2e.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227'"
+     ]
+    ],
+    "first_exception": "idna.core.IDNAError",
+    "first_message": "Domain too long",
+    "hostname": "\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u022b\u0229\u010f\ud80c\udca2e.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227.\u01f9\u00ec\u01f5\u00ed\ud867\udff7\u00e0\ua254\u01ef\ud864\udd81\u0269\u0267\u0266\u0259\u0256\u00df\u010b\u024b\u00e6\u0238\u0195\u00e9\u014f\u0173\u0227",
+    "hostname_lengths": {
+     "chars": 105,
+     "utf8_bytes": 227,
+     "approx_ascii_bytes": 260,
+     "labels": 5,
+     "longest_label_approx_bytes": 59
+    }
+   }
+  ],
+  "first_exception_counts": {
+   "idna.core.IDNAError": 97
+  },
+  "first_message_counts": {
+   "Domain too long": 97
+  },
+  "hostname_parsed": 97,
+  "approx_ascii_bytes_min": 254,
+  "approx_ascii_bytes_max": 299,
+  "label": "one cause in every failure"
+ },
+ "E3_refit_without_idn": {
+  "released": {
+   "with_idn": {
+    "observed_additions": 46,
+    "observed_share": 0.8635014836795252,
+    "D": 6.848821586761944,
+    "D_musa_okumoto": -3.281598405768471,
+    "sbg_error_pp": 6.489812419172947,
+    "goel_okumoto_error_pp": 13.33863400593489,
+    "musa_okumoto_error_pp": 3.2082140134044757,
+    "none_error_pp": 13.649851632047483,
+    "sbg_predicted_additions": 22.44261407783174,
+    "goel_okumoto_predicted_additions": 0.9084706126623416,
+    "musa_okumoto_predicted_additions": 33.92778146262344,
+    "none_predicted_additions": 0.0
+   },
+   "without_idn": {
+    "observed_additions": 25,
+    "observed_share": 0.9201277955271565,
+    "D": 6.694064360006967,
+    "D_musa_okumoto": 1.0676935589994496,
+    "sbg_error_pp": 1.113952074918767,
+    "goel_okumoto_error_pp": 7.808016434925735,
+    "musa_okumoto_error_pp": -2.1816456339182166,
+    "none_error_pp": 7.987220447284349,
+    "sbg_predicted_additions": 21.25599445663236,
+    "goel_okumoto_predicted_additions": 0.5170341014478481,
+    "musa_okumoto_predicted_additions": 32.60154139915083,
+    "none_predicted_additions": 0.0
+   },
+   "late_finds": {
+    "with_idn": 46,
+    "without_idn": 25
+   },
+   "bootstrap_sealed": {
+    "B": 2000,
+    "seed": 0,
+    "ci95": {
+     "D": {
+      "lo": -5.33375982878655,
+      "hi": 10.003952862360952,
+      "finite": 2000
+     },
+     "D_musa_okumoto": {
+      "lo": -4.261815976203694,
+      "hi": 6.349417438328187,
+      "finite": 2000
+     },
+     "sbg_error_pp": {
+      "lo": -5.457191673630297,
+      "hi": 6.0777973973797295,
+      "finite": 2000
+     },
+     "goel_okumoto_error_pp": {
+      "lo": -0.0001480999320191411,
+      "hi": 15.253342631045982,
+      "finite": 2000
+     },
+     "musa_okumoto_error_pp": {
+      "lo": -10.661394399783243,
+      "hi": 2.5606043088957557,
+      "finite": 2000
+     },
+     "none_error_pp": {
+      "lo": 0.0,
+      "hi": 19.600763202281207,
+      "finite": 2000
+     }
+    }
+   },
+   "bootstrap_large": {
+    "B": 10000,
+    "seed": 0,
+    "ci95": {
+     "D": {
+      "lo": -5.177469130754424,
+      "hi": 10.10648352741288,
+      "finite": 10000
+     },
+     "D_musa_okumoto": {
+      "lo": -4.1623870676069386,
+      "hi": 6.340643540301036,
+      "finite": 10000
+     },
+     "sbg_error_pp": {
+      "lo": -5.291518965151094,
+      "hi": 5.982125721426734,
+      "finite": 10000
+     },
+     "goel_okumoto_error_pp": {
+      "lo": -0.00014742673766332523,
+      "hi": 15.114336116066786,
+      "finite": 10000
+     },
+     "musa_okumoto_error_pp": {
+      "lo": -10.579457771694022,
+      "hi": 2.5534775392437767,
+      "finite": 10000
+     },
+     "none_error_pp": {
+      "lo": 0.0,
+      "hi": 19.819819819819816,
+      "finite": 10000
+     }
+    }
+   },
+   "labels_sealed_rules_B_sealed": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.767494535505014,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   },
+   "labels_sealed_rules_B_large": {
+    "primary": "inconclusive",
+    "sbg_accuracy": "accurate",
+    "sbg_half_width": 5.636822343288914,
+    "sbg_reliable": true,
+    "mo_sbg_tie": false
+   }
+  },
+  "run7": {
+   "runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "per_run": {
+    "1": {
+     "observed_additions": 21,
+     "observed_share": 0.932475884244373,
+     "D": 6.304493011293143,
+     "D_musa_okumoto": 3.2697719162964822,
+     "sbg_error_pp": -0.3002258259474977,
+     "goel_okumoto_error_pp": 6.604718837240641,
+     "musa_okumoto_error_pp": -3.56999774224398,
+     "none_error_pp": 6.7524115755627,
+     "sbg_predicted_additions": 22.00454955643021,
+     "goel_okumoto_predicted_additions": 0.4289424579960155,
+     "musa_okumoto_predicted_additions": 33.38067715013155,
+     "none_predicted_additions": 0.0
+    },
+    "2": {
+     "observed_additions": 23,
+     "observed_share": 0.9262820512820513,
+     "D": 6.745993162100527,
+     "D_musa_okumoto": 2.4406856193774695,
+     "sbg_error_pp": 0.4196192213375305,
+     "goel_okumoto_error_pp": 7.165612383438058,
+     "musa_okumoto_error_pp": -2.860304840715,
+     "none_error_pp": 7.371794871794868,
+     "sbg_predicted_additions": 21.592968745131625,
+     "goel_okumoto_predicted_additions": 0.5970985039045047,
+     "musa_okumoto_predicted_additions": 32.94136108168996,
+     "none_predicted_additions": 0.0
+    },
+    "3": {
+     "observed_additions": 20,
+     "observed_share": 0.9352750809061489,
+     "D": 5.768868264961702,
+     "D_musa_okumoto": 3.2829884082038796,
+     "sbg_error_pp": -0.48972933765537574,
+     "goel_okumoto_error_pp": 6.258597602617078,
+     "musa_okumoto_error_pp": -3.7727177458592553,
+     "none_error_pp": 6.4724919093851145,
+     "sbg_predicted_additions": 21.62650449488185,
+     "goel_okumoto_predicted_additions": 0.6194795781087663,
+     "musa_okumoto_predicted_additions": 32.98838512120291,
+     "none_predicted_additions": 0.0
+    },
+    "4": {
+     "observed_additions": 33,
+     "observed_share": 0.8958990536277602,
+     "D": 6.404113263353329,
+     "D_musa_okumoto": -3.298584779593594,
+     "sbg_error_pp": 3.9520777325896206,
+     "goel_okumoto_error_pp": 10.35619099594295,
+     "musa_okumoto_error_pp": 0.6534929529960265,
+     "none_error_pp": 10.410094637223978,
+     "sbg_predicted_additions": 19.606990788791823,
+     "goel_okumoto_predicted_additions": 0.15316890485512147,
+     "musa_okumoto_predicted_additions": 30.704460714401833,
+     "none_predicted_additions": 0.0
+    },
+    "5": {
+     "observed_additions": 26,
+     "observed_share": 0.9169329073482428,
+     "D": 6.586972141292414,
+     "D_musa_okumoto": 0.20008417524758348,
+     "sbg_error_pp": 1.5478335275741162,
+     "goel_okumoto_error_pp": 8.13480566886653,
+     "musa_okumoto_error_pp": -1.7479177028216997,
+     "none_error_pp": 8.306709265175716,
+     "sbg_predicted_additions": 20.804096390265528,
+     "goel_okumoto_predicted_additions": 0.4942128911406485,
+     "musa_okumoto_predicted_additions": 32.08256125402397,
+     "none_predicted_additions": 0.0
+    },
+    "6": {
+     "observed_additions": 25,
+     "observed_share": 0.9196141479099679,
+     "D": 6.53912269220247,
+     "D_musa_okumoto": 0.5386901885827022,
+     "sbg_error_pp": 1.3773847249607618,
+     "goel_okumoto_error_pp": 7.916507417163232,
+     "musa_okumoto_error_pp": -1.916074913543464,
+     "none_error_pp": 8.038585209003212,
+     "sbg_predicted_additions": 20.41062610956807,
+     "goel_okumoto_predicted_additions": 0.3495692310605847,
+     "musa_okumoto_predicted_additions": 31.61776943618628,
+     "none_predicted_additions": 0.0
+    },
+    "7": {
+     "observed_additions": 26,
+     "observed_share": 0.9177215189873418,
+     "D": 6.929609517990176,
+     "D_musa_okumoto": 0.9282591643970606,
+     "sbg_error_pp": 1.170651067669315,
+     "goel_okumoto_error_pp": 8.100260585659491,
+     "musa_okumoto_error_pp": -2.0989102320663755,
+     "none_error_pp": 8.227848101265822,
+     "sbg_predicted_additions": 22.019856023524248,
+     "goel_okumoto_predicted_additions": 0.3704764769912714,
+     "musa_okumoto_predicted_additions": 33.3963606200211,
+     "none_predicted_additions": 0.0
+    },
+    "8": {
+     "observed_additions": 21,
+     "observed_share": 0.9333333333333333,
+     "D": 5.478184851922984,
+     "D_musa_okumoto": 3.26460320016172,
+     "sbg_error_pp": -0.7442447474967584,
+     "goel_okumoto_error_pp": 6.222429599419743,
+     "musa_okumoto_error_pp": -4.008847947658478,
+     "none_error_pp": 6.666666666666665,
+     "sbg_predicted_additions": 23.532016450773646,
+     "goel_okumoto_predicted_additions": 1.3118848565181764,
+     "musa_okumoto_predicted_additions": 35.13707672717179,
+     "none_predicted_additions": 0.0
+    },
+    "9": {
+     "observed_additions": 21,
+     "observed_share": 0.9329073482428115,
+     "D": 6.1056379491508554,
+     "D_musa_okumoto": 3.2201697853851297,
+     "sbg_error_pp": -0.47899213208769664,
+     "goel_okumoto_error_pp": 6.584630081238552,
+     "musa_okumoto_error_pp": -3.6991619174728263,
+     "none_error_pp": 6.709265175718848,
+     "sbg_predicted_additions": 22.61536173111916,
+     "goel_okumoto_predicted_additions": 0.36438863199821014,
+     "musa_okumoto_predicted_additions": 33.92351102456206,
+     "none_predicted_additions": 0.0
+    },
+    "10": {
+     "observed_additions": 28,
+     "observed_share": 0.9119496855345912,
+     "D": 6.880418039857627,
+     "D_musa_okumoto": -0.31564775607524354,
+     "sbg_error_pp": 1.7874758544510705,
+     "goel_okumoto_error_pp": 8.667893894308698,
+     "musa_okumoto_error_pp": -1.471828098375827,
+     "none_error_pp": 8.805031446540879,
+     "sbg_predicted_additions": 21.886831806423388,
+     "goel_okumoto_predicted_additions": 0.39824504497988755,
+     "musa_okumoto_predicted_additions": 33.21650638742213,
+     "none_predicted_additions": 0.0
+    },
+    "11": {
+     "observed_additions": 22,
+     "observed_share": 0.9290322580645162,
+     "D": 6.609273925806402,
+     "D_musa_okumoto": 2.525496701163399,
+     "sbg_error_pp": 0.41147837902699713,
+     "goel_okumoto_error_pp": 7.020752304833399,
+     "musa_okumoto_error_pp": -2.936975080190396,
+     "none_error_pp": 7.096774193548383,
+     "sbg_predicted_additions": 20.633031111100934,
+     "goel_okumoto_predicted_additions": 0.2191096107636099,
+     "musa_okumoto_predicted_additions": 32.12004243268146,
+     "none_predicted_additions": 0.0
+    },
+    "12": {
+     "observed_additions": 16,
+     "observed_share": 0.9487179487179487,
+     "D": 2.427060172436779,
+     "D_musa_okumoto": 3.2090560032227766,
+     "sbg_error_pp": -2.384559494452365,
+     "goel_okumoto_error_pp": 4.811619666889144,
+     "musa_okumoto_error_pp": -5.593615497675142,
+     "none_error_pp": 5.128205128205132,
+     "sbg_predicted_additions": 24.044164789159677,
+     "goel_okumoto_predicted_additions": 0.9400690875528284,
+     "musa_okumoto_predicted_additions": 35.54797966882094,
+     "none_predicted_additions": 0.0
+    },
+    "13": {
+     "observed_additions": 23,
+     "observed_share": 0.9260450160771704,
+     "D": 6.5748760828072355,
+     "D_musa_okumoto": 2.052063398734638,
+     "sbg_error_pp": 0.6554208210197254,
+     "goel_okumoto_error_pp": 7.230296903826961,
+     "musa_okumoto_error_pp": -2.7074842197543636,
+     "none_error_pp": 7.395498392282962,
+     "sbg_predicted_additions": 20.814325060232726,
+     "goel_okumoto_predicted_additions": 0.4765675834947416,
+     "musa_okumoto_predicted_additions": 32.36657985781359,
+     "none_predicted_additions": 0.0
+    },
+    "14": {
+     "observed_additions": 20,
+     "observed_share": 0.9356913183279743,
+     "D": 5.389015612517046,
+     "D_musa_okumoto": 3.281162966776119,
+     "sbg_error_pp": -0.7186584857533318,
+     "goel_okumoto_error_pp": 6.107674098270377,
+     "musa_okumoto_error_pp": -3.9998214525294506,
+     "none_error_pp": 6.430868167202575,
+     "sbg_predicted_additions": 22.407126006066836,
+     "goel_okumoto_predicted_additions": 0.9435442195480022,
+     "musa_okumoto_predicted_additions": 33.888065749925644,
+     "none_predicted_additions": 0.0
+    },
+    "15": {
+     "observed_additions": 21,
+     "observed_share": 0.932258064516129,
+     "D": 6.5576881817510095,
+     "D_musa_okumoto": 3.2655880361338263,
+     "sbg_error_pp": -0.14933325942649844,
+     "goel_okumoto_error_pp": 6.707021441177508,
+     "musa_okumoto_error_pp": -3.4149212955603248,
+     "none_error_pp": 6.774193548387098,
+     "sbg_predicted_additions": 21.497368549049227,
+     "goel_okumoto_predicted_additions": 0.19425787694507335,
+     "musa_okumoto_predicted_additions": 32.78727500329461,
+     "none_predicted_additions": 0.0
+    },
+    "16": {
+     "observed_additions": 24,
+     "observed_share": 0.9228295819935691,
+     "D": 6.659100058070388,
+     "D_musa_okumoto": 1.294497152359686,
+     "sbg_error_pp": 0.9912828863328227,
+     "goel_okumoto_error_pp": 7.650382944403211,
+     "musa_okumoto_error_pp": -2.2857800386925087,
+     "none_error_pp": 7.717041800643088,
+     "sbg_predicted_additions": 20.694811192660502,
+     "goel_okumoto_predicted_additions": 0.1914385281417026,
+     "musa_okumoto_predicted_additions": 31.898887571389224,
+     "none_predicted_additions": 0.0
+    },
+    "17": {
+     "observed_additions": 22,
+     "observed_share": 0.9294871794871795,
+     "D": 6.854153640735616,
+     "D_musa_okumoto": 3.2105750160213553,
+     "sbg_error_pp": 0.027651205979362103,
+     "goel_okumoto_error_pp": 6.881804846714978,
+     "musa_okumoto_error_pp": -3.2382262220007174,
+     "none_error_pp": 7.051282051282048,
+     "sbg_predicted_additions": 21.907211086601954,
+     "goel_okumoto_predicted_additions": 0.4923182604698866,
+     "musa_okumoto_predicted_additions": 33.26207829003944,
+     "none_predicted_additions": 0.0
+    },
+    "18": {
+     "observed_additions": 22,
+     "observed_share": 0.9294871794871795,
+     "D": 6.746967978121344,
+     "D_musa_okumoto": 3.0687723404545175,
+     "sbg_error_pp": 0.1337442046786097,
+     "goel_okumoto_error_pp": 6.880712182799953,
+     "musa_okumoto_error_pp": -3.2025165451331272,
+     "none_error_pp": 7.051282051282048,
+     "sbg_predicted_additions": 21.551707261557418,
+     "goel_okumoto_predicted_additions": 0.4954977885242755,
+     "musa_okumoto_predicted_additions": 33.133453521762334,
+     "none_predicted_additions": 0.0
+    },
+    "19": {
+     "observed_additions": 24,
+     "observed_share": 0.9230769230769231,
+     "D": 6.772106828647795,
+     "D_musa_okumoto": 1.5680524554271602,
+     "sbg_error_pp": 0.846911109749493,
+     "goel_okumoto_error_pp": 7.619017938397288,
+     "musa_okumoto_error_pp": -2.4149635651766532,
+     "none_error_pp": 7.692307692307687,
+     "sbg_predicted_additions": 21.163465287294972,
+     "goel_okumoto_predicted_additions": 0.2112293006966297,
+     "musa_okumoto_predicted_additions": 32.381864060365885,
+     "none_predicted_additions": 0.0
+    },
+    "20": {
+     "observed_additions": 31,
+     "observed_share": 0.9028213166144201,
+     "D": 6.658567538919248,
+     "D_musa_okumoto": -2.512772476777969,
+     "sbg_error_pp": 2.8874820052354755,
+     "goel_okumoto_error_pp": 9.546049544154723,
+     "musa_okumoto_error_pp": -0.3747095284575064,
+     "none_error_pp": 9.717868338557988,
+     "sbg_predicted_additions": 21.11365698085365,
+     "goel_okumoto_predicted_additions": 0.49568981614748964,
+     "musa_okumoto_predicted_additions": 32.32950469207246,
+     "none_predicted_additions": 0.0
+    }
+   },
+   "summary": {
+    "observed_additions": {
+     "n": 20,
+     "mean": 23.45,
+     "sd": 3.940010686600522,
+     "min": 16,
+     "max": 33,
+     "median": 22.5,
+     "values": [
+      21,
+      23,
+      20,
+      33,
+      26,
+      25,
+      26,
+      21,
+      21,
+      28,
+      22,
+      16,
+      23,
+      20,
+      21,
+      24,
+      22,
+      22,
+      24,
+      31
+     ]
+    },
+    "D": {
+     "n": 20,
+     "mean": 6.249611145696905,
+     "sd": 1.0021427940210212,
+     "min": 2.427060172436779,
+     "max": 6.929609517990176,
+     "median": 6.580924112049825,
+     "values": [
+      6.304493011293143,
+      6.745993162100527,
+      5.768868264961702,
+      6.404113263353329,
+      6.586972141292414,
+      6.53912269220247,
+      6.929609517990176,
+      5.478184851922984,
+      6.1056379491508554,
+      6.880418039857627,
+      6.609273925806402,
+      2.427060172436779,
+      6.5748760828072355,
+      5.389015612517046,
+      6.5576881817510095,
+      6.659100058070388,
+      6.854153640735616,
+      6.746967978121344,
+      6.772106828647795,
+      6.658567538919248
+     ]
+    },
+    "D_musa_okumoto": {
+     "n": 20,
+     "mean": 1.7246755757749348,
+     "sd": 1.9685218274772904,
+     "min": -3.298584779593594,
+     "max": 3.2829884082038796,
+     "median": 2.483091160270434,
+     "values": [
+      3.2697719162964822,
+      2.4406856193774695,
+      3.2829884082038796,
+      -3.298584779593594,
+      0.20008417524758348,
+      0.5386901885827022,
+      0.9282591643970606,
+      3.26460320016172,
+      3.2201697853851297,
+      -0.31564775607524354,
+      2.525496701163399,
+      3.2090560032227766,
+      2.052063398734638,
+      3.281162966776119,
+      3.2655880361338263,
+      1.294497152359686,
+      3.2105750160213553,
+      3.0687723404545175,
+      1.5680524554271602,
+      -2.512772476777969
+     ]
+    },
+    "sbg_error_pp": {
+     "n": 20,
+     "mean": 0.5471634728892688,
+     "sd": 1.3890342454837648,
+     "min": -2.384559494452365,
+     "max": 3.9520777325896206,
+     "median": 0.4155488001822638,
+     "values": [
+      -0.3002258259474977,
+      0.4196192213375305,
+      -0.48972933765537574,
+      3.9520777325896206,
+      1.5478335275741162,
+      1.3773847249607618,
+      1.170651067669315,
+      -0.7442447474967584,
+      -0.47899213208769664,
+      1.7874758544510705,
+      0.41147837902699713,
+      -2.384559494452365,
+      0.6554208210197254,
+      -0.7186584857533318,
+      -0.14933325942649844,
+      0.9912828863328227,
+      0.027651205979362103,
+      0.1337442046786097,
+      0.846911109749493,
+      2.8874820052354755
+     ]
+    },
+    "goel_okumoto_error_pp": {
+     "n": 20,
+     "mean": 7.323348946868125,
+     "sd": 1.2533102965876073,
+     "min": 4.811619666889144,
+     "max": 10.35619099594295,
+     "median": 7.0931823441357285,
+     "values": [
+      6.604718837240641,
+      7.165612383438058,
+      6.258597602617078,
+      10.35619099594295,
+      8.13480566886653,
+      7.916507417163232,
+      8.100260585659491,
+      6.222429599419743,
+      6.584630081238552,
+      8.667893894308698,
+      7.020752304833399,
+      4.811619666889144,
+      7.230296903826961,
+      6.107674098270377,
+      6.707021441177508,
+      7.650382944403211,
+      6.881804846714978,
+      6.880712182799953,
+      7.619017938397288,
+      9.546049544154723
+     ]
+    },
+    "musa_okumoto_error_pp": {
+     "n": 20,
+     "mean": -2.7330640816465537,
+     "sd": 1.3782401332763925,
+     "min": -5.593615497675142,
+     "max": 0.6534929529960265,
+     "median": -2.898639960452698,
+     "values": [
+      -3.56999774224398,
+      -2.860304840715,
+      -3.7727177458592553,
+      0.6534929529960265,
+      -1.7479177028216997,
+      -1.916074913543464,
+      -2.0989102320663755,
+      -4.008847947658478,
+      -3.6991619174728263,
+      -1.471828098375827,
+      -2.936975080190396,
+      -5.593615497675142,
+      -2.7074842197543636,
+      -3.9998214525294506,
+      -3.4149212955603248,
+      -2.2857800386925087,
+      -3.2382262220007174,
+      -3.2025165451331272,
+      -2.4149635651766532,
+      -0.3747095284575064
+     ]
+    },
+    "none_error_pp": {
+     "n": 20,
+     "mean": 7.49081101110184,
+     "sd": 1.202321769794816,
+     "min": 5.128205128205132,
+     "max": 10.410094637223978,
+     "median": 7.234284532671625,
+     "values": [
+      6.7524115755627,
+      7.371794871794868,
+      6.4724919093851145,
+      10.410094637223978,
+      8.306709265175716,
+      8.038585209003212,
+      8.227848101265822,
+      6.666666666666665,
+      6.709265175718848,
+      8.805031446540879,
+      7.096774193548383,
+      5.128205128205132,
+      7.395498392282962,
+      6.430868167202575,
+      6.774193548387098,
+      7.717041800643088,
+      7.051282051282048,
+      7.051282051282048,
+      7.692307692307687,
+      9.717868338557988
+     ]
+    }
+   },
+   "runs_D_positive": 20,
+   "runs_sbg_within_3": 19,
+   "runs_mo_closer_than_sbg": 3,
+   "runs_needed_for_stable": 19
+  }
+ },
+ "E4_late_finds_surviving": {
+  "released": {
+   "late_finds": 46,
+   "still_late": 25,
+   "after_500_or_never": 21,
+   "per_project": {
+    "hpack": {
+     "late": 22,
+     "still_late": 22
+    },
+    "hyperlink": {
+     "late": 24,
+     "still_late": 3
+    }
+   },
+   "survive_share": {
+    "k": 25,
+    "n": 46,
+    "p": 0.5434782608695652,
+    "lo": 0.4018018105980127,
+    "hi": 0.6784526621771542
+   },
+   "interval_note": "Wilson interval treats the released late finds as exchangeable units; descriptive"
+  },
+  "run7": {
+   "per_run": {
+    "1": {
+     "late": 28,
+     "still_late": 21,
+     "share": 0.75
+    },
+    "2": {
+     "late": 38,
+     "still_late": 23,
+     "share": 0.6052631578947368
+    },
+    "3": {
+     "late": 39,
+     "still_late": 20,
+     "share": 0.5128205128205128
+    },
+    "4": {
+     "late": 52,
+     "still_late": 33,
+     "share": 0.6346153846153846
+    },
+    "5": {
+     "late": 41,
+     "still_late": 26,
+     "share": 0.6341463414634146
+    },
+    "6": {
+     "late": 44,
+     "still_late": 25,
+     "share": 0.5681818181818182
+    },
+    "7": {
+     "late": 38,
+     "still_late": 26,
+     "share": 0.6842105263157895
+    },
+    "8": {
+     "late": 28,
+     "still_late": 21,
+     "share": 0.75
+    },
+    "9": {
+     "late": 39,
+     "still_late": 21,
+     "share": 0.5384615384615384
+    },
+    "10": {
+     "late": 40,
+     "still_late": 28,
+     "share": 0.7
+    },
+    "11": {
+     "late": 35,
+     "still_late": 22,
+     "share": 0.6285714285714286
+    },
+    "12": {
+     "late": 40,
+     "still_late": 16,
+     "share": 0.4
+    },
+    "13": {
+     "late": 46,
+     "still_late": 23,
+     "share": 0.5
+    },
+    "14": {
+     "late": 34,
+     "still_late": 20,
+     "share": 0.5882352941176471
+    },
+    "15": {
+     "late": 42,
+     "still_late": 21,
+     "share": 0.5
+    },
+    "16": {
+     "late": 40,
+     "still_late": 24,
+     "share": 0.6
+    },
+    "17": {
+     "late": 42,
+     "still_late": 22,
+     "share": 0.5238095238095238
+    },
+    "18": {
+     "late": 39,
+     "still_late": 22,
+     "share": 0.5641025641025641
+    },
+    "19": {
+     "late": 37,
+     "still_late": 24,
+     "share": 0.6486486486486487
+    },
+    "20": {
+     "late": 50,
+     "still_late": 31,
+     "share": 0.62
+    }
+   },
+   "still_late": {
+    "n": 20,
+    "mean": 23.45,
+    "sd": 3.940010686600522,
+    "min": 16,
+    "max": 33,
+    "median": 22.5,
+    "values": [
+     21,
+     23,
+     20,
+     33,
+     26,
+     25,
+     26,
+     21,
+     21,
+     28,
+     22,
+     16,
+     23,
+     20,
+     21,
+     24,
+     22,
+     22,
+     24,
+     31
+    ]
+   },
+   "share": {
+    "n": 20,
+    "mean": 0.5975533369501503,
+    "sd": 0.0881321585979143,
+    "min": 0.4,
+    "max": 0.75,
+    "median": 0.6026315789473684,
+    "values": [
+     0.75,
+     0.6052631578947368,
+     0.5128205128205128,
+     0.6346153846153846,
+     0.6341463414634146,
+     0.5681818181818182,
+     0.6842105263157895,
+     0.75,
+     0.5384615384615384,
+     0.7,
+     0.6285714285714286,
+     0.4,
+     0.5,
+     0.5882352941176471,
+     0.5,
+     0.6,
+     0.5238095238095238,
+     0.5641025641025641,
+     0.6486486486486487,
+     0.62
+    ]
+   },
+   "share_mean_ci95_over_runs": {
+    "lo": 0.5597805318161743,
+    "hi": 0.6356763791135044,
+    "B": 10000,
+    "seed": 0,
+    "note": "resampling the 20 runs; run-to-run variation of 2 projects only"
+   }
+  }
+ },
+ "S1_mutant_sessions_vs_unmutated": {
+  "ids": 73,
+  "sessions": 1435,
+  "idn_failures": 372,
+  "idn_failures_after_100": 323,
+  "rate": {
+   "k": 372,
+   "n": 1435,
+   "p": 0.25923344947735194,
+   "lo": 0.2372244526298104,
+   "hi": 0.2825280567492572
+  },
+  "baseline_rate": {
+   "k": 97,
+   "n": 400,
+   "p": 0.2425,
+   "lo": 0.2030764095091307,
+   "hi": 0.286822422073032
+  },
+  "difference": 0.016733449477351947,
+  "difference_ci95": {
+   "lo": -0.031925773060796664,
+   "hi": 0.06462334178374958,
+   "B": 10000,
+   "seed": 0,
+   "method": "ids resampled with replacement; baseline sessions resampled as a binomial"
+  },
+  "label": "consistent with the unmutated rate"
+ },
+ "inputs": {
+  "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "sessions_sha256": "d95caafef61ebf409732254de1b5fef9dd02b0fb253764e4fcc5162f9ac37bfa",
+  "run7_sessions_sha256": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71"
+ }
+}

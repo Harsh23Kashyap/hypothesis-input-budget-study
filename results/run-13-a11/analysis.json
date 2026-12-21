@@ -1,0 +1,69 @@
+{
+ "amendment": 11,
+ "run": "run-13",
+ "E2_corrected": {
+  "sealed_label": "defaults close the gap",
+  "label": "defaults do not close the gap",
+  "delta": 0.0,
+  "delta_interval": [
+   0.0,
+   0.0
+  ],
+  "released_kills_inside_override_interval": true
+ },
+ "identity": {
+  "default": {
+   "mutants_all_identical": 74,
+   "mutants": 75,
+   "sessions_identical": 2960,
+   "sessions": 3000,
+   "mutants_not_all_identical": {
+    "109": [
+     0,
+     40
+    ]
+   }
+  },
+  "override": {
+   "mutants_all_identical": 74,
+   "mutants": 75,
+   "sessions_identical": 2960,
+   "sessions": 3000,
+   "mutants_not_all_identical": {
+    "109": [
+     0,
+     40
+    ]
+   }
+  },
+  "default_vs_override_identical": [
+   3040,
+   3040
+  ]
+ },
+ "independent_seed_reference": {
+  "source": "run-12 default arm, unmutated hyperlink under the fork's defaults",
+  "failures": 97,
+  "sessions": 400,
+  "p": 0.2425,
+  "p_wilson": [
+   0.2030764095091307,
+   0.286822422073032
+  ],
+  "expected_kills": 18.1875,
+  "expected_kills_wilson": [
+   15.230730713184801,
+   21.5116816554774
+  ],
+  "binomial_central_95_at_p": [
+   11,
+   26
+  ],
+  "tail_at_least_26_at_p": 0.027665250156844796,
+  "tail_at_least_26_at_wilson_upper": 0.15430163907831357,
+  "tail_at_least_30_at_p": 0.0018358522643728307,
+  "tail_at_least_30_at_wilson_upper": 0.0231008656996661,
+  "released_idn_finds_inside_central": true,
+  "released_kills_inside_central": false
+ }
+}

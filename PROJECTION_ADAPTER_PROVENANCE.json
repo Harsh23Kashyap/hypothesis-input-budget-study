@@ -1,0 +1,16 @@
+{
+  "scope": "Distribution projection adapters only; historical scientific scripts and seals unchanged",
+  "files": [
+    {
+      "path": "website/build/project_data.py",
+      "working_original_sha256": "dd88012ff0edb41b429735f556fa26009e2e4b26581a425d5c87f52577274596",
+      "candidate_sha256": "800876c45651de467da95232a62290f40f068f7d0123829f459c0542f47fba73"
+    },
+    {
+      "path": "website/build/check_projection.py",
+      "working_original_sha256": "59b8b13af3e94105a2349b9f392ac89d7a26eabda2ad7c6cf6858751f1c96650",
+      "candidate_sha256": "848be92726bc5a39142d6250c85328ccdf9da62596bd658c7186b75a6528224a"
+    }
+  ],
+  "guard_evidence": "six tested acceptance/rejection cases; retained privately in phase38 validation"
+}

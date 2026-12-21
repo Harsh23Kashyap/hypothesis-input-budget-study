@@ -1,0 +1,38 @@
+{
+ "label": "authored diagnostic",
+ "source": [
+  "results/run-9/analysis.json",
+  "results/run-10/analysis.json",
+  "results/run-11/analysis.json"
+ ],
+ "method": "exact Clopper-Pearson upper bound for 0 events of n: 1 - (alpha)^(1/n); two-sided uses alpha 0.025, one-sided alpha 0.05",
+ "late21_ids": {
+  "ids": 21,
+  "ids_with_any_discordant_pair": 0,
+  "upper_two_sided_pct": 16.11,
+  "upper_one_sided_pct": 13.29
+ },
+ "all75_without_109_ids": {
+  "ids": 74,
+  "ids_with_any_discordant_pair": 0,
+  "upper_two_sided_pct": 4.86
+ },
+ "late46_by_paired_attribution": {
+  "hyperlink_test_hostnames_idn": {
+   "ids": 21,
+   "attributable": 0
+  },
+  "hyperlink_test_decoded_urls": {
+   "ids": 3,
+   "attributable": 0
+  },
+  "hpack_test_ordering_applies_to_encoding": {
+   "ids": 22,
+   "attributable": 20
+  },
+  "total": {
+   "ids": 46,
+   "attributable": 20
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-2.md",
+ "run": "run-5",
+ "command": "<workspace>/projects/study-297/environment/.venv/bin/python <workspace>/projects/study-297/scripts/run_amendment2.py --package <workspace>/projects/study-297 --run run-5 --sweep <workspace>/cache/src/ucsd-salad__python-pbt-eval/mutation-testing/data/param_sweep_times_df.csv",
+ "started": "2026-12-09T22:05:54+0530",
+ "finished": "2026-12-09T22:15:13+0530",
+ "exit_code": 0,
+ "seconds": 559.556,
+ "outputs": [
+  "results/run-5/primary.json",
+  "results/run-5/secondary.json",
+  "results/run-5/decision.json",
+  "results/run-5/run-meta.json",
+  "results/run-5/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "results/receipts/run-5.json.gz"
+ ],
+ "evidence_label": "actual local execution (released-output replay of the sweep), amendment 2",
+ "seal_checked": true,
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json",
+  "results/freeze-amendment-2.json"
+ ],
+ "estimand": "fixed cohort: the 37 projects of the released sweep held fixed; mutation-level sampling noise only",
+ "primary_result": {
+  "endpoint": "|error(goel_okumoto)| - |error(sbg)| at c = 100, H = 500, percentage points",
+  "point": 6.85,
+  "ci95": [
+   5.46,
+   8.2
+  ],
+  "B": 10000,
+  "seed": 0,
+  "bootstrap": "stratified by project (units resampled within each project, every project kept)",
+  "target_met": true,
+  "decision": "supported (fixed cohort)"
+ },
+ "co_primary": {
+  "sbg_error_pp": 6.49,
+  "ci95": [
+   2.78,
+   10.33
+  ],
+  "half_width": 3.78,
+  "target": "|error| <= 3.0",
+  "target_met": false,
+  "accuracy": "under-predicts the late finds",
+  "reliable_for_action": true
+ },
+ "musa_okumoto_vs_sbg": {
+  "point": -3.28,
+  "ci95": [
+   -4.03,
+   -2.23
+  ],
+  "tie": false,
+  "decision": "reversed (fixed cohort)"
+ },
+ "pair_level": {
+  "n_units": 37247,
+  "observed_additions": 52,
+  "D_goel_okumoto": 2.79,
+  "D_ci95": [
+   2.26,
+   3.31
+  ],
+  "B": 1000,
+  "decision": "supported (fixed cohort)"
+ },
+ "seed_stability_pp": {
+  "sbg": {
+   "max_deviation_from_seed0": 0.21,
+   "max_pairwise_seeds0to9": 0.27
+  },
+  "D_goel_okumoto": {
+   "max_deviation_from_seed0": 0.11,
+   "max_pairwise_seeds0to9": 0.17
+  },
+  "D_musa_okumoto": {
+   "max_deviation_from_seed0": 0.18,
+   "max_pairwise_seeds0to9": 0.18
+  }
+ },
+ "non_finite_replicates": {
+  "seed0": {
+   "sbg": 0,
+   "goel_okumoto": 0,
+   "musa_okumoto": 0,
+   "none": 0,
+   "observed_share": 0,
+   "abs_err_minus_sbg": 0
+  },
+  "by_seed": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  }
+ },
+ "missed_protocol_expectations": [],
+ "project_cluster_interval_beside": {
+  "source": "results/run-3-decision.json",
+  "D_ci95": [
+   -5.31,
+   9.83
+  ],
+  "D_decision": "inconclusive",
+  "sbg_ci95": [
+   -5.33,
+   18.42
+  ],
+  "B": 2000,
+  "seed": 0
+ }
+}

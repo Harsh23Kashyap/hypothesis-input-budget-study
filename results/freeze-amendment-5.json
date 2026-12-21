@@ -1,0 +1,14 @@
+{
+ "label": "amendment-5",
+ "sealed_at": "2026-12-11T01:20:17+0530",
+ "files": {
+  "AMENDMENT-5.md": "61d43ad4caeb7d86422c5117fd3bb8bd0959c82e0247106e1f77830f98a352eb",
+  "results/amendment-5-mutant-locations.json": "45d71e64d92ede497f1ca6ac9477344a93d2a8fc1972db368605fa15fb660b60",
+  "results/amendment-5-released-check.json": "ac0d6c460d738bf3a5d4fa44efaf152aa56135dc3b7f37e3f0b968c545019e13",
+  "scripts/analyze_amendment5.py": "2b1f878384410dfb4e4309ce01d9b725d76dadcdc8ff7e7d70bd3ca67a568960",
+  "scripts/check_released_idn_a5.py": "1e7ba0d2f7941323ae99565372c8b9dc4d387aba27675ba3de90909024e07198",
+  "scripts/dump_hyperlink_mutants_a5.py": "530c553b73affaa9f02f64001b10405803b19974a9b76b7cb5662d9d2a3caf8d",
+  "scripts/run_amendment5.py": "b5a18dc0d523ded06dc62a0c53c175ba260297c8b09e0b8acef0a4a8307b0609",
+  "tests/test_amendment5.py": "b1be18059a62e29ae5738168cd74f8bc248747365f4540e85756008eeb56111a"
+ }
+}

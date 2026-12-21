@@ -1,0 +1,219 @@
+{
+ "paper": {
+  "title": "An Empirical Evaluation of Property-Based Testing in Python",
+  "version": "DOI 10.1145/3764068 (PACMPL 9 OOPSLA2 Article 412, author copy created 2025-09-04)",
+  "url": "https://cseweb.ucsd.edu/~mcoblenz/assets/pdf/OOPSLA_2025_PBT.pdf",
+  "pdf_sha256": "83709fdc1abf0a9ce82c4f80dcd45d117d4889bb978b542b6913b9722b482301"
+ },
+ "pages_total": 32,
+ "pages_read": 32,
+ "figures_total": 27,
+ "figures_inspected": [
+  {
+   "figure": 1,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 2,
+   "method": "image render at 110 dpi, page 5"
+  },
+  {
+   "figure": 3,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 4,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 5,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 6,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 7,
+   "method": "image render at 110 dpi, page 12"
+  },
+  {
+   "figure": 8,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 9,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 10,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 11,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 12,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 13,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 14,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 15,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 16,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 17,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 18,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 19,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 20,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 21,
+   "method": "image render at 110 dpi, page 20"
+  },
+  {
+   "figure": 22,
+   "method": "image render at 110 dpi, page 21"
+  },
+  {
+   "figure": 23,
+   "method": "image render at 110 dpi, page 21"
+  },
+  {
+   "figure": 24,
+   "method": "image render at 110 dpi, page 22"
+  },
+  {
+   "figure": 25,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 26,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  },
+  {
+   "figure": 27,
+   "method": "text extraction (code listing or typeset rules; layout text checked)"
+  }
+ ],
+ "tables_read": [
+  "Table 1",
+  "Table 2",
+  "Table 3",
+  "Table 4",
+  "Table 5",
+  "Table 6",
+  "Table 7"
+ ],
+ "code": {
+  "repo": "https://github.com/ucsd-salad/python-pbt-eval",
+  "commit": "29ef46af8d3a966118bf33890da9468c31422fa2",
+  "license": "CC BY 4.0 (LICENSE.txt)",
+  "files_read": [
+   {
+    "path": "pbt-classification/analysis/figures.ipynb (all 26 cells and saved outputs)",
+    "lines": 155
+   },
+   {
+    "path": "mutation-testing/run_mutation_testing.sh",
+    "lines": 16
+   },
+   {
+    "path": "mutation-testing/mutmut_config.py",
+    "lines": 38
+   },
+   {
+    "path": "mutation-testing/pyproject.toml",
+    "lines": 18
+   },
+   {
+    "path": "mutation-testing/mutation_testing_info.txt",
+    "lines": 40
+   },
+   {
+    "path": "README.md",
+    "lines": 52
+   },
+   {
+    "path": "mutation-testing/README.md (first 80 lines)",
+    "lines": 40
+   },
+   {
+    "path": "saviravi/hypothesis@67bd0b83 hypothesis-python/src/hypothesis/internal/conjecture/engine.py lines 240-330, 600-640, 836-1000",
+    "lines": 296
+   },
+   {
+    "path": "saviravi/hypothesis@67bd0b83 hypothesis-python/src/hypothesis/statistics.py lines 80-100",
+    "lines": 21
+   },
+   {
+    "path": "saviravi/hypothesis@67bd0b83 hypothesis-python/src/hypothesis/_settings.py lines 360-385",
+    "lines": 26
+   },
+   {
+    "path": "saviravi/hypothesis@67bd0b83 hypothesis-python/src/hypothesis/core.py lines 1225-1240",
+    "lines": 16
+   },
+   {
+    "path": "saviravi/mutmut@8d48be9f mutmut/__init__.py lines 860-910 (get_pytest_output)",
+    "lines": 51
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "pbt-classification/hypothesis_analysis/*.py",
+   "reason": "RQ1 classifier; not the reproduced component (RQ3 uses only the sweep CSV)"
+  },
+  {
+   "path": "pbt-classification/analysis/rq1.py and corpus/, corpus-collection/",
+   "reason": "RQ1 corpus collection and percentages; need a GitHub token and re-download of 426 repositories"
+  },
+  {
+   "path": "mutation-testing/repositories/ (download_repos.sh, diffs)",
+   "reason": "only needed to rerun mutation testing on the 40 projects, which the plan does not do (released outputs are re-scored)"
+  },
+  {
+   "path": "rest of the Hypothesis fork (about 24 MB) and mutmut fork",
+   "reason": "upstream library code; only the lines that define and print first_bug_found_at and parse it were needed"
+  },
+  {
+   "path": "mutation-testing/data/raw_data/raw_outputs/*_mutations.txt",
+   "reason": "main-run raw logs for RQ2; inspected for format only"
+  },
+  {
+   "path": "mutation-testing/data/raw_data/param_sweep/*.txt",
+   "reason": "raw sweep logs; format inspected (fuzzywuzzy.txt); a full re-parse is a later-stage check because the CSV-building script is not released"
+  }
+ ],
+ "open_questions": [
+  "The pinned Hypothesis fork keeps max_examples default 100 with the 500 override commented out, yet 29,935 of 37,247 sweep rows have validcount 500: how was 500 set?",
+  "foundidx 0 (988 of 1,213 PBT-kill rows) mixes the all-zeros first example and database replay; was the example database active?",
+  "BIGSI is absent from the sweep (37 projects, not the 38 implied by 40 minus forgi and chopsticks).",
+  "fuzzywuzzy has 399 Killed rows in the sweep, all with foundidx None, while Table 2 credits its PBTs with 69 of 71 main-run mutations: uncaptured parametrized test names or different mutations?",
+  "Sweep mutation ids and main-run ids use different schemes and separate random subsets; can they be matched?",
+  "The script that built param_sweep_times_df.csv from raw_data/param_sweep/*.txt is not in the artifact."
+ ]
+}

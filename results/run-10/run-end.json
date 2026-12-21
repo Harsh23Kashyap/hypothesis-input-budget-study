@@ -1,0 +1,51 @@
+{
+ "finished": "2026-12-11T04:30:49+0530",
+ "sessions": 1234,
+ "phases": [
+  {
+   "phase": "trace",
+   "sessions": 474,
+   "finished": "2026-12-11T03:57:54+0530"
+  },
+  {
+   "phase": "control",
+   "sessions": 40,
+   "finished": "2026-12-11T03:58:12+0530"
+  },
+  {
+   "phase": "audit-hpack",
+   "sessions": 300,
+   "finished": "2026-12-11T04:06:00+0530"
+  },
+  {
+   "phase": "paired-hpack",
+   "triggered": {},
+   "sessions": 0,
+   "finished": "2026-12-11T04:06:00+0530"
+  },
+  {
+   "phase": "audit-hyperlink",
+   "sessions": 300,
+   "finished": "2026-12-11T04:28:44+0530"
+  },
+  {
+   "phase": "paired-hyperlink",
+   "triggered": {
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": [
+     146,
+     605,
+     718
+    ]
+   },
+   "sessions": 120,
+   "finished": "2026-12-11T04:30:49+0530"
+  }
+ ],
+ "errors": 0,
+ "timed_out": 0,
+ "missing_stats": 0,
+ "rc_counts": {
+  "0": 1079,
+  "1": 155
+ }
+}

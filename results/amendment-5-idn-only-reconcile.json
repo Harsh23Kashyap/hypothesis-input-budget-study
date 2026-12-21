@@ -1,0 +1,50 @@
+{
+ "label": "authored diagnostic, post hoc, released-output replay",
+ "sweep_sha256": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+ "rule": "status Killed, foundidx recorded, found_at = foundidx + 1; a mutation is idn-only if every such row is test_hostnames_idn",
+ "found_by_500_with_test": 337,
+ "idn_only": 24,
+ "found_by_500_without_test": 313,
+ "idn_only_within_100": 3,
+ "idn_only_after_100": 21,
+ "within_100": [
+  {
+   "project": "hyperlink",
+   "mutation": 307,
+   "found_at": 67
+  },
+  {
+   "project": "hyperlink",
+   "mutation": 1078,
+   "found_at": 85
+  },
+  {
+   "project": "hyperlink",
+   "mutation": 422,
+   "found_at": 89
+  }
+ ],
+ "after_100_ids": [
+  1083,
+  898,
+  471,
+  618,
+  324,
+  18,
+  1008,
+  308,
+  117,
+  948,
+  401,
+  597,
+  625,
+  375,
+  388,
+  415,
+  639,
+  460,
+  834,
+  496,
+  258
+ ]
+}

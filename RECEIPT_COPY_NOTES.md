@@ -1,0 +1,3 @@
+# Distribution receipt copies
+
+These are path-redacted copies of historical execution receipts, not new executions. Exact original and release hashes are listed in RECEIPT_COPY_PROVENANCE.json. Original execution seals and input hashes describe the original records, and do not authenticate the changed copy bytes. All non-path bytes, including recorded stdout/stderr, counts, statuses, timings and input-hash values, were preserved. `<workspace>` is a location placeholder, not a runnable path. These copies require source-release integration and receipt-aware verification before publication. No recorded command was executed.

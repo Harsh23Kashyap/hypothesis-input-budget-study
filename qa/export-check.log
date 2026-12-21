@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/pbt-budget-record-hyperlink.json"
+exit 0
+ACCEPT: budget record for hyperlink, data sha256 76b23951461f, claims C4, C11, C13, C34, C41
+

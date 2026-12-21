@@ -1,0 +1,9 @@
+{
+ "passed": true,
+ "checks": "69/69",
+ "corruptions": "23/23",
+ "seconds": 414.6,
+ "failed": [],
+ "not_rejected": []
+}
+environment/.venv/bin/python -B validate/validate_amendment4.py --out   8  1978.83s user 29.59s system 483% cpu 6:55.11 total

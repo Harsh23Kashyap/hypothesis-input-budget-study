@@ -1,0 +1,223 @@
+{
+ "amendment": 7,
+ "run": "run-11",
+ "started": "2026-12-11T12:48:23+0530",
+ "workers": 6,
+ "reach_sessions": 100,
+ "versions": {
+  "idna": "2.10",
+  "hypothesis": "6.123.4",
+  "python": "3.12.13"
+ },
+ "session_timeout_s": 600,
+ "python": "<workspace>/projects/study-297/environment/a3/.venv/bin/python",
+ "reach_tests": [
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+  "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding"
+ ],
+ "late_by_test": {
+  "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": [
+   1683,
+   2052,
+   2231,
+   2382,
+   3265,
+   3277,
+   3413,
+   3431,
+   3646,
+   4238,
+   4351,
+   5573,
+   5613,
+   6729,
+   7210,
+   7900,
+   7925,
+   8052,
+   9452,
+   9622,
+   9657,
+   10145
+  ],
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": [
+   146,
+   605,
+   718
+  ]
+ },
+ "hpack_mutants": {
+  "1683": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 968,
+   "line": 572,
+   "sha256": "68db09b9e0152e52f716ffd53ee1c1b9b615733819a5b79183adae430c5ecd77"
+  },
+  "2052": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 1337,
+   "line": 758,
+   "sha256": "ceb2c7566009f16b5dd40c39e7caa0d7dcdef0416e18ce5f365458bc6c5c9d8d"
+  },
+  "2231": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 1516,
+   "line": 850,
+   "sha256": "064559ff13d223a865ef8c0222bf3c4e55c4909a931276a25283a9ad6b659637"
+  },
+  "2382": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 1667,
+   "line": 913,
+   "sha256": "e483067ee03c2282c1c341bb2df9fe1ad5a24a72c1645d8e9bce6312df6622ae"
+  },
+  "3265": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 2550,
+   "line": 1354,
+   "sha256": "a5cb79ec274bfbb532b5d5b95f20ecfdb887b46e7fab0814309c5a706bcc12c8"
+  },
+  "3277": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 2562,
+   "line": 1360,
+   "sha256": "75c9eb5b20b19e8d338417eb2689d0066d4c34ac5d5911282056e08d07ad9eb8"
+  },
+  "3413": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 2698,
+   "line": 1426,
+   "sha256": "a02bef7b5c05b3bbdec03e8f3c964bbd4cb15421adb5594faf100257908307e7"
+  },
+  "3431": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 2716,
+   "line": 1436,
+   "sha256": "cb1a99bc973b994429ca7c24c3623c642db25c4d7b378203cbc76832dc8dd86f"
+  },
+  "3646": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 2931,
+   "line": 1541,
+   "sha256": "e5bc503ded9e384cf9c289e26022f8572d42e46171397c45a36005a77505522d"
+  },
+  "4238": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 3523,
+   "line": 1831,
+   "sha256": "e9f413cc200b7b2b70d356887d91652aa97bb8632946d35679b102c96f6a7863"
+  },
+  "4351": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 3636,
+   "line": 1874,
+   "sha256": "8ba0abab0fdc47c2ee80c1aceed79dd43d3ac909e8a34fe385217581f191bfd8"
+  },
+  "5573": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 4858,
+   "line": 2475,
+   "sha256": "b69ad334a8a244360e2fbdb256a58b93ded65cb0ceccec7fd29c57c7df510190"
+  },
+  "5613": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 4898,
+   "line": 2495,
+   "sha256": "c3d508967af7a87420ba138525560bca4e6a269ff62e53616c587af709410b50"
+  },
+  "6729": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 6014,
+   "line": 3034,
+   "sha256": "c37f6f7af3f5b7ee59c3463bfbe02927f84ef3008685581ed1d9eda71e6a91ef"
+  },
+  "7210": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 6495,
+   "line": 3269,
+   "sha256": "bfd574f9836fc862575cf2f30f25c8f490cda15f2b57482580291e0a3f827c7d"
+  },
+  "7900": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 7185,
+   "line": 3598,
+   "sha256": "6398b0db662430a1e4e3dc05be13352404edb4c998d6090892756855857a8720"
+  },
+  "7925": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 7210,
+   "line": 3610,
+   "sha256": "79c945759dc615a70fb4c7c0fe0f855f31334a436938eb64167d3e7f0944b9c8"
+  },
+  "8052": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 7337,
+   "line": 3674,
+   "sha256": "04d6345da5d09beae135dd3b38eefa157631ce70581cebb165a87762810e443a"
+  },
+  "9452": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 8737,
+   "line": 4360,
+   "sha256": "1cb734ff4b1f85adc1273706dea8ac48e4e0be16521dd8105fad98033d625d15"
+  },
+  "9622": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 8907,
+   "line": 4441,
+   "sha256": "ecc09213004b972e630554d2622d2f63ecc1d7a3214388b6c468434c3611758c"
+  },
+  "9657": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 8942,
+   "line": 4458,
+   "sha256": "91b81a10918355c8fcd8c0ed2cb90bea7aa3da838febe92565118e1c28db9367"
+  },
+  "10145": {
+   "file": "src/hpack/huffman_table.py",
+   "local": 9430,
+   "line": 4706,
+   "sha256": "8efc24ef58e3d2050e366e0a54941a1a6f514baafa1e9cad2e5bcb76351fa086"
+  }
+ },
+ "hpack_mapping": {
+  "index": 23,
+  "confirmed": false,
+  "lead": 1
+ },
+ "control": {
+  "file": "src/hyperlink/hypothesis.py",
+  "line": 247,
+  "sha256": "659265cb41a6427d6444c40d4dc8a64bd0dec89ddf71c8587241ddd6c650169d"
+ },
+ "repro": {
+  "run8_session": "idn-baseline-0002",
+  "index": 2,
+  "seed": 38571920305601,
+  "hostname": "\u01d4\ud808\ude7ecl\u025f\u0254\u01f0\u0195\u025b\u926f\u974c\u0221\ud841\udf0c\u00ee\ud86d\udc86d.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63",
+  "run8_test": {
+   "totalcalls": 577,
+   "validcount": 465,
+   "foundidx": 465,
+   "time": 5.5
+  }
+ },
+ "seed_rules": {
+  "reach": "int(sha256('amendment-7:<project>:reach:<test name>:<k>')[:12], 16), k = 1..100",
+  "control": "AMENDMENT-6 control seeds, j = 1..20",
+  "repro": "seed of the lowest-index failed run-8 session",
+  "paired": "int(sha256('amendment-7:hpack:pair:test_ordering_applies_to_encoding:<mutation>:<j>')[:12], 16), j = 1..20"
+ },
+ "freeze_txt_sha256": "8feafa5c13ed15b2785b94a511bfeeffd3583916f47735f61bd03d281c8c044a",
+ "trees": {
+  "hpack": {
+   "commit": "02afcab28ca56eb5259904fd414baa89e9f50266",
+   "sha256": "195af51e2ca1e229d677a2941548cdc42a25f38c22a079b935305b870fa9a0a7"
+  },
+  "hyperlink": {
+   "commit": "ec7d17268809f89f044e04d71225d6a6e4df264d",
+   "sha256": "2025842a04feb3c6e87b55e6a17b84e54dd0ae4ed21c306568eb9dcf5a3630d5"
+  }
+ }
+}

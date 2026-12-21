@@ -1,0 +1,722 @@
+{
+ "validator": "validate/validate_amendment6.py",
+ "label": "second implementation",
+ "amendment": "AMENDMENT-6.md",
+ "validated": "results/run-10 (1,234 sessions)",
+ "started": "2026-12-11T04:38:29+0530",
+ "seconds": 8.5,
+ "command": "environment/.venv/bin/python -B validate/validate_amendment6.py --out results/amendment-6-validation.json",
+ "imports": "scipy.stats, the standard library and toolkit prt.integrity (hashing); nothing from src/ or scripts/",
+ "inputs": {
+  "sessions": "b230aca8e8ffcfaf4702c1373fe783de79c8f3919bddcd9ec3c00652b6f0be81",
+  "run9_sessions": "87c392b88233a538931591a868cb5fd02b96ad0990c9c25a8fd4d47080460065",
+  "run7_sessions": "1c80f19d5817f476b0f93deddc5c5ef5e5231f883187977f9510fd73ff238b71",
+  "sweep": "466d767afe98e0addfcfd1c63f9273d624ddc6fbdb08fb6215080ba98ad8cea4",
+  "analysis": "7710b0db0d88263dfec5872246c149825b5037e87d531c3c5f188c0913371ba5",
+  "receipts parsed": 1234
+ },
+ "tolerances": {
+  "counts, pair tables, trace table, endpoint, labels, ids, hashes, seeds": "exact",
+  "Wilson and Newcombe paired bounds": "0.01 points",
+  "Clopper-Pearson bounds": "0.001 points"
+ },
+ "recomputed": {
+  "primary_endpoint": {
+   "E": 3,
+   "of": 25,
+   "unrun": 0
+  },
+  "late_finds": {
+   "released_late": 46,
+   "only_idn": 21,
+   "left": 25,
+   "by_test": {
+    "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": 22,
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": 3
+   }
+  },
+  "audit": {
+   "hpack": {
+    "valid_sessions": 300,
+    "failing_pbts": {},
+    "pbts_with_0_failures": 9,
+    "wilson_0_of_300_pct": [
+     0.0,
+     1.26
+    ]
+   },
+   "hyperlink": {
+    "valid_sessions": 300,
+    "failing_pbts": {
+     "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": [
+      11,
+      1,
+      [
+       2.06,
+       6.45
+      ]
+     ]
+    },
+    "pbts_with_0_failures": 12,
+    "wilson_0_of_300_pct": [
+     0.0,
+     1.26
+    ]
+   }
+  },
+  "paired": {
+   "146": {
+    "abcd": [
+     1,
+     0,
+     0,
+     19
+    ],
+    "identical": 20,
+    "excess_pp": 0.0,
+    "ci95": [
+     -17.05,
+     17.05
+    ],
+    "attributable": false
+   },
+   "605": {
+    "abcd": [
+     1,
+     0,
+     0,
+     19
+    ],
+    "identical": 20,
+    "excess_pp": 0.0,
+    "ci95": [
+     -17.05,
+     17.05
+    ],
+    "attributable": false
+   },
+   "718": {
+    "abcd": [
+     0,
+     0,
+     0,
+     20
+    ],
+    "identical": 20,
+    "excess_pp": 0.0,
+    "ci95": [
+     -16.11,
+     16.11
+    ],
+    "attributable": false
+   }
+  },
+  "control": {
+   "abcd": [
+    8,
+    12,
+    0,
+    0
+   ],
+   "excess_pp": 60.0,
+   "ci95": [
+    33.26,
+    78.12
+   ],
+   "mutant_fails": 20,
+   "found_at": [
+    1
+   ],
+   "passes": true
+  },
+  "trace": {
+   "sessions": 474,
+   "same_as_run9": 474,
+   "file_is_mutant": 474,
+   "late_only_21": {
+    "ids": 21,
+    "line_ran_in_test_any": 0,
+    "line_ran_at_import_any": 10,
+    "line_never_ran": 11
+   },
+   "by_group": {
+    "null": {
+     "ids": 49,
+     "line_ran_at_import": 12,
+     "line_ran_in_test": 1,
+     "line_never_ran": 36
+    },
+    "function bodies outside it": {
+     "ids": 16,
+     "line_ran_at_import": 2,
+     "line_ran_in_test": 0,
+     "line_never_ran": 14
+    },
+    "strategy module (hypothesis.py)": {
+     "ids": 1,
+     "line_ran_at_import": 0,
+     "line_ran_in_test": 0,
+     "line_never_ran": 1
+    },
+    "import-time code outside it": {
+     "ids": 9,
+     "line_ran_at_import": 8,
+     "line_ran_in_test": 0,
+     "line_never_ran": 1
+    }
+   },
+   "id_117": {
+    "sessions": 20,
+    "valid": 20,
+    "import_hit": 0,
+    "test_hit": 0,
+    "test_hits_total": 0,
+    "file_is_mutant": 20,
+    "module_loaded": 20,
+    "same_as_run9": 20,
+    "group": "strategy module (hypothesis.py)"
+   }
+  },
+  "prior": {
+   "late21_discordant": [
+    0,
+    420
+   ],
+   "late21_cp_two_sided_upper_pct": 0.874,
+   "late21_one_sided_upper_pct": 0.711,
+   "outside_109_discordant": [
+    0,
+    1480
+   ],
+   "outside_109_cp_upper_pct": 0.249
+  }
+ },
+ "seal_problems": {},
+ "checks": [
+  {
+   "name": "all nine seals verify (PROTOCOL.md and AMENDMENT-1 to AMENDMENT-6)",
+   "ok": true
+  },
+  {
+   "name": "AMENDMENT-6 seal covers the design, runner, analysis, tracer, tests and prior evidence",
+   "ok": true
+  },
+  {
+   "name": "analysis inputs hash equals sessions.jsonl and run-9 sessions on disk",
+   "ok": true
+  },
+  {
+   "name": "sweep sha256 equals run-meta",
+   "ok": true
+  },
+  {
+   "name": "pinned versions in run-meta (idna 2.10, Hypothesis 6.123.4, Python 3.12.13)",
+   "ok": true
+  },
+  {
+   "name": "one receipt per row, names unique",
+   "ok": true
+  },
+  {
+   "name": "row statistics equal the own parse of every receipt's stdout",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "receipt seed, node ids, exit code, timeout and plugins equal the row",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "the trace plugin is loaded in trace sessions only",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "run-10 mutant source sha256 equals run-9's for all 75 hyperlink ids",
+   "ok": true,
+   "detail": 75
+  },
+  {
+   "name": "wt receipts hash only the test file; mutant receipts hash the mutated file at run-meta's sha256",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "one test-file sha256 per test file over all sessions",
+   "ok": true,
+   "detail": {
+    "src/hyperlink/test/test_hypothesis.py": 1,
+    "test/test_encode_decode.py": 1
+   }
+  },
+  {
+   "name": "phase sizes trace 474, control 40, audit 600, paired 120",
+   "ok": true,
+   "detail": {
+    "trace": 474,
+    "control": 40,
+    "audit": 600,
+    "paired": 120
+   }
+  },
+  {
+   "name": "trace jobs: 75 ids with pair 1 and the 21 late-only ids with pairs 2 to 20",
+   "ok": true
+  },
+  {
+   "name": "every seed follows its AMENDMENT-6 rule (trace seeds equal run-9's mutant arm)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "control: pairs 1 to 20, both arms, one IDN node",
+   "ok": true
+  },
+  {
+   "name": "audited PBTs: the sweep's 9 hpack PBTs and 13 hyperlink PBTs other than test_hostnames_idn",
+   "ok": true,
+   "detail": {
+    "hpack": 9,
+    "hyperlink": 13
+   }
+  },
+  {
+   "name": "audit: k = 1 to 300 per project, unmutated, every PBT of the project",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; 25 left",
+   "ok": true,
+   "detail": [
+    46,
+    21,
+    25
+   ]
+  },
+  {
+   "name": "the 25 sit on one PBT each besides test_hostnames_idn (22 hpack, 3 hyperlink), equal to run-meta and prior evidence",
+   "ok": true,
+   "detail": {
+    "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": 22,
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": 3
+   }
+  },
+  {
+   "name": "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact",
+   "ok": true,
+   "detail": [
+    3,
+    0
+   ]
+  },
+  {
+   "name": "paired phase triggered for exactly the failing PBTs that record late finds",
+   "ok": true,
+   "detail": {
+    "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": [
+     146,
+     605,
+     718
+    ]
+   }
+  },
+  {
+   "name": "C: pair tables, identity counts and labels exact; Newcombe paired bounds within 0.01 points",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "T2: planted control table, excess, Newcombe bounds and pass label",
+   "ok": true,
+   "detail": {
+    "a": 8,
+    "b": 12,
+    "c": 0,
+    "d": 0,
+    "excess": 60.0,
+    "ci": [
+     33.25887579505338,
+     78.1193467627183
+    ]
+   }
+  },
+  {
+   "name": "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "T1 by location group and late-only 21 exact",
+   "ok": true,
+   "detail": {
+    "by_group": {
+     "null": {
+      "ids": 49,
+      "line_ran_at_import": 12,
+      "line_ran_in_test": 1,
+      "line_never_ran": 36
+     },
+     "function bodies outside it": {
+      "ids": 16,
+      "line_ran_at_import": 2,
+      "line_ran_in_test": 0,
+      "line_never_ran": 14
+     },
+     "strategy module (hypothesis.py)": {
+      "ids": 1,
+      "line_ran_at_import": 0,
+      "line_ran_in_test": 0,
+      "line_never_ran": 1
+     },
+     "import-time code outside it": {
+      "ids": 9,
+      "line_ran_at_import": 8,
+      "line_ran_in_test": 0,
+      "line_never_ran": 1
+     }
+    },
+    "late_only_21": {
+     "ids": 21,
+     "line_ran_in_test_any": 0,
+     "line_ran_at_import_any": 10,
+     "line_never_ran": 11
+    }
+   }
+  },
+  {
+   "name": "T1 totals: 474 traced sessions, all valid, all load the mutant file and repeat run-9's mutant arm",
+   "ok": true,
+   "detail": {
+    "sessions": 474,
+    "valid": 474,
+    "file_is_mutant": 474,
+    "module_loaded": 474,
+    "same_as_run9": 474
+   }
+  },
+  {
+   "name": "T1 id 117: 20 sessions, line 245, never ran",
+   "ok": true
+  },
+  {
+   "name": "every trace counts the mutated line recorded in amendment-5-mutant-locations.json",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "failure handling: 0 of 1,234 not valid, by phase exact",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "run-end counts equal the rows (sessions, rc counts, errors, timeouts, missing statistics)",
+   "ok": true,
+   "detail": {
+    "1": 155,
+    "0": 1079
+   }
+  },
+  {
+   "name": "prior evidence: run-7 baseline per-PBT failures exact (22 PBTs 0 of 20, test_hostnames_idn 5 of 20)",
+   "ok": true
+  },
+  {
+   "name": "prior evidence: 0 of 420 and 0 of 1,480 discordant run-9 pairs; Clopper-Pearson bounds within 0.001 points",
+   "ok": true,
+   "detail": [
+    0.874,
+    0.711,
+    0.249
+   ]
+  }
+ ],
+ "checks_passed": 34,
+ "checks_total": 34,
+ "corruption_tests": [
+  {
+   "name": "rows reversed and the statistics of a failing and a passing hyperlink audit session swapped",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "row statistics equal the own parse of every receipt's stdout"
+   ]
+  },
+  {
+   "name": "trace records of two late-only ids swapped (117 and 258, pair 3)",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 by location group and late-only 21 exact",
+    "T1 totals: 474 traced sessions, all valid, all load the mutant file and repeat run-9's mutant arm",
+    "T1 id 117: 20 sessions, line 245, never ran"
+   ]
+  },
+  {
+   "name": "two hyperlink audit receipts swapped between rows",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "row statistics equal the own parse of every receipt's stdout",
+    "receipt seed, node ids, exit code, timeout and plugins equal the row"
+   ]
+  },
+  {
+   "name": "control arms swapped in pair 5",
+   "kind": "reorder",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts hash the mutated file at run-meta's sha256",
+    "T2: planted control table, excess, Newcombe bounds and pass label"
+   ]
+  },
+  {
+   "name": "one test_decoded_urls audit failure hidden in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs",
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact"
+   ]
+  },
+  {
+   "name": "an hpack audit failure planted for test_ordering_applies_to_encoding in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs",
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact",
+    "paired phase triggered for exactly the failing PBTs that record late finds",
+    "C: pair tables, identity counts and labels exact; Newcombe paired bounds within 0.01 points"
+   ]
+  },
+  {
+   "name": "one audit foundidx shifted by 1 in the row only",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "row statistics equal the own parse of every receipt's stdout"
+   ]
+  },
+  {
+   "name": "id 117 trace given 3 test hits",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 by location group and late-only 21 exact",
+    "T1 id 117: 20 sessions, line 245, never ran"
+   ]
+  },
+  {
+   "name": "a paired mutant session of id 718 made to fail in row and receipt",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "C: pair tables, identity counts and labels exact; Newcombe paired bounds within 0.01 points"
+   ]
+  },
+  {
+   "name": "a run-9 mutant validcount changed (id 117, pair 5)",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 totals: 474 traced sessions, all valid, all load the mutant file and repeat run-9's mutant arm",
+    "T1 id 117: 20 sessions, line 245, never ran"
+   ]
+  },
+  {
+   "name": "prior-evidence Clopper-Pearson bound edited to 0.5",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "prior evidence: 0 of 420 and 0 of 1,480 discordant run-9 pairs; Clopper-Pearson bounds within 0.001 points"
+   ]
+  },
+  {
+   "name": "last hpack audit session dropped",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes trace 474, control 40, audit 600, paired 120",
+    "audit: k = 1 to 300 per project, unmutated, every PBT of the project",
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs",
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact"
+   ]
+  },
+  {
+   "name": "an hpack audit session duplicated",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes trace 474, control 40, audit 600, paired 120",
+    "audit: k = 1 to 300 per project, unmutated, every PBT of the project",
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs",
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact"
+   ]
+  },
+  {
+   "name": "trace session of id 117 pair 20 dropped",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "phase sizes trace 474, control 40, audit 600, paired 120",
+    "trace jobs: 75 ids with pair 1 and the 21 late-only ids with pairs 2 to 20",
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 totals: 474 traced sessions, all valid, all load the mutant file and repeat run-9's mutant arm"
+   ]
+  },
+  {
+   "name": "a late find moved from hpack's PBT to test_decoded_urls in run-meta",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "the 25 sit on one PBT each besides test_hostnames_idn (22 hpack, 3 hyperlink), equal to run-meta and prior evidence"
+   ]
+  },
+  {
+   "name": "one hpack released find removed from the sweep (id 1683)",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; 25 left",
+    "the 25 sit on one PBT each besides test_hostnames_idn (22 hpack, 3 hyperlink), equal to run-meta and prior evidence",
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact"
+   ]
+  },
+  {
+   "name": "AMENDMENT-5 late list edited (1083 replaced by 307)",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "trace jobs: 75 ids with pair 1 and the 21 late-only ids with pairs 2 to 20",
+    "released late finds 46; 21 only by test_hostnames_idn equal AMENDMENT-5's list; 25 left",
+    "T1 by location group and late-only 21 exact"
+   ]
+  },
+  {
+   "name": "one hyperlink PBT dropped from the audited list",
+   "kind": "membership change",
+   "rejected": true,
+   "caught_by": [
+    "audited PBTs: the sweep's 9 hpack PBTs and 13 hyperlink PBTs other than test_hostnames_idn"
+   ]
+  },
+  {
+   "name": "E changed to 0",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "E: 3 of 25 late finds sit on a PBT that fails on unmutated code; per-test rows exact"
+   ]
+  },
+  {
+   "name": "T2 control pass label flipped to false",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "T2: planted control table, excess, Newcombe bounds and pass label"
+   ]
+  },
+  {
+   "name": "id 146 paired label flipped to attributable",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "C: pair tables, identity counts and labels exact; Newcombe paired bounds within 0.01 points"
+   ]
+  },
+  {
+   "name": "test_decoded_urls fails_on_unmutated flipped",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs"
+   ]
+  },
+  {
+   "name": "id 117 regrouped to function bodies",
+   "kind": "label flip",
+   "rejected": true,
+   "caught_by": [
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 by location group and late-only 21 exact",
+    "T1 id 117: 20 sessions, line 245, never ran"
+   ]
+  },
+  {
+   "name": "paired interval of id 146 moved",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "C: pair tables, identity counts and labels exact; Newcombe paired bounds within 0.01 points"
+   ]
+  },
+  {
+   "name": "hpack Wilson upper bound edited to 0.9",
+   "kind": "score change",
+   "rejected": true,
+   "caught_by": [
+    "A: failures, failures within 100 inputs and sessions exact; rate and Wilson 95% within 0.01 points for all 22 PBTs"
+   ]
+  },
+  {
+   "name": "one audit seed changed in row and receipt",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "every seed follows its AMENDMENT-6 rule (trace seeds equal run-9's mutant arm)"
+   ]
+  },
+  {
+   "name": "a paired mutant receipt hashes a different mutated file",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts hash the mutated file at run-meta's sha256"
+   ]
+  },
+  {
+   "name": "a control wt receipt also hashes the planted file",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "wt receipts hash only the test file; mutant receipts hash the mutated file at run-meta's sha256"
+   ]
+  },
+  {
+   "name": "a trace records a file sha256 that is not the mutant",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "T1 per id: sessions, line hits at import and in the test, file sha256, module loaded, same as run-9, group (exact)",
+    "T1 totals: 474 traced sessions, all valid, all load the mutant file and repeat run-9's mutant arm"
+   ]
+  },
+  {
+   "name": "run-meta sweep sha256 edited",
+   "kind": "hash",
+   "rejected": true,
+   "caught_by": [
+    "sweep sha256 equals run-meta"
+   ]
+  }
+ ],
+ "corruptions_rejected": 30,
+ "corruptions_total": 30,
+ "notes": [
+  "A late find is a released (project, mutation) whose earliest found_at over its Killed rows with an index (foundidx + 1) is above 100. The 25 left are those whose finding tests are not only test_hostnames_idn; one of them (a test_decoded_urls id) is also found by test_hostnames_idn, and none is found by two PBTs other than test_hostnames_idn.",
+  "A failure is a recorded foundidx; failures within 100 inputs are foundidx + 1 <= 100. Discordant run-9 pairs differ in whether the two arms fail.",
+  "Row corruptions keep the original sessions.jsonl sha256, as if an editor had also rewritten the analysis inputs; they must be caught by the receipts, the design checks or the recomputation, not by the file hash.",
+  "Trace hit counts exist only in sessions.jsonl (the plugin's JSON was folded into each row); the receipts carry the plugin flag, the seed and the hashed mutant file, which are checked against the rows."
+ ],
+ "passed": true
+}

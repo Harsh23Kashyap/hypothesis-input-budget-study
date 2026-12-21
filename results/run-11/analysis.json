@@ -1,0 +1,2210 @@
+{
+ "R_primary": {
+  "definition": "of the 21 test_hostnames_idn late-only ids, the number whose mutated line ran during the test in none of the 100 unmutated reach sessions and is not reached by the static name graph",
+  "of": 21,
+  "value": 0
+ },
+ "control": {
+  "fails": 20,
+  "hits_test_min": 2,
+  "hits_test_positive": 20,
+  "passes": true,
+  "rows": [
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 1,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 2,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 3,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 4,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 5,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 6,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 7,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 8,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 9,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 10,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 11,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 12,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 13,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 14,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 15,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 16,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 17,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 18,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 19,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   },
+   {
+    "fails": true,
+    "hits_import": 0,
+    "hits_test": 2,
+    "pair": 20,
+    "same_as_run10_mutant_arm": true,
+    "valid": true
+   }
+  ],
+  "same_as_run10": 20,
+  "sessions": 20,
+  "valid": 20
+ },
+ "not_valid": 0,
+ "not_valid_names": [],
+ "not_valid_share_pct": 0.0,
+ "paired": {
+  "attributable": 20,
+  "attributable_ids": [
+   1683,
+   2052,
+   2231,
+   2382,
+   3265,
+   3277,
+   3413,
+   3431,
+   3646,
+   4238,
+   4351,
+   5573,
+   5613,
+   6729,
+   7210,
+   7900,
+   7925,
+   8052,
+   9452,
+   9622
+  ],
+  "ids": 22,
+  "line_ran_in_test_ids": 0,
+  "not_attributable_ids": [
+   9657,
+   10145
+  ],
+  "per_id": {
+   "10145": {
+    "a_both": 0,
+    "attributable": false,
+    "b_mutant_only": 4,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     -0.05,
+     41.6
+    ],
+    "d_neither": 16,
+    "excess_pct": 20.0,
+    "identical": 16,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "1683": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "2052": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 9,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     19.95,
+     65.79
+    ],
+    "d_neither": 11,
+    "excess_pct": 45.0,
+    "identical": 11,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "2231": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "2382": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 9,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     19.95,
+     65.79
+    ],
+    "d_neither": 11,
+    "excess_pct": 45.0,
+    "identical": 11,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "3265": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "3277": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "3413": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "3431": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "3646": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 12,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     33.26,
+     78.12
+    ],
+    "d_neither": 8,
+    "excess_pct": 60.0,
+    "identical": 8,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "4238": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 7,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     11.66,
+     56.71
+    ],
+    "d_neither": 13,
+    "excess_pct": 35.0,
+    "identical": 13,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "4351": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "5573": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 11,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     28.7,
+     74.18
+    ],
+    "d_neither": 9,
+    "excess_pct": 55.0,
+    "identical": 9,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "5613": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 7,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     11.66,
+     56.71
+    ],
+    "d_neither": 13,
+    "excess_pct": 35.0,
+    "identical": 13,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "6729": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 6,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     7.68,
+     51.9
+    ],
+    "d_neither": 14,
+    "excess_pct": 30.0,
+    "identical": 14,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "7210": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 11,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     28.7,
+     74.18
+    ],
+    "d_neither": 9,
+    "excess_pct": 55.0,
+    "identical": 9,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "7900": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "7925": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "8052": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 6,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     7.68,
+     51.9
+    ],
+    "d_neither": 14,
+    "excess_pct": 30.0,
+    "identical": 14,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "9452": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 20,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     77.21,
+     100.0
+    ],
+    "d_neither": 0,
+    "excess_pct": 100.0,
+    "identical": 0,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "9622": {
+    "a_both": 0,
+    "attributable": true,
+    "b_mutant_only": 10,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     24.26,
+     70.07
+    ],
+    "d_neither": 10,
+    "excess_pct": 50.0,
+    "identical": 10,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   },
+   "9657": {
+    "a_both": 0,
+    "attributable": false,
+    "b_mutant_only": 4,
+    "c_wt_only": 0,
+    "ci95_pct": [
+     -0.05,
+     41.6
+    ],
+    "d_neither": 16,
+    "excess_pct": 20.0,
+    "identical": 16,
+    "trace": {
+     "line_ran_in_test": 0,
+     "sessions": 20
+    },
+    "valid_pairs": 20
+   }
+  },
+  "unmutated_arm": {
+   "failures": 0,
+   "sessions": 440,
+   "wilson_pct": [
+    0.0,
+    0.87
+   ]
+  },
+  "valid_pairs": 440
+ },
+ "reach": {
+  "coverage": {
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": {
+    "failure_wilson_pct": [
+     0.0,
+     3.7
+    ],
+    "sessions": 100,
+    "test_lines_covered": 211,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0,
+    "valid_with_cover": 100
+   },
+   "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn": {
+    "failure_wilson_pct": [
+     16.69,
+     33.23
+    ],
+    "sessions": 100,
+    "test_lines_covered": 67,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 24,
+    "valid_with_cover": 100
+   },
+   "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": {
+    "failure_wilson_pct": [
+     0.0,
+     3.7
+    ],
+    "sessions": 100,
+    "test_lines_covered": 227,
+    "test_lines_first_seen_in_second_half": 0,
+    "unmutated_failures": 0,
+    "valid_with_cover": 100
+   }
+  },
+  "groups": {
+   "decoded_3": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 1,
+     "never": 1,
+     "test": 1
+    },
+    "n": 3,
+    "never_dynamic_but_static_reachable": [
+     146,
+     718
+    ],
+    "runs_in_test": [
+     605
+    ],
+    "static_reachable": 3,
+    "static_unreachable": 0
+   },
+   "hpack_22": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 22,
+     "never": 0,
+     "test": 0
+    },
+    "n": 22,
+    "never_dynamic_but_static_reachable": [
+     1683,
+     2052,
+     2231,
+     2382,
+     3265,
+     3277,
+     3413,
+     3431,
+     3646,
+     4238,
+     4351,
+     5573,
+     5613,
+     6729,
+     7210,
+     7900,
+     7925,
+     8052,
+     9452,
+     9622,
+     9657,
+     10145
+    ],
+    "runs_in_test": [],
+    "static_reachable": 22,
+    "static_unreachable": 0
+   },
+   "idn_21": {
+    "cannot_run_in_test_both": 0,
+    "dynamic": {
+     "import": 9,
+     "never": 12,
+     "test": 0
+    },
+    "n": 21,
+    "never_dynamic_but_static_reachable": [
+     18,
+     117,
+     258,
+     308,
+     324,
+     375,
+     388,
+     401,
+     415,
+     460,
+     471,
+     496,
+     597,
+     618,
+     625,
+     639,
+     834,
+     898,
+     948,
+     1008,
+     1083
+    ],
+    "runs_in_test": [],
+    "static_reachable": 21,
+    "static_unreachable": 0
+   }
+  },
+  "per_mutant": [
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_socket.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 35,
+    "mutation": 18,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "SockAddr",
+      "WSAAddressToStringA",
+      "WSAStringToAddressA",
+      "_fields_",
+      "addr",
+      "addr_size",
+      "attribute",
+      "ctypes",
+      "inet_pton",
+      "ip_string_bytes",
+      "sa_family",
+      "size",
+      "socket"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_socket.py",
+     "function": null,
+     "line": 35,
+     "mutation": 18,
+     "note": null,
+     "referenced_at_module_level": [
+      "SockAddr",
+      "WSAAddressToStringA",
+      "WSAStringToAddressA",
+      "addr",
+      "addr_size",
+      "attribute",
+      "ctypes",
+      "ip_string_bytes",
+      "sa_family",
+      "size"
+     ],
+     "referenced_by_reached_functions": [
+      "inet_pton",
+      "socket"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/hypothesis.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 245,
+    "mutation": 117,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/hypothesis.py",
+     "function": "hostnames",
+     "line": 245,
+     "mutation": 117,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 232,
+    "mutation": 258,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "_QUERY_VALUE_QUOTE_MAP"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 232,
+     "mutation": 258,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "_QUERY_VALUE_QUOTE_MAP"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 352,
+    "mutation": 308,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "_encode_query_key",
+     "line": 352,
+     "mutation": 308,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 382,
+    "mutation": 324,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "_encode_fragment_part",
+     "line": 382,
+     "mutation": 324,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 430,
+    "mutation": 375,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "SCHEME_PORT_MAP"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 430,
+     "mutation": 375,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "SCHEME_PORT_MAP"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 437,
+    "mutation": 388,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "SCHEME_PORT_MAP"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 437,
+     "mutation": 388,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "SCHEME_PORT_MAP"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 443,
+    "mutation": 401,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "SCHEME_PORT_MAP"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 443,
+     "mutation": 401,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "SCHEME_PORT_MAP"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 451,
+    "mutation": 415,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "SCHEME_PORT_MAP"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 451,
+     "mutation": 415,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "SCHEME_PORT_MAP"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 557,
+    "mutation": 460,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "scheme_uses_netloc",
+     "line": 557,
+     "mutation": 460,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 589,
+    "mutation": 471,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "_typecheck",
+     "line": 589,
+     "mutation": 471,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 664,
+    "mutation": 496,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "header",
+     "file": "src/hyperlink/_url.py",
+     "function": "_decode_query_key",
+     "line": 664,
+     "mutation": 496,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 1031,
+    "mutation": 597,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.__init__",
+     "line": 1031,
+     "mutation": 597,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 1046,
+    "mutation": 618,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.__init__",
+     "line": 1046,
+     "mutation": 618,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 1055,
+    "mutation": 625,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.__init__",
+     "line": 1055,
+     "mutation": 625,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 100,
+    "line": 1072,
+    "mutation": 639,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "header",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.scheme",
+     "line": 1072,
+     "mutation": 639,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 1634,
+    "mutation": 834,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.click",
+     "line": 1634,
+     "mutation": 834,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 1809,
+    "mutation": 898,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.to_text",
+     "line": 1809,
+     "mutation": 898,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 1974,
+    "mutation": 948,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.remove",
+     "line": 1974,
+     "mutation": 948,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 2231,
+    "mutation": 1008,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "DecodedURL.userinfo",
+     "line": 2231,
+     "mutation": 1008,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "idn_21",
+    "import_sessions": 0,
+    "line": 2429,
+    "mutation": 1083,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 2429,
+     "mutation": 1083,
+     "note": "statement binds no name; counted reachable",
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hyperlink/_url.py",
+    "group": "decoded_3",
+    "import_sessions": 100,
+    "line": 60,
+    "mutation": 146,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "PY2"
+     ],
+     "context": "module",
+     "file": "src/hyperlink/_url.py",
+     "function": null,
+     "line": 60,
+     "mutation": 146,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "PY2"
+     ],
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "test",
+    "file": "src/hyperlink/_url.py",
+    "group": "decoded_3",
+    "import_sessions": 100,
+    "line": 1037,
+    "mutation": 605,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.__init__",
+     "line": 1037,
+     "mutation": 605,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "test_sessions": 100
+   },
+   {
+    "dynamic": "never",
+    "file": "src/hyperlink/_url.py",
+    "group": "decoded_3",
+    "import_sessions": 0,
+    "line": 1397,
+    "mutation": 718,
+    "project": "hyperlink",
+    "sessions": 100,
+    "static": {
+     "context": "body",
+     "file": "src/hyperlink/_url.py",
+     "function": "URL.from_text",
+     "line": 1397,
+     "mutation": 718,
+     "static_reachable": true
+    },
+    "test": "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 572,
+    "mutation": 1683,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 572,
+     "mutation": 1683,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 758,
+    "mutation": 2052,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 758,
+     "mutation": 2052,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 850,
+    "mutation": 2231,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 850,
+     "mutation": 2231,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 913,
+    "mutation": 2382,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 913,
+     "mutation": 2382,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1354,
+    "mutation": 3265,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1354,
+     "mutation": 3265,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1360,
+    "mutation": 3277,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1360,
+     "mutation": 3277,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1426,
+    "mutation": 3413,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1426,
+     "mutation": 3413,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1436,
+    "mutation": 3431,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1436,
+     "mutation": 3431,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1541,
+    "mutation": 3646,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1541,
+     "mutation": 3646,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1831,
+    "mutation": 4238,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1831,
+     "mutation": 4238,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 1874,
+    "mutation": 4351,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 1874,
+     "mutation": 4351,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 2475,
+    "mutation": 5573,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 2475,
+     "mutation": 5573,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 2495,
+    "mutation": 5613,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 2495,
+     "mutation": 5613,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 3034,
+    "mutation": 6729,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 3034,
+     "mutation": 6729,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 3269,
+    "mutation": 7210,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 3269,
+     "mutation": 7210,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 3598,
+    "mutation": 7900,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 3598,
+     "mutation": 7900,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 3610,
+    "mutation": 7925,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 3610,
+     "mutation": 7925,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 3674,
+    "mutation": 8052,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 3674,
+     "mutation": 8052,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 4360,
+    "mutation": 9452,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 4360,
+     "mutation": 9452,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 4441,
+    "mutation": 9622,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 4441,
+     "mutation": 9622,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 4458,
+    "mutation": 9657,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 4458,
+     "mutation": 9657,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   },
+   {
+    "dynamic": "import",
+    "file": "src/hpack/huffman_table.py",
+    "group": "hpack_22",
+    "import_sessions": 100,
+    "line": 4706,
+    "mutation": 10145,
+    "project": "hpack",
+    "sessions": 100,
+    "static": {
+     "bound_names": [
+      "HUFFMAN_TABLE"
+     ],
+     "context": "module",
+     "file": "src/hpack/huffman_table.py",
+     "function": null,
+     "line": 4706,
+     "mutation": 10145,
+     "note": null,
+     "referenced_at_module_level": [],
+     "referenced_by_reached_functions": [
+      "HUFFMAN_TABLE"
+     ],
+     "static_reachable": true
+    },
+    "test": "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding",
+    "test_sessions": 0
+   }
+  ]
+ },
+ "repro": {
+  "deterministic": true,
+  "direct": {
+   "encode": {
+    "error": [
+     "IDNAError",
+     "Domain too long"
+    ],
+    "is_unicode_error": true,
+    "ok": false
+   },
+   "hostname_chars": 100,
+   "idna_error_is_unicode_error": true,
+   "idna_version": "2.10",
+   "labels": [
+    {
+     "alabel_bytes": 49,
+     "chars": 16,
+     "check_label": "ok"
+    },
+    {
+     "alabel_bytes": 57,
+     "chars": 21,
+     "check_label": "ok"
+    },
+    {
+     "alabel_bytes": 57,
+     "chars": 21,
+     "check_label": "ok"
+    },
+    {
+     "alabel_bytes": 54,
+     "chars": 19,
+     "check_label": "ok"
+    },
+    {
+     "alabel_bytes": 54,
+     "chars": 19,
+     "check_label": "ok"
+    }
+   ]
+  },
+  "direct_fails_like_test": true,
+  "hostname": "\u01d4\ud808\ude7ecl\u025f\u0254\u01f0\u0195\u025b\u926f\u974c\u0221\ud841\udf0c\u00ee\ud86d\udc86d.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u5793\u5189\u025e\u0227\u01b6\u0125\u01d0\ud869\uddcd\u016du\u021d\u00e2\u012b8\u0157\u013a\u0257\u021d\u0103\u01da\u00ed.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63.\u01a3\ua45c\u01bd\u0217\u0165\u0211\u0215\u012d\u026c\u88fe\u01fb\ud849\udecf\u0236\u024b\u0240\u0269\u015f\u0219\ud85e\udf63",
+  "hostname_escaped": "\\u01d4\\U0001227ecl\\u025f\\u0254\\u01f0\\u0195\\u025b\\u926f\\u974c\\u0221\\U0002070c\\xee\\U0002b486d.\\u5793\\u5189\\u025e\\u0227\\u01b6\\u0125\\u01d0\\U0002a5cd\\u016du\\u021d\\xe2\\u012b8\\u0157\\u013a\\u0257\\u021d\\u0103\\u01da\\xed.\\u5793\\u5189\\u025e\\u0227\\u01b6\\u0125\\u01d0\\U0002a5cd\\u016du\\u021d\\xe2\\u012b8\\u0157\\u013a\\u0257\\u021d\\u0103\\u01da\\xed.\\u01a3\\ua45c\\u01bd\\u0217\\u0165\\u0211\\u0215\\u012d\\u026c\\u88fe\\u01fb\\U000226cf\\u0236\\u024b\\u0240\\u0269\\u015f\\u0219\\U00027b63.\\u01a3\\ua45c\\u01bd\\u0217\\u0165\\u0211\\u0215\\u012d\\u026c\\u88fe\\u01fb\\U000226cf\\u0236\\u024b\\u0240\\u0269\\u015f\\u0219\\U00027b63",
+  "reruns": [
+   {
+    "rerun": 1,
+    "same_hostname": true,
+    "same_stat": true,
+    "stat": [
+     577,
+     465,
+     465
+    ],
+    "valid": true
+   },
+   {
+    "rerun": 2,
+    "same_hostname": true,
+    "same_stat": true,
+    "stat": [
+     577,
+     465,
+     465
+    ],
+    "valid": true
+   },
+   {
+    "rerun": 3,
+    "same_hostname": true,
+    "same_stat": true,
+    "stat": [
+     577,
+     465,
+     465
+    ],
+    "valid": true
+   }
+  ],
+  "run8_session": "idn-baseline-0002",
+  "run8_stat": [
+   577,
+   465,
+   465
+  ],
+  "seed": 38571920305601
+ },
+ "run": "run-11",
+ "sessions": 1203,
+ "static_summary": {
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_decoded_urls": {
+   "classes_reached": [
+    "DecodedURL",
+    "URL",
+    "URLParseError"
+   ],
+   "files": [
+    "src/hyperlink/__init__.py",
+    "src/hyperlink/_socket.py",
+    "src/hyperlink/_url.py",
+    "src/hyperlink/hypothesis.py",
+    "src/hyperlink/test/test_hypothesis.py"
+   ],
+   "functions": 133,
+   "functions_reached": 109,
+   "roots": [
+    "AssertionError",
+    "DecodedURL",
+    "EncodedURL",
+    "HyperlinkTestCase",
+    "IDNAError",
+    "ImportError",
+    "UnicodeError",
+    "assertGreaterEqual",
+    "assertIsInstance",
+    "assertLessEqual",
+    "assertNotIn",
+    "assertRaises",
+    "assertTrue",
+    "check_label",
+    "composite",
+    "data",
+    "decoded_urls",
+    "digits",
+    "draw",
+    "encode",
+    "encoded_urls",
+    "format",
+    "given",
+    "hostname",
+    "hostname_labels",
+    "hostnames",
+    "idna_encode",
+    "idna_text",
+    "join",
+    "label",
+    "lstrip",
+    "max_size",
+    "mock_idna_text",
+    "patch",
+    "path",
+    "paths",
+    "port",
+    "port_numbers",
+    "segment",
+    "self",
+    "settings",
+    "split",
+    "text",
+    "url"
+   ]
+  },
+  "src/hyperlink/test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_idn": {
+   "classes_reached": [
+    "DecodedURL",
+    "URL",
+    "URLParseError"
+   ],
+   "files": [
+    "src/hyperlink/__init__.py",
+    "src/hyperlink/_socket.py",
+    "src/hyperlink/_url.py",
+    "src/hyperlink/hypothesis.py",
+    "src/hyperlink/test/test_hypothesis.py"
+   ],
+   "functions": 133,
+   "functions_reached": 109,
+   "roots": [
+    "AssertionError",
+    "DecodedURL",
+    "EncodedURL",
+    "HyperlinkTestCase",
+    "IDNAError",
+    "ImportError",
+    "UnicodeError",
+    "assertGreaterEqual",
+    "assertIsInstance",
+    "assertLessEqual",
+    "assertNotIn",
+    "assertRaises",
+    "assertTrue",
+    "check_label",
+    "composite",
+    "data",
+    "decoded_urls",
+    "digits",
+    "draw",
+    "encode",
+    "encoded_urls",
+    "format",
+    "given",
+    "hostname",
+    "hostname_labels",
+    "hostnames",
+    "idna_encode",
+    "idna_text",
+    "join",
+    "label",
+    "lstrip",
+    "max_size",
+    "mock_idna_text",
+    "patch",
+    "path",
+    "paths",
+    "port",
+    "port_numbers",
+    "segment",
+    "self",
+    "settings",
+    "split",
+    "text",
+    "url"
+   ]
+  },
+  "test/test_hpack.py::TestDictToIterable::test_ordering_applies_to_encoding": {
+   "classes_reached": [
+    "Decoder",
+    "Encoder",
+    "HPACKDecodingError",
+    "HPACKError",
+    "HeaderTable",
+    "HeaderTuple",
+    "HuffmanEncoder",
+    "InvalidTableIndex",
+    "InvalidTableSizeError",
+    "NeverIndexedHeaderTuple",
+    "OversizedHeaderListError"
+   ],
+   "files": [
+    "src/hpack/__init__.py",
+    "src/hpack/exceptions.py",
+    "src/hpack/hpack.py",
+    "src/hpack/huffman.py",
+    "src/hpack/huffman_constants.py",
+    "src/hpack/huffman_table.py",
+    "src/hpack/struct.py",
+    "src/hpack/table.py",
+    "test/test_hpack.py"
+   ],
+   "functions": 83,
+   "functions_reached": 39,
+   "roots": [
+    "Decoder",
+    "Encoder",
+    "_prepend_colon",
+    "_to_bytes",
+    "add",
+    "binary",
+    "boring_keys",
+    "chain",
+    "d",
+    "decode",
+    "decoded",
+    "e",
+    "encode",
+    "encoded",
+    "expected_boring",
+    "expected_special",
+    "filter",
+    "given",
+    "input_dict",
+    "isinstance",
+    "iter",
+    "itertools",
+    "k",
+    "keys",
+    "map",
+    "next",
+    "one_of",
+    "received_boring",
+    "received_special",
+    "set",
+    "sets",
+    "special_keys",
+    "startswith",
+    "str",
+    "text"
+   ]
+  }
+ }
+}

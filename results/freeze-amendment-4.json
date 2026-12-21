@@ -1,0 +1,10 @@
+{
+ "label": "amendment-4",
+ "sealed_at": "2026-12-10T14:22:11+0530",
+ "files": {
+  "AMENDMENT-4.md": "cca622364980c5d78c228d88074c12604fdc8998f78a161b32060ca826edb9f5",
+  "scripts/analyze_amendment4.py": "c7a8dbb79883f9f894f23fb3c625455861a743df01842269d15af26fc6319464",
+  "scripts/run_amendment4.py": "e8fa2207a82d2a5ff2453c543bc3af93c9727c26d68a40c1bc42a89ade7ae8f6",
+  "tests/test_amendment4.py": "35c743971b66bfb4118c7420f6676ab94c88b923f05862f7ef0ad19f989a8225"
+ }
+}
