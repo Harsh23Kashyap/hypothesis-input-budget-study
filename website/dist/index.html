@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="PBT input budgets: a reproduction study">
   <meta property="og:description" content="Fig. 24 reproduced from the released sweep, and a test of whether 100 inputs predict what 500 find.">
-  <meta property="og:image" content="https://harsh-hypothesis-input-budget-study.dhruv249983.chatgpt.site/share.png">
+  <meta property="og:image" content="share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#EEF3EC">
@@ -20,7 +20,6 @@
   <script type="module" crossorigin src="/assets/main-QH1EoWIN.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/style-C-fQzAsM.js">
   <link rel="stylesheet" crossorigin href="/assets/style-Cxl32mLn.css">
-<link rel="canonical" href="https://harsh-hypothesis-input-budget-study.dhruv249983.chatgpt.site/">
 </head>
 <body>
   <header class="nav">
@@ -71,7 +70,7 @@
         <div class="hero-text">
         <div class="hero__c">
           <a class="pill" href="#reproduction">Released sweep, 37 projects: Fig. 24 reproduced</a>
-          <h1 id="hero-h">A study of Python PBT input budgets</h1>
+          <h1 id="hero-h">When does a larger Hypothesis budget find more?</h1>
           <p class="hero__lead">After Hypothesis's default 100 inputs, can a model fit on those 100 inputs alone predict how many more mutations a 500-input budget finds?</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#check">Check a project budget</a>
@@ -87,7 +86,7 @@
             </div>
             <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
             <div id="error" class="error" hidden>
-              <p>The saved results could not be loaded. Check the connection and press Retry; the numbers in the text stay correct without them.</p>
+              <p>The charts could not load their saved results. Check your connection and try again. The study text is still available.</p>
               <button id="retry" class="btn btn--secondary btn--sm" type="button">Retry</button>
             </div>
           </div>
@@ -110,7 +109,7 @@
           <p>Their method is mutation testing: plant a small fault in the code and see whether any property-based test fails. In the released input sweep, each test ran with a budget of 500 Hypothesis inputs per mutation, and the index of the first failing input was kept.</p>
           <p>The paper's Fig. 24 counts, for each mutation, the earliest input any test needed. It reports that 55% were found with a single input, 76% within 20, 86% within 100 and 96% within 350.</p>
           <details class="disclosure">
-            <summary>The counting rule, as the authors' notebook writes it</summary>
+            <summary>How the authors' notebook counts finds</summary>
             <p>Keep rows with status Killed; the first failing input is foundidx + 1; take the minimum over a mutation's tests; the share at k is the count found by input k over the count found by input 500.</p>
           </details>
         </div>
@@ -231,7 +230,7 @@
           <h3 class="result-h">One hyperlink PBT in the released sweep and the reruns</h3>
           <p>In the released sweep, test_hostnames_idn is the only PBT that finds 21 of hyperlink's 24 late finds. In the 20 reruns, 323 of the 345 hyperlink late finds come from that test alone; without it, hyperlink has 0 to 3 late finds per run. The next section runs the test on unmutated code.</p>
           <details class="disclosure">
-            <summary>Per project, replay at input 0, mutant identity and the checks</summary>
+            <summary>Project counts, input 0 and mutant identity</summary>
             <ul>
               <li>hpack averaged 22.35 late finds per run (15 to 32; released 22) and hyperlink 17.25 (8 to 25; released 24). Musa-Okumoto, a post hoc comparator, is closer than sBG in 18 of 20 runs.</li>
               <li>All 3 released foundidx-0 pairs of these two projects are found at the first input in 20 of 20 database-free runs, so none of them needs database replay; they are 3 of the sweep's 988 foundidx-0 kill rows.</li>
@@ -463,7 +462,7 @@
       <div class="wrap">
         <div class="band__head">
           <h2 id="check-h">Budget check for one of 26 projects</h2>
-          <p class="lead">Pick a project with any find. The readout puts its first 100 inputs beside what inputs 101 to 500 found and what sBG predicted. The rule raises the budget when the predicted additions are at least 0.5.</p>
+          <p class="lead">Choose a project to compare what its first 100 inputs found, what inputs 101 to 500 added, and what sBG predicted. The rule raises the budget when the predicted additions are at least 0.5.</p>
         </div>
         <div id="app" class="app" data-ui="budget-check" hidden>
           <div class="app__controls">
@@ -483,11 +482,11 @@
           </div>
           <div class="readout-panel" id="readout-panel" role="tabpanel" aria-labelledby="tab-one">
             <div id="readout"></div>
-            <p class="empty" id="compare-empty" hidden>Pick a second project to compare it with the first.</p>
+            <p class="empty" id="compare-empty" hidden>Choose a second project to compare their results.</p>
           </div>
           <div class="app__export">
             <button class="btn btn--primary" id="export" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download the budget record</button>
-            <p class="export-status" id="export-status" role="status" aria-live="polite">The file carries the data hash and claim ids; website/tools/check_export.py checks it.</p>
+            <p class="export-status" id="export-status" role="status" aria-live="polite">Download the JSON record with its data hash and claim IDs. Verify it with website/tools/check_export.py.</p>
           </div>
           <div class="app__table">
             <h3 id="table-h">All 26 projects with any find</h3>
@@ -516,7 +515,7 @@
     <section class="section section--fit" id="limits" aria-labelledby="limits-h">
       <div class="wrap split">
         <div class="split__text">
-          <h2 id="limits-h">Limits, failures and the unrun steps</h2>
+          <h2 id="limits-h">Limits and unfinished work</h2>
           <p class="lead">37 projects, 26 with any find, 2 with a late find. The sealed interval covers only these 37 projects and is inconclusive.</p>
           <ul class="limit-list">
             <li><h3>Reruns for 2 of the 37 projects</h3><p>The released sweep has one Hypothesis run per test and mutation; the reruns cover hpack and hyperlink.</p></li>
@@ -577,7 +576,7 @@
         <div class="closing__row">
           <div>
             <h2>Check a project budget</h2>
-            <p class="muted">Pick a project and download its record.</p>
+            <p class="muted">Choose a project to inspect and download its budget record.</p>
           </div>
           <a class="btn btn--primary" href="#check">Check a project budget</a>
         </div>
