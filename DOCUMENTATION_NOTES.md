@@ -16,3 +16,7 @@ Claims C91 and C107 attribute all four additional suite-level kills to other tes
 - For id 109, `other_tests_with_index` is empty. The two ASCII hostname PBT records are missing, so the killing test cannot be identified from the released records.
 
 The supported summary is **three named other-test finds and one unrecorded killing test**. “No indexed IDN find” describes the IDN rows; it does not mean the whole suite has no indexed find. These wording corrections change no recorded count, numerical result or model comparison. The authors’ execution settings and the cause of their late finds remain unresolved.
+
+## Database-off mean in C107
+
+C107 describes the database-off mean but points to `chains.shareddb.mean_kills` in [`results/run-12/analysis.json`](results/run-12/analysis.json). The database-off path is `chains.seeded_nodb.mean_kills`. Its interval is `chains.seeded_nodb.mean_kills_interval`. Both arms record 181 kills across ten chains, so both means are 18.1; the database-off interval is 15.7 to 20.4. The original claim and result files remain unchanged. Use the `seeded_nodb` paths when checking the database-off result.
