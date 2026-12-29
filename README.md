@@ -1,5 +1,9 @@
 # Input budgets in a Python property-based testing sweep
 
+[Open the website](https://harsh-hypothesis-input-budget-study.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/hypothesis-input-budget-study)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 An independent reproduction and extension of the input-budget result (RQ3, Fig. 24) in Savitha Ravi and Michael Coblenz, "An Empirical Evaluation of Property-Based Testing in Python", Proc. ACM Program. Lang. 9 (OOPSLA2), Article 412, 2025, DOI 10.1145/3764068. It uses the authors' released data (Zenodo 10.5281/zenodo.16921991 and github.com/ucsd-salad/python-pbt-eval, CC BY 4.0) and, for the two projects that hold every late find, 20 fresh Hypothesis runs in the artifact's pinned environments, plus 400 sessions of one hyperlink test on unmutated code and 1,500 same-seed pairs of that test on unmutated and mutant hyperlink.
 
 ## Question
