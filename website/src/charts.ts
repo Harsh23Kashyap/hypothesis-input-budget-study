@@ -716,7 +716,7 @@ export function drawDatabase(host: HTMLElement, data: StudyData): void {
   narrow.addEventListener("change", draw);
 }
 
-// AMENDMENT-10/11: the released row (ink: an idn find; tint: another test's kill), the default arm's 40 shared seeds over
+// AMENDMENT-10/11: the released row (ink: an idn find; tint: a suite kill without an indexed idn find), the default arm's 40 shared seeds over
 // unmutated hyperlink and the 75 mutants (ink: the test fails), then Binomial(75, p) with the released values as rings.
 export function drawDefaults(host: HTMLElement, data: StudyData): void {
   const narrow = window.matchMedia("(max-width: 639px)");
@@ -738,7 +738,7 @@ export function drawDefaults(host: HTMLElement, data: StudyData): void {
       marks.push(el("rect", { class: cls, x: x + 0.5, y: top + 0.5, width: Math.max(1, pitch - 1.5), height: h - 1, rx: 1 }));
     // 1. the released row
     const r = a.released;
-    head(compact ? `Released sweep, ${r.kills} kills of ${n}` : "Released sweep, one cell per mutant", compact ? "" : `${r.kills} kills of ${n}: ${r.idn_finds} by this test, ${r.other_test_kills.length} by other tests`);
+    head(compact ? `Released sweep, ${r.kills} kills of ${n}` : "Released sweep", compact ? "" : `${r.idn_finds} indexed finds; ${r.other_test_kills.length} suite kills without an IDN index`);
     const relCls: Record<string, string> = { k: "cell-both", o: "late-bar", "-": "cell-faint" };
     const rh = compact ? 6 : 10;
     for (let i = 0; i < n; i++) cell(relCls[r.codes[i]], L + i * pitch, y, rh);
