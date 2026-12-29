@@ -17,9 +17,9 @@
   <meta name="page-type" content="software">
   <script>try{var p=JSON.parse(localStorage.getItem("pbt-budget-prefs")||"{}");if(p&&(p.theme==="light"||p.theme==="dark"))document.documentElement.dataset.theme=p.theme}catch(e){}document.documentElement.classList.add("m-enter");setTimeout(function(){document.documentElement.classList.add("m-enter-done")},700)</script>
   <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-  <script type="module" crossorigin src="/assets/main-CvxxnI6B.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/style-C-fQzAsM.js">
-  <link rel="stylesheet" crossorigin href="/assets/style-Cxl32mLn.css">
+  <script type="module" crossorigin src="/assets/main-BgEgbuzk.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/style-DYiElk5o.js">
+  <link rel="stylesheet" crossorigin href="/assets/style-DCguyiGP.css">
 </head>
 <body>
   <header class="nav">
@@ -360,6 +360,17 @@
         <figure class="split__figure frame">
           <ul class="legend" aria-hidden="true"><li><span class="k-cell-both"></span>line ran in the test</li><li><span class="k-late"></span>only at import</li><li><span class="k-cell-none"></span>never</li><li><span class="k-ci"></span>paired excess, 95% interval</li></ul>
           <div class="scroll-region chart-scroll" role="region" aria-label="Reach and pairs chart" tabindex="0"><div class="reach-chart" id="reach-chart" role="img" aria-label="One square per released late find, by where its mutated line ran in 100 unmutated sessions of the PBT that records it. test_hostnames_idn, 21: 9 only at import, 12 never, none in the test. test_decoded_urls, 3: 1 in the test, 1 at import, 1 never. hpack test_ordering_applies_to_encoding, 22: all only at import. Then hpack's 22 ids on 20 shared seeds each, on a 0 to 100 point axis: 20 attributable, 10 of them at excess 100.0; ids 9657 and 10145 at 20.0, interval -0.05 to 41.6, not attributable. The unmutated arm fails 0 of 440 sessions."></div></div>
+        <details class="disclosure reach-results">
+            <summary>Read all 22 hpack results as a table</summary>
+            <p id="reach-table-note">Each id has 20 same-seed pairs. The mapping is unconfirmed; each interval is pointwise. “Not detected” does not establish zero effect.</p>
+            <div class="scroll-region" role="region" aria-label="All hpack paired results" tabindex="0">
+              <table class="reach-table" aria-describedby="reach-table-note">
+                <caption>Saved hpack paired results, run-11</caption>
+                <thead><tr><th scope="col">Mutant id</th><th scope="col">Paired excess</th><th scope="col">Pointwise result</th></tr></thead>
+                <tbody id="reach-table-body"></tbody>
+              </table>
+            </div>
+          </details>
         </figure>
       </div>
     </section>

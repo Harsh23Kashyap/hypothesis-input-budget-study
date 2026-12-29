@@ -9,6 +9,7 @@ import { segmented } from "./segmented";
 import { Playback, reducedMotion } from "./playback";
 import { readPrefs, writePrefs } from "./prefs";
 import { downloadJson } from "./export";
+import { renderReachTable } from "./reach-table";
 
 const PREFS_KEY = "pbt-budget-prefs";
 interface Prefs { theme: "system" | "light" | "dark"; project: string; compare: string; view: "one" | "two" }
@@ -98,6 +99,7 @@ function render(data: StudyData): void {
   drawPairs($("#pairs-chart"), data);
   drawAudit($("#audit-chart"), data);
   drawReach($("#reach-chart"), data);
+  renderReachTable($<HTMLTableSectionElement>("#reach-table-body"), data.amendment_7.paired.rows);
   drawDatabase($("#database-chart"), data);
   drawDefaults($("#defaults-chart"), data);
   drawLedger($("#ledger-chart"), data);
