@@ -2,7 +2,7 @@
 
 Second implementations and clean reruns, each written by an agent that did not write the code it checks. None imports src/ or scripts/.
 
-- `validate_extension.py`: validator of the sealed run-1 (results/extension-validation.json; failed 68 of 71 checks, superseded under AMENDMENT-1, see results/validation-disposition.json).
+- `validate_extension.py`: validator of the sealed run-1 (results/extension-validation.json; passed 68 of 71 checks and failed 3, superseded under AMENDMENT-1, see results/validation-disposition.json).
 - `validate_amendment1.py`: validator of run-3 (results/amendment-1-validation.json, 72 of 72, 11 of 11 corruptions rejected). Usage: `--run results/run-3 --record results/amendment-1-run.json --out <file>`.
 - `review_a1_validator.py`: two checks the amended validator does not make (results/amendment-1-validator-review.json).
 - `validate_amendment2.py`: validator of run-5 with its own stratified bootstrap (results/amendment-2-validation.json, 72 of 72, 17 of 17 corruptions rejected). Usage: `--out <file> --B 10000 --B-pair 1000 --seed 20261210`.
