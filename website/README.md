@@ -31,3 +31,7 @@ It prints `ACCEPT` and exits 0 only when the record matches the data the site lo
 ## Design
 
 The design contract is `UI-SPEC.md`; `palette.json` lists every text and line pair with its contrast; `design-entry.json` is the design-registry entry. Reviews: `TASTE_REVIEW.md`, `UNSLOP_REVIEW.md` and the 6-pillar `UI-REVIEW.md`.
+
+## Public viewer build
+
+See [PUBLIC_BUILD.md](PUBLIC_BUILD.md) for the saved-viewer build and the separate research regeneration commands.
