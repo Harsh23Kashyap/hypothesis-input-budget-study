@@ -463,3 +463,17 @@ details:not([open]) > :not(summary) { display: none; }
 
 /* phones: the hero notice link is a 44px tap target */
 @media (max-width: 639px) { .hero .pill { min-height: 44px; border-radius: 22px; } }
+
+@media (max-width: 360px) {
+  main, main h2, main h3 { overflow-wrap: anywhere; }
+  main .nb { white-space: normal; }
+  .app__controls, .field { grid-template-columns: minmax(0, 1fr); }
+  .field select { min-width: 0; }
+  .export-status { max-width: 100%; overflow-wrap: anywhere; }
+  .t-tabs { flex-wrap: wrap; max-width: 100%; }
+  .t-tab { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .t-tabs-pill { display: none; }
+  .band .t-tab[aria-selected="true"] {
+    background: color-mix(in srgb, var(--band-ink) 14%, var(--band-sheet));
+  }
+}
